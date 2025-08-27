@@ -93,7 +93,6 @@ schools = naval_tech_school
 
 foreign_investment = {
 	BEL = 10000
-	DEN = 2000
 }
 
 oob = "ENG_oob.txt"

@@ -3115,41 +3115,83 @@
 	aristocrats = {
 		culture = french
 		religion = catholic
-		size = 600
+		size = 60
 	}
 
 	officers = {
 		culture = french
 		religion = catholic
-		size = 100
+		size = 10
 	}
 
 	bureaucrats = {
 		culture = french
 		religion = catholic
-		size = 200
+		size = 10
 	}
 
 	clergymen = {
 		culture = french
 		religion = catholic
-		size = 650
+		size = 50
 	}
 
 	artisans = {
 		culture = french
 		religion = catholic
-		size = 3250
+		size = 250
 	}
 
 	soldiers = {
 		culture = french
 		religion = catholic
-		size = 1100
+		size = 100
 	}
 
 	farmers = {
 		culture = french
+		religion = catholic
+		size = 8800
+	}
+	
+	aristocrats = {
+		culture = north_italian
+		religion = catholic
+		size = 600
+	}
+
+	officers = {
+		culture = north_italian
+		religion = catholic
+		size = 100
+	}
+
+	bureaucrats = {
+		culture = north_italian
+		religion = catholic
+		size = 200
+	}
+
+	clergymen = {
+		culture = north_italian
+		religion = catholic
+		size = 650
+	}
+
+	artisans = {
+		culture = north_italian
+		religion = catholic
+		size = 3250
+	}
+
+	soldiers = {
+		culture = north_italian
+		religion = catholic
+		size = 1100
+	}
+
+	farmers = {
+		culture = north_italian
 		religion = catholic
 		size = 58800
 	}
@@ -3159,29 +3201,59 @@
 	aristocrats = {
 		culture = french
 		religion = catholic
-		size = 550
+		size = 50
 	}
 
 	clergymen = {
 		culture = french
 		religion = catholic
-		size = 575
+		size = 75
 	}
 
 	artisans = {
 		culture = french
 		religion = catholic
-		size = 2800
+		size = 800
 	}
 
 	soldiers = {
 		culture = french
 		religion = catholic
-		size = 1100
+		size = 100
 	}
 
 	farmers = {
 		culture = french
+		religion = catholic
+		size = 2175
+	}
+	
+	aristocrats = {
+		culture = north_italian
+		religion = catholic
+		size = 550
+	}
+
+	clergymen = {
+		culture = north_italian
+		religion = catholic
+		size = 575
+	}
+
+	artisans = {
+		culture = north_italian
+		religion = catholic
+		size = 2800
+	}
+
+	soldiers = {
+		culture = north_italian
+		religion = catholic
+		size = 1100
+	}
+
+	farmers = {
+		culture = north_italian
 		religion = catholic
 		size = 52175
 	}

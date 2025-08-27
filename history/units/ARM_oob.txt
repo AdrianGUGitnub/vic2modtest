@@ -1,0 +1,106 @@
+leader = {
+	name = "Armando"
+	date = 1838.1.1
+	type = sea
+	personality = daring
+	background = expert_raider
+	prestige = 0.3
+}
+
+leader = {
+	name = "Arminious"
+	date = 1839.1.1
+	type = land
+	personality = dauntless
+	background = school_of_the_bayonet
+	prestige = 0.1
+}
+
+leader = {
+	name = "Hermit"
+	date = 1839.1.1
+	type = land
+	personality = dauntless
+	background = school_of_the_bayonet
+	prestige = 0.5
+}
+
+army = {
+	name = "1st"
+	location = 1098
+	regiment = {
+		name= "Light Brigade"
+		type = hussar
+		home = 1098
+	}
+
+	regiment = {
+		name= "Royal Dragoons"
+		type = dragoon
+		home = 1099
+	}
+
+	regiment = {
+		name= "Heavy Brigade"
+		type = cuirassier
+		home = 1100
+	}
+
+	regiment = {
+		name= "1.1st Division"
+		type = infantry
+		home = 1101
+	}
+	
+	regiment = {
+		name= "1.1st Division"
+		type = infantry
+		home = 1090
+	}
+	
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 1091
+	}
+}
+
+army = {
+	name = "1st"
+	location = 1094
+	regiment = {
+		name= "1. Cavalry"
+		type = cavalry
+		home = 1092
+	}
+	
+	regiment = {
+		name= "2. Cavalry"
+		type = cavalry
+		home = 1093
+	}
+	
+	regiment = {
+		name= "3. Cavalry"
+		type = cavalry
+		home = 1094
+	}
+	
+	regiment = {
+		name= "1st Green Standard"
+		type = irregular
+		home = 1094
+	}
+	
+	regiment = {
+		name= "2st Green Standard"
+		type = irregular
+		home = 1095
+	}
+	
+	regiment = {
+		name= "3st Green Standard"
+		type = irregular
+		home = 1096
+	}
+}

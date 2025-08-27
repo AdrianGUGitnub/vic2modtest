@@ -1,9 +1,6 @@
-owner = MOR
-controller = MOR
+owner = SPA
+controller = SPA
 add_core = MORadd_core = RME
 trade_goods = fish
 life_rating = 30
-1861.1.1 = {
-	owner = SPA
-	controller = SPA
-}
+

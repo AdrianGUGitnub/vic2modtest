@@ -1,14 +1,14 @@
 -nombre 
 -rme_adj 
 -cores RME / quedan 3 en austria
--INFAMIA _/
--liferating de 36 no hace bada_/
--cambiar color azul cultura griega _/
--falta centro irlanda _/
--estado ceuta y melilla _/
--hacer algo para armenia e irlanda de país _/
--armenia no tiene costa y necesita pedazo de turquía _/
--pops savoya _/
+-ejercito egipto
+-Barcos reino unido malta
+-tropas francesas argelia
+-buff serbia
+-pops balcanes
+-buff luxemburgo
+-scandi no tiene tecnología???
+-albania cores griegos
 
 
 
@@ -16,7 +16,7 @@
 <Europa/mediterráneo>
 -pops armenia rusa _/ (ahora independientes)
 -asimilación romana _/
--finlandia parte de scandi (basicamente noruega, suecia, dinamarca, finlandia
+-finlandia parte de scandi (basicamente noruega, suecia, dinamarca, finlandia) _/
 -algeria completa _/
 -ceuta espñola _/
 -core gibraltar españa _/

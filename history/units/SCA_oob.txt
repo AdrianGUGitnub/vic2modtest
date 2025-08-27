@@ -1,0 +1,132 @@
+leader = {
+	name = "Vincent de coppin de falaen"
+	date = 1838.1.1
+	type = sea
+	personality = daring
+	background = expert_raider
+	prestige = 0.3
+}
+
+leader = {
+	name = "Hugh Cough"
+	date = 1839.1.1
+	type = land
+	personality = dauntless
+	background = school_of_the_bayonet
+	prestige = 0.1
+}
+
+leader = {
+	name = "Ermm, What"
+	date = 1839.1.1
+	type = land
+	personality = dauntless
+	background = school_of_the_bayonet
+	prestige = 0.1
+}
+
+army = {
+	name = "1st"
+	location = 317
+	regiment = {
+		name= "Light Brigade"
+		type = hussar
+		home = 317
+	}
+
+	regiment = {
+		name= "Royal Dragoons"
+		type = dragoon
+		home = 321
+	}
+
+	regiment = {
+		name= "Heavy Brigade"
+		type = cuirassier
+		home = 322
+	}
+
+	regiment = {
+		name= "1.1st Division"
+		type = infantry
+		home = 322
+	}
+	
+	regiment = {
+		name= "1.1st Division"
+		type = infantry
+		home = 322
+	}
+
+	regiment = {
+		name= "2.1st Division"
+		type = infantry
+		home = 323
+	}
+	
+	regiment = {
+		name= "2.1st Division"
+		type = infantry
+		home = 323
+	}
+
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 324
+	}
+	
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 325
+	}
+	
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 326
+	}
+
+}
+army = {
+	name = "2st"
+	location = 334
+	regiment = {
+		name= "Light Brigade"
+		type = hussar
+		home = 327
+	}
+		regiment = {
+		name= "2.1st Division"
+		type = infantry
+		home = 329
+	}
+	
+	regiment = {
+		name= "2.1st Division"
+		type = infantry
+		home = 330
+	}
+
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 332
+	}
+	
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 333
+	}
+	
+	regiment = {
+		name= "3.1st Division"
+		type = artillery
+		home = 334
+	}
+	
+	
+	
+}
