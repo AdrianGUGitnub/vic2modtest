@@ -1,0 +1,7 @@
+owner = TUR
+controller = TUR
+add_core = TURadd_core = RME
+add_core = MON
+add_core = YUGadd_core = RME
+trade_goods = iron
+life_rating = 35

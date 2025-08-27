@@ -1,0 +1,117 @@
+#Cyprus Region (152000)
+#under the rule of Ottoman Empire in 1836  
+#Nicosia (64000/16000 POPS)
+855 = {
+	aristocrats = {
+		culture = greek
+		religion = orthodox
+		size = 575
+	}
+
+	bureaucrats = {
+		culture = greek
+		religion = orthodox
+		size = 350
+	}
+
+	officers = {
+		culture = greek
+		religion = orthodox
+		size = 250
+	}
+
+	clergymen = {
+		culture = greek
+		religion = orthodox
+		size = 575
+	}
+
+	artisans = {
+		culture = greek
+		religion = orthodox
+		size = 4500
+	}
+
+	soldiers = {
+		culture = greek
+		religion = orthodox
+		size = 1175
+	}
+
+	farmers = {
+		culture = greek
+		religion = orthodox
+		size = 36875
+	}
+}
+#Limassol (44000/11000 POPS)
+856 = {
+	aristocrats = {
+		culture = greek
+		religion = orthodox
+		size = 700
+	}
+
+	clergymen = {
+		culture = greek
+		religion = orthodox
+		size = 350
+	}
+
+	artisans = {
+		culture = greek
+		religion = orthodox
+		size = 1300
+	}
+
+	soldiers = {
+		culture = greek
+		religion = orthodox
+		size = 1275
+	}
+
+	farmers = {
+		culture = greek
+		religion = orthodox
+		size = 31350
+	}
+}
+#Famagusta (44000/11000 POPS)
+857 = {
+	aristocrats = {
+		culture = greek
+		religion = orthodox
+		size = 1200
+	}
+	
+	bureaucrats = {
+		culture = greek
+		religion = orthodox
+		size = 350
+	}
+
+	clergymen = {
+		culture = greek
+		religion = orthodox
+		size = 450
+	}
+
+	artisans = {
+		culture = greek
+		religion = orthodox
+		size = 850
+	}
+
+	soldiers = {
+		culture = greek
+		religion = orthodox
+		size = 1000
+	}
+
+	farmers = {
+		culture = greek
+		religion = orthodox
+		size = 29500
+	}
+
+}

@@ -1,0 +1,6 @@
+owner = ALD
+controller = ALD
+add_core = ALDadd_core = RME
+trade_goods = fruit
+life_rating = 35
+colonial = 2

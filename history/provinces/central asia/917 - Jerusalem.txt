@@ -1,0 +1,11 @@
+owner = RME
+controller = RME
+add_core = RME
+add_core = TUR
+trade_goods = precious_metal
+life_rating = 35
+
+1861.1.1 = {
+	controller = TUR 
+	owner = TUR
+}

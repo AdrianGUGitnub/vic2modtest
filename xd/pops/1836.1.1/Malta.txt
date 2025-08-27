@@ -1,0 +1,41 @@
+#Malta - 120000
+#Ruled by Britain 1836
+#Valetta (120000/30000 POPS)
+854 = {
+	aristocrats = {
+		culture = Roman
+		religion = orthodox
+		size = 400
+	}
+
+	bureaucrats = {
+		culture = Roman
+		religion = orthodox
+		size = 110
+	}
+
+	clergymen = {
+		culture = Roman
+		religion = orthodox
+		size = 575
+	}
+
+	artisans = {
+		culture = Roman
+		religion = orthodox
+		size = 8000
+	}
+
+	soldiers = {
+		culture = Roman
+		religion = orthodox
+		size = 740
+	}
+
+	farmers = {
+		culture = Roman
+		religion = orthodox
+		size = 30475
+	}
+
+}

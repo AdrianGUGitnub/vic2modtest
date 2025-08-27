@@ -1,0 +1,50 @@
+-nombre 
+-rme_adj 
+-cores RME / quedan 3 en austria
+-INFAMIA _/
+-liferating de 36 no hace bada_/
+-cambiar color azul cultura griega _/
+-falta centro irlanda _/
+-estado ceuta y melilla _/
+-hacer algo para armenia e irlanda de país _/
+-armenia no tiene costa y necesita pedazo de turquía _/
+-pops savoya _/
+
+
+
+
+<Europa/mediterráneo>
+-pops armenia rusa _/ (ahora independientes)
+-asimilación romana _/
+-finlandia parte de scandi (basicamente noruega, suecia, dinamarca, finlandia
+-algeria completa _/
+-ceuta espñola _/
+-core gibraltar españa _/
+-buff marruecos
+-irlanda y normandía vs gran bretaña /
+<América>
+-canadá francesa
+-florida española
+-la plata vs brasil
+-haíti medio canadiense-española
+-ingleses del caribe -> España
+-franceses del caribe -> canadá
+-buff américa latina (sí latina)
+<Asia>
+-arreglar pops china
+-Vietnam vs Siam 
+-Atjeh controlando sumatra
+-Brunei Bormeo
+-Java java
+-Países bajos se quedaría con el pedazo de arriba de australia, el resto indígena y poblado para quién quiera llevárselo
+-Agrandar Persia y darle más investigaciones
+-Punjab potente
+-con la india no sé qué hacer, pero hay que hacer algo con ella
+<África> 
+-Buffear Sokoto
+-unificar culturas a African Minor
+-Buff Etiopía para que controle cuerno de áfrica para abajo si se lo propone (todo ahí va a ser amhara menos el cacho somalí)
+-Oranje como único país Boer
+-natal zululand para zulú
+-Northen cape para Oranje
+-El resto de sudáfrica para la plata

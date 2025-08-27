@@ -1,0 +1,474 @@
+#Schweiz Region (1388000)
+#Zurich (560000/140000 POPS)
+603 = {
+	aristocrats = {
+		culture = south_german
+		religion = catholic
+		size = 700
+	}
+
+	clergymen = {
+		culture = south_german
+		religion = catholic
+		size = 1800
+	}
+
+	capitalists = {
+		culture = south_german
+		religion = catholic
+		size = 100
+	}
+
+	clerks = {
+		culture = south_german
+		religion = catholic
+		size = 90
+	}
+
+	craftsmen = {
+		culture = south_german
+		religion = catholic
+		size = 1800
+	}
+
+	artisans = {
+		culture = south_german
+		religion = catholic
+		size = 5200
+	}
+
+	soldiers = {
+		culture = south_german
+		religion = catholic
+		size = 2200
+	}
+
+	farmers = {
+		culture = south_german
+		religion = catholic
+		size = 128310
+	}
+}
+#Basel (272000/68000 POPS)
+604 = {
+	aristocrats = {
+		culture = south_german
+		religion = catholic
+		size = 108
+	}
+	
+	clergymen = {
+		culture = south_german
+		religion = catholic
+		size = 189
+	}
+	
+	clerks = {
+		culture = south_german
+		religion = catholic
+		size = 23
+	}
+	
+	craftsmen = {
+		culture = south_german
+		religion = catholic
+		size = 486
+	}
+	
+	artisans = {
+		culture = south_german
+		religion = catholic
+		size = 1494
+	}
+	
+	soldiers = {
+		culture = south_german
+		religion = catholic
+		size = 792
+	}
+	
+	farmers = {
+		culture = south_german
+		religion = catholic
+		size = 21362
+	}
+
+	aristocrats = {
+		culture = french
+		religion = catholic
+		size = 192
+	}
+	
+	clergymen = {
+		culture = french
+		religion = catholic
+		size = 336
+	}
+	
+	clerks = {
+		culture = french
+		religion = catholic
+		size = 42
+	}
+	
+	craftsmen = {
+		culture = french
+		religion = catholic
+		size = 864
+	}
+	
+	artisans = {
+		culture = french
+		religion = catholic
+		size = 2656
+	}
+	
+	soldiers = {
+		culture = french
+		religion = catholic
+		size = 1408
+	}
+	
+	farmers = {
+		culture = french
+		religion = catholic
+		size = 37978
+	}
+}
+#Bern (352000/88000 POPS)
+605 = {
+	aristocrats = {
+		culture = south_german
+		religion = catholic
+		size = 450
+	}
+	
+	officers = {
+		culture = south_german
+		religion = catholic
+		size = 350
+	}
+	
+	bureaucrats = {
+		culture = south_german
+		religion = catholic
+		size = 800
+	}
+	
+	clergymen = {
+		culture = south_german
+		religion = catholic
+		size = 625
+	}
+	
+	clerks = {
+		culture = south_german
+		religion = catholic
+		size = 75
+	}
+	
+	craftsmen = {
+		culture = south_german
+		religion = catholic
+		size = 1500
+	}
+	
+	artisans = {
+		culture = south_german
+		religion = catholic
+		size = 4500
+	}
+	
+	soldiers = {
+		culture = south_german
+		religion = catholic
+		size = 1100
+	}
+	
+	farmers = {
+		culture = south_german
+		religion = catholic
+		size = 79000
+	}
+}
+#Lucerne (204000/51000 POPS)
+606 = {
+	aristocrats = {
+		culture = south_german
+		religion = catholic
+		size = 175
+	}
+
+	clergymen = {
+		culture = south_german
+		religion = catholic
+		size = 350
+	}
+
+	artisans = {
+		culture = south_german
+		religion = catholic
+		size = 3500
+	}
+
+	soldiers = {
+		culture = south_german
+		religion = catholic
+		size = 1100
+	}
+
+	farmers = {
+		culture = south_german
+		religion = catholic
+		size = 30975
+	}
+
+}
+#Vaud & Valais Region (444000)
+#Geneva (316000/79000 POPS)
+607 = {
+	aristocrats = {
+		culture = french
+		religion = catholic
+		size = 500
+	}
+	
+	bureaucrats = {
+		culture = french
+		religion = catholic
+		size = 200
+	}
+	
+	officers = {
+		culture = french
+		religion = catholic
+		size = 110
+	}
+	
+	clergymen = {
+		culture = french
+		religion = catholic
+		size = 650
+	}
+	
+	artisans = {
+		culture = french
+		religion = catholic
+		size = 7000
+	}
+	
+	soldiers = {
+		culture = french
+		religion = catholic
+		size = 2200
+	}
+	
+	farmers = {
+		culture = french
+		religion = catholic
+		size = 68550
+	}
+}
+#Neuchatel (56000/14000 POPS)
+608 = {
+	aristocrats = {
+		culture = french
+		religion = catholic
+		size = 90
+	}
+	
+	clergymen = {
+		culture = french
+		religion = catholic
+		size = 112
+	}
+	
+	artisans = {
+		culture = french
+		religion = catholic
+		size = 2700
+	}
+	
+	soldiers = {
+		culture = french
+		religion = catholic
+		size = 135
+	}
+	
+	farmers = {
+		culture = french
+		religion = catholic
+		size = 9562
+	}
+
+	aristocrats = {
+		culture = south_german
+		religion = catholic
+		size = 10
+	}
+	
+	clergymen = {
+		culture = south_german
+		religion = catholic
+		size = 13
+	}
+	
+	artisans = {
+		culture = south_german
+		religion = catholic
+		size = 300
+	}
+	
+	soldiers = {
+		culture = south_german
+		religion = catholic
+		size = 15
+	}
+	
+	farmers = {
+		culture = south_german
+		religion = catholic
+		size = 1063
+	}
+}
+#Sitten (72000/18000) POPS
+609 = {
+	aristocrats = {
+		culture = north_italian
+		religion = catholic
+		size = 150
+	}
+
+	clergymen = {
+		culture = north_italian
+		religion = catholic
+		size = 175
+	}
+
+	artisans = {
+		culture = north_italian
+		religion = catholic
+		size = 1100
+	}
+
+	soldiers = {
+		culture = north_italian
+		religion = catholic
+		size = 1100
+	}
+
+	farmers = {
+		culture = north_italian
+		religion = catholic
+		size = 15675
+	}
+
+}
+#Ticino & Grisons Region (188000)
+#Lugano (108000/27000 POPS)
+2568 = {
+	aristocrats = {
+		culture = north_italian
+		religion = catholic
+		size = 250
+	}
+
+	bureaucrats = {
+		culture = north_italian
+		religion = catholic
+		size = 100
+	}
+
+	officers = {
+		culture = north_italian
+		religion = catholic
+		size = 50
+	}
+
+	clergymen = {
+		culture = north_italian
+		religion = catholic
+		size = 275
+	}
+
+	artisans = {
+		culture = north_italian
+		religion = catholic
+		size = 1250
+	}
+
+	soldiers = {
+		culture = north_italian
+		religion = catholic
+		size = 1100
+	}
+
+	farmers = {
+		culture = north_italian
+		religion = catholic
+		size = 24075
+	}
+}
+#Chur (80000/20000 POPS)
+611 = {
+	aristocrats = {
+		culture = south_german
+		religion = catholic
+		size = 120
+	}
+	
+	clergymen = {
+		culture = south_german
+		religion = catholic
+		size = 260
+	}
+	
+	artisans = {
+		culture = south_german
+		religion = catholic
+		size = 800
+	}
+	
+	soldiers = {
+		culture = south_german
+		religion = catholic
+		size = 940
+	}
+	
+	farmers = {
+		culture = south_german
+		religion = catholic
+		size = 14200
+	}
+
+	aristocrats = {
+		culture = north_italian
+		religion = catholic
+		size = 30
+	}
+	
+	clergymen = {
+		culture = north_italian
+		religion = catholic
+		size = 65
+	}
+	
+	artisans = {
+		culture = north_italian
+		religion = catholic
+		size = 200
+	}
+	
+	soldiers = {
+		culture = north_italian
+		religion = catholic
+		size = 235
+	}
+	
+	farmers = {
+		culture = north_italian
+		religion = catholic
+		size = 3550
+	}
+
+}

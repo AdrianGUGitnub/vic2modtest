@@ -1,0 +1,135 @@
+
+leader = {
+	name = "Biggus Dickus"
+	date = 1936.1.1
+	type = land
+	personality = biggus_______
+	background = roman_school
+	prestige = 0.3
+}
+
+leader = {
+	name = "Scipio"
+	date = 1856.1.1
+	type = land
+	personality = stouthearted
+	background = roman_school
+	prestige = 0.1
+}
+
+leader = {
+	name = "Gluteus Maximus"
+	date = 1856.1.1
+	type = land
+	personality = gallant
+	background = roman_school
+	prestige = 0.1
+}
+
+leader = {
+	name = "Maximus Cope"
+	date = 1856.1.1
+	type = land
+	personality = stouthearted
+	background = roman_school
+	prestige = 0.1
+}
+
+army = {
+	name = "II Legion"
+	location = 917
+	regiment = {
+		name= "I.Cohors"
+		type = infantry
+		home = 912
+	}
+
+	regiment = {
+		name= "II.Cohors"
+		type = infantry
+		home = 913
+	}
+
+	regiment = {
+		name= "III.Cohors"
+		type = infantry
+		home = 913
+	}
+
+	regiment = {
+		name= "IV.Cohors"
+		type = infantry
+		home = 914
+	}
+	
+	regiment = {
+		name= "I.Cohors"
+		type = hussar
+		home = 915
+	}
+}
+
+army = {
+	name = "V Legion"
+	location = 905
+	regiment = {
+		name= "V.Cohors"
+		type = infantry
+		home = 897
+	}
+
+	regiment = {
+		name= "VI.Cohors"
+		type = infantry
+		home = 901
+	}
+
+	regiment = {
+		name= "VII.Cohors"
+		type = infantry
+		home = 902
+	}
+
+	regiment = {
+		name= "VIII.Cohors"
+		type = infantry
+		home = 902
+	}
+	
+	regiment = {
+		name= "IX.Cohors"
+		type = infantry
+		home = 903
+	}
+	
+	regiment = {
+		name= "X.Cohors"
+		type = infantry
+		home = 903
+	}
+
+	regiment = {
+		name= "XI.Cohors"
+		type = infantry
+		home = 903
+	}
+
+	regiment = {
+		name= "XII.Cohors"
+		type = infantry
+		home = 904
+	}
+
+	regiment = {
+		name= "XIII.Cohors"
+		type = hussar
+		home = 905
+	}
+	
+	regiment = {
+		name= "I.Cohors"
+		type = hussar
+		home = 905
+	}
+}
+

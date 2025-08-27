@@ -1,0 +1,13 @@
+-Investigaciones _/
+-prestigio _/
+-nombre /
+-rme_adj /
+-liferating jaffa, askhale (914 919) _/
+-pops palestina, jordania, desierto, antioch (1156, 900) _/
+-nombre general delabrunerie, scipio es de mar _/
+-pops bulgaria-> romanos
+-pops suiza
+-chipre
+-albania griega
+-cores RME
+-
