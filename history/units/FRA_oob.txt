@@ -289,7 +289,7 @@ army = {
 }
 
 army = {
-	name = "Armée d'Algerie"
+	name = "Armée d'cutres"
 	
 	leader = {
 		name = "Bertrand Clauzel"
@@ -300,7 +300,7 @@ army = {
 		prestige = 0.1
 	}
 
-	location = 1700
+	location = 449
 	regiment = {
 		name= "1.4ème Division d'Infanterie"
 		type = infantry
@@ -357,7 +357,7 @@ army = {
 }
 army = {
 	name = "7ème Division d'Infanterie"
-	location = 1701
+	location = 470
 	regiment = {
 		name= "1.7ème Division d'Infanterie"
 		type = infantry
@@ -379,7 +379,7 @@ army = {
 
 army = {
 	name = "1ère Division de cavalerie"
-	location = 1704
+	location = 460
 	regiment = {
 		name= "1.1ère Division de cavalerie"
 		type = dragoon

@@ -5,51 +5,7 @@
 	clergymen = {
 		culture = serb
 		religion = orthodox
-		size = 50
-	}
-
-	artisans = {
-		culture = serb
-		religion = orthodox
-		size = 400
-	}
-
-	farmers = {
-		culture = serb
-		religion = orthodox
-		size = 7550
-	}
-
-	clergymen = {
-		culture = albanian
-		religion = sunni
-		size = 25
-	}
-
-	artisans = {
-		culture = albanian
-		religion = sunni
-		size = 50
-	}
-
-	soldiers = {
-		culture = albanian
-		religion = sunni
-		size = 100
-	}
-
-	farmers = {
-		culture = albanian
-		religion = sunni
-		size = 825
-	}
-}
-#Niksic (52000/13000 POPS) 
-2569 = {
-	clergymen = {
-		culture = serb
-		religion = orthodox
-		size = 100
+		size = 150
 	}
 
 	artisans = {
@@ -61,37 +17,52 @@
 	farmers = {
 		culture = serb
 		religion = orthodox
-		size = 11400
-	}
-
-	aristocrats = {
-		culture = bosniak
-		religion = sunni
-		size = 250
+		size = 15550
 	}
 
 	clergymen = {
-		culture = bosniak
+		culture = albanian
 		religion = sunni
 		size = 25
 	}
 
-	artisans = {
-		culture = bosniak
-		religion = sunni
-		size = 75
+	soldiers = {
+		culture = serb
+		religion = orthodox
+		size = 200
+	}
+}
+#Niksic (52000/13000 POPS) 
+2569 = {
+
+	aristocrats = {
+		culture = serb
+		religion = orthodox
+		size = 250
 	}
 
-	soldiers = {
-		culture = bosniak
-		religion = sunni
+	clergymen = {
+		culture = serb
+		religion = orthodox
 		size = 125
 	}
 
+	artisans = {
+		culture = serb
+		religion = orthodox
+		size = 575
+	}
+
+	soldiers = {
+		culture = serb
+		religion = orthodox
+		size = 225
+	}
+
 	farmers = {
-		culture = bosniak
-		religion = sunni
-		size = 5825
+		culture = serb
+		religion = orthodox
+		size = 22825
 	}
 }
 #under the rule of Montenegro in 1836  
@@ -100,19 +71,19 @@
 	bureaucrats = {
 		culture = serb
 		religion = orthodox
-		size = 25
+		size = 125
 	}
 
 	officers = {
 		culture = serb
 		religion = orthodox
-		size = 25
+		size = 125
 	}
 
 	clergymen = {
 		culture = serb
 		religion = orthodox
-		size = 275
+		size = 375
 	}
 
 	artisans = {
@@ -124,117 +95,83 @@
 	soldiers = {
 		culture = serb
 		religion = orthodox
-		size = 1100
+		size = 1200
 	}
 
 	farmers = {
 		culture = serb
 		religion = orthodox
-		size = 23375
+		size = 43375
 	}
 }
 #Kosovo-Sanjak Region (52000)  #see Serbia.txt for balance of region 
 #under the rule of Ottoman Empire in 1836  
 #Pljevlja (52000/13000 POPS) #now part of Montenegro
 2577 = {
-	clergymen = {
-		culture = serb
-		religion = orthodox
-		size = 75
-	}
-
-	artisans = {
-		culture = serb
-		religion = orthodox
-		size = 250
-	}
-
-	farmers = {
-		culture = serb
-		religion = orthodox
-		size = 8175
-	}
 
 	aristocrats = {
-		culture = bosniak
-		religion = sunni
+		culture = serb
+		religion = orthodox
 		size = 250
 	}
 
 	clergymen = {
-		culture = bosniak
-		religion = sunni
-		size = 50
+		culture = serb
+		religion = orthodox
+		size = 250
 	}
 
 	artisans = {
-		culture = bosniak
-		religion = sunni
-		size = 400
+		culture = serb
+		religion = orthodox
+		size = 700
 	}
 
 	soldiers = {
-		culture = bosniak
-		religion = sunni
+		culture = serb
+		religion = orthodox
 		size = 150
 	}
 
 	farmers = {
-		culture = bosniak
-		religion = sunni
-		size = 3650
+		culture = serb
+		religion = orthodox
+		size = 18650
 	}
 }
 #Dalmatia Region (64000) #see Croatia.txt for balance of region 
 #under the rule of Austria in 1836  
 #Kotor (64000/16000 POPS) 
 2582 = {
-	clergymen = {
-		culture = croat
-		religion = catholic
-		size = 50
-	}
-
-	artisans = {
-		culture = croat
-		religion = catholic
-		size = 250
-	}
-
-	soldiers = {
-		culture = croat
-		religion = catholic
-		size = 50
-	}
 
 	farmers = {
 		culture = croat
 		religion = catholic
-		size = 4650
+		size = 5650
 	}
 
 	clergymen = {
 		culture = serb
 		religion = orthodox
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = serb
 		religion = orthodox
-		size = 550
+		size = 750
 	}
 
 	soldiers = {
 		culture = serb
 		religion = orthodox
-		size = 125
+		size = 225
 	}
 
 	farmers = {
 		culture = serb
 		religion = orthodox
-		size = 10225
+		size = 14225
 	}
 
 }

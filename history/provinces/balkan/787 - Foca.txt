@@ -1,7 +1,6 @@
 owner = TUR
 controller = TUR
-add_core = TURadd_core = RME
-add_core = BOS
+add_core = TUR
 add_core = YUGadd_core = RME
 add_core = SER
 trade_goods = coal

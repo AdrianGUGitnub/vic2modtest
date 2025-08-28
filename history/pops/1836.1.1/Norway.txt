@@ -136,10 +136,16 @@
 }
 #Jan Mayen (60/15 POPS)
 3246 = {
-	farmers = {
-		culture = swedish
+	soldiers = {
+		culture = polar_bears
 		religion = protestant
-		size = 15
+		size = 100
+	}
+
+	farmers = {
+		culture = polar_bears
+		religion = protestant
+		size = 1500
 	}
 }
 

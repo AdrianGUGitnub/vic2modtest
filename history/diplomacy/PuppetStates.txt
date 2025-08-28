@@ -90,20 +90,19 @@ vassal = {
 }
 
 # Ottoman Empire-Wallachia
-vassal = {
-	first = TUR
-	second = WAL
-	start_date = 1836.1.1
-	end_date = 1859.1.24	# Reunification of Wallachia and Moldavia
-}
+#vassal = {
+#	first = TUR
+#	second = WAL
+#	start_date = 1836.1.1
+#	end_date = 1859.1.24	# Reunification of Wallachia and Moldavia
+#}
 
 # Ottoman Empire-Moldavia
-vassal = {
-	first = TUR
-	second = MOL
-	start_date = 1836.1.1
-	end_date = 1859.1.24	# Reunification of Wallachia and Moldavia
-}
+#vassal = {
+#	first = TUR
+#	start_date = 1836.1.1
+#	end_date = 1859.1.24	# Reunification of Wallachia and Moldavia
+#}
 
 #######################
 #        INDIA        #

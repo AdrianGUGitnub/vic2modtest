@@ -3,63 +3,51 @@
 #Sarajevo (148000/37000 POPS)
 783 = {
 	aristocrats = {
-		culture = bosniak
-		religion = sunni
+		culture = serb
+		religion = orthodox
 		size = 650
 	}
 
 	bureaucrats = {
-		culture = bosniak
-		religion = sunni
+		culture = serb
+		religion = orthodox
 		size = 275
 	}
 
 	officers = {
-		culture = bosniak
-		religion = sunni
+		culture = serb
+		religion = orthodox
 		size = 225
-	}
-
-	clergymen = {
-		culture = bosniak
-		religion = sunni
-		size = 200
-	}
-
-	artisans = {
-		culture = bosniak
-		religion = sunni
-		size = 4000
-	}
-
-	soldiers = {
-		culture = bosniak
-		religion = sunni
-		size = 375
-	}
-
-	farmers = {
-		culture = bosniak
-		religion = sunni
-		size = 15475
 	}
 
 	clergymen = {
 		culture = serb
 		religion = orthodox
-		size = 100
+		size = 300
+	}
+
+	artisans = {
+		culture = serb
+		religion = orthodox
+		size = 6000
+	}
+
+	soldiers = {
+		culture = serb
+		religion = orthodox
+		size = 575
+	}
+
+	farmers = {
+		culture = serb
+		religion = orthodox
+		size = 25475
 	}
 
 	artisans = {
 		culture = serb
 		religion = orthodox
 		size = 1750
-	}
-
-	farmers = {
-		culture = serb
-		religion = orthodox
-		size = 9150
 	}
 
 	clergymen = {
@@ -69,8 +57,8 @@
 	}
 
 	artisans = {
-		culture = croat
-		religion = catholic
+		culture = serb
+		religion = orthodox
 		size = 475
 	}
 
@@ -95,33 +83,33 @@
 #Bihac (100000/25000 POPS)
 784 = {
 	aristocrats = {
-		culture = bosniak
-		religion = sunni
+		culture = croat
+		religion = catholic
 		size = 400
 	}
 
 	clergymen = {
-		culture = bosniak
-		religion = sunni
-		size = 175
+		culture = croat
+		religion = catholic
+		size = 355
 	}
 
 	artisans = {
-		culture = bosniak
-		religion = sunni
+		culture = croat
+		religion = catholic
 		size = 750
 	}
 
 	soldiers = {
-		culture = bosniak
-		religion = sunni
-		size = 250
+		culture = croat
+		religion = catholic
+		size = 450
 	}
 
 	farmers = {
-		culture = bosniak
-		religion = sunni
-		size = 16425
+		culture = croat
+		religion = catholic
+		size = 28425
 	}
 
 	clergymen = {
@@ -142,56 +130,26 @@
 		size = 3625
 	}
 
-	clergymen = {
-		culture = croat
-		religion = catholic
-		size = 50
-	}
-
 	artisans = {
 		culture = croat
 		religion = catholic
 		size = 200
-	}
-
-	farmers = {
-		culture = croat
-		religion = catholic
-		size = 2750
 	}
 }
 #Banja Luka (116000/29000 POPS)
 785 = {
 	aristocrats = {
-		culture = bosniak
-		religion = sunni
+		culture = croat
+		religion = catholic
 		size = 500
 	}
 
-	clergymen = {
-		culture = bosniak
-		religion = sunni
-		size = 50
-	}
-
 	artisans = {
-		culture = bosniak
-		religion = sunni
+		culture = croat
+		religion = catholic
 		size = 800
 	}
-
-	soldiers = {
-		culture = bosniak
-		religion = sunni
-		size = 300
-	}
-
-	farmers = {
-		culture = bosniak
-		religion = sunni
-		size = 4350
-	}
-
+	
 	clergymen = {
 		culture = serb
 		religion = orthodox
@@ -207,13 +165,13 @@
 	farmers = {
 		culture = serb
 		religion = orthodox
-		size = 18325
+		size = 8325
 	}
 
 	clergymen = {
 		culture = croat
 		religion = catholic
-		size = 75
+		size = 175
 	}
 
 	artisans = {
@@ -221,49 +179,55 @@
 		religion = catholic
 		size = 150
 	}
+	
+	soldiers = {
+		culture = croat
+		religion = catholic
+		size = 300
+	}
 
 	farmers = {
 		culture = croat
 		religion = catholic
-		size = 3775
+		size = 37775
 	}
 }
 #Tuzla (168000/42000 POPS)
 786 = {
 	aristocrats = {
-		culture = bosniak
-		religion = sunni
-		size = 700
+		culture = croat
+		religion = catholic
+		size = 350
 	}
-
-	clergymen = {
-		culture = bosniak
-		religion = sunni
-		size = 175
+	
+	aristocrats = {
+		culture = serb
+		religion = orthodox
+		size = 350
 	}
 
 	artisans = {
-		culture = bosniak
-		religion = sunni
+		culture = serb
+		religion = orthodox
 		size = 1150
 	}
 
 	soldiers = {
-		culture = bosniak
-		religion = sunni
+		culture = croat
+		religion = catholic
 		size = 450
 	}
 
-	farmers = {
-		culture = bosniak
-		religion = sunni
-		size = 14525
+	soldiers = {
+		culture = serb
+		religion = orthodox
+		size = 450
 	}
 
 	clergymen = {
 		culture = serb
 		religion = orthodox
-		size = 175
+		size = 275
 	}
 
 	artisans = {
@@ -275,7 +239,7 @@
 	farmers = {
 		culture = serb
 		religion = orthodox
-		size = 19125
+		size = 26625
 	}
 
 	clergymen = {
@@ -287,51 +251,39 @@
 	artisans = {
 		culture = croat
 		religion = catholic
-		size = 250
+		size = 350
 	}
 
 	farmers = {
 		culture = croat
 		religion = catholic
-		size = 4675
+		size = 22075
 	}
 }
 #Foca (92000/23000 POPS)
 787 = {
 	aristocrats = {
-		culture = bosniak
-		religion = sunni
+		culture = serb
+		religion = orthodox
 		size = 400
-	}
-
-	clergymen = {
-		culture = bosniak
-		religion = sunni
-		size = 75
-	}
-
-	artisans = {
-		culture = bosniak
-		religion = sunni
-		size = 600
-	}
-
-	soldiers = {
-		culture = bosniak
-		religion = sunni
-		size = 200
-	}
-
-	farmers = {
-		culture = bosniak
-		religion = sunni
-		size = 5725
 	}
 
 	clergymen = {
 		culture = serb
 		religion = orthodox
-		size = 150
+		size = 375
+	}
+
+	artisans = {
+		culture = serb
+		religion = orthodox
+		size = 600
+	}
+
+	soldiers = {
+		culture = serb
+		religion = orthodox
+		size = 400
 	}
 
 	artisans = {
@@ -343,39 +295,39 @@
 	farmers = {
 		culture = serb
 		religion = orthodox
-		size = 15300
+		size = 35300
 	}
 }
 #Mostar (104000/26000 POPS)
 788 = {
 	aristocrats = {
-		culture = bosniak
-		religion = sunni
+		culture = serb
+		religion = orthodox
 		size = 450
 	}
 
 	clergymen = {
-		culture = bosniak
-		religion = sunni
-		size = 50
+		culture = serb
+		religion = orthodox
+		size = 150
 	}
 
 	artisans = {
-		culture = bosniak
-		religion = sunni
-		size = 600
+		culture = serb
+		religion = orthodox
+		size = 800
 	}
 
 	soldiers = {
-		culture = bosniak
-		religion = sunni
+		culture = serb
+		religion = orthodox
 		size = 250
 	}
 
 	farmers = {
-		culture = bosniak
-		religion = sunni
-		size = 3650
+		culture = serb
+		religion = orthodox
+		size = 29650
 	}
 
 	clergymen = {
@@ -393,75 +345,39 @@
 	farmers = {
 		culture = croat
 		religion = catholic
-		size = 14375
-	}
-
-	clergymen = {
-		culture = serb
-		religion = orthodox
-		size = 50
-	}
-
-	artisans = {
-		culture = serb
-		religion = orthodox
-		size = 200
-	}
-
-	farmers = {
-		culture = serb
-		religion = orthodox
-		size = 5750
+		size = 4375
 	}
 }
 #Livno (136000/34000 POPS)
 789 = {
 	aristocrats = {
-		culture = bosniak
-		religion = sunni
+		culture = croat
+		religion = catholic
 		size = 350
 	}
 
 	clergymen = {
-		culture = bosniak
-		religion = sunni
-		size = 25
+		culture = croat
+		religion = catholic
+		size = 225
 	}
 
 	artisans = {
-		culture = bosniak
-		religion = sunni
-		size = 250
+		culture = croat
+		religion = catholic
+		size = 1250
 	}
 
 	soldiers = {
-		culture = bosniak
-		religion = sunni
-		size = 300
-	}
-
-	farmers = {
-		culture = bosniak
-		religion = sunni
-		size = 1100
-	}
-
-	clergymen = {
 		culture = croat
 		religion = catholic
-		size = 125
-	}
-
-	artisans = {
-		culture = croat
-		religion = catholic
-		size = 800
+		size = 400
 	}
 
 	farmers = {
 		culture = croat
 		religion = catholic
-		size = 14075
+		size = 39100
 	}
 
 	clergymen = {
@@ -479,7 +395,7 @@
 	farmers = {
 		culture = serb
 		religion = orthodox
-		size = 16300
+		size = 6300
 	}
 
 }

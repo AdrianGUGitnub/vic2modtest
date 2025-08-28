@@ -1,14 +1,7 @@
 -nombre 
 -rme_adj 
--cores RME / quedan 3 en austria
--ejercito egipto
--Barcos reino unido malta
--tropas francesas argelia
--buff serbia
--pops balcanes
--buff luxemburgo
--scandi no tiene tecnología???
--albania cores griegos
+-independizar wallachia y moldavia y buffearles  
+-odio entre rusia y turcos
 
 
 
@@ -20,8 +13,9 @@
 -algeria completa _/
 -ceuta espñola _/
 -core gibraltar españa _/
--buff marruecos
+-buff marruecos _/
 -irlanda y normandía vs gran bretaña /
+-PLC
 <América>
 -canadá francesa
 -florida española
@@ -30,6 +24,8 @@
 -ingleses del caribe -> España
 -franceses del caribe -> canadá
 -buff américa latina (sí latina)
+-idaho incivilizado para que no invada la IA canadá?
+-british columbia canadiense 100%
 <Asia>
 -arreglar pops china
 -Vietnam vs Siam 

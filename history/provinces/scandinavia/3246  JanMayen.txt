@@ -1,8 +1,5 @@
-owner = SCA
-controller = SCA
-
-add_core = SCA
-
+owner = JAN
+controller = JAN
 add_core = JAN
 trade_goods = fish
 life_rating = 35

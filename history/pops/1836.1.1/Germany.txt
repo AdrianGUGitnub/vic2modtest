@@ -81,31 +81,37 @@
 	}
 
 	clergymen = {
-		culture = danish
+		culture = swedish
 		religion = protestant
-		size = 50
+		size = 250
 	}
 
 	artisans = {
-		culture = danish
+		culture = swedish
 		religion = protestant
 		size = 200
 	}
 
 	soldiers = {
-		culture = danish
+		culture = swedish
 		religion = protestant
 		size = 50 
 	}
 
 	farmers = {
-		culture = danish
+		culture = swedish
 		religion = protestant
-		size = 4700 
+		size = 14700 
 	}
 }
 #Lauenburg (148000/37000 POPS)
 529 = {
+	artisans = {
+		culture = swedish
+		religion = protestant
+		size = 200
+	}
+	
 	aristocrats = {
 		culture = north_german
 		religion = protestant
@@ -140,6 +146,12 @@
 #Under rule of Hamburg 1836
 #Hamburg (160000/40000 POPS)
 528 = {
+	artisans = {
+		culture = swedish
+		religion = protestant
+		size = 200
+	}
+	
 	aristocrats = {
 		culture = north_german
 		religion = protestant

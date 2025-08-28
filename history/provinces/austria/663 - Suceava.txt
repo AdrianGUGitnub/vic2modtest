@@ -5,5 +5,6 @@ add_core = MOL
 add_core = ROM
 #add_core = UKR
 add_core = RUT
+add_core = RME
 trade_goods = cattle
 life_rating = 35

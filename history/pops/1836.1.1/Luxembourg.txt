@@ -5,79 +5,79 @@
 	aristocrats = {
 		culture = north_german
 		religion = catholic
-		size = 175
+		size = 2175
 	}
 
 	bureaucrats = {
 		culture = north_german
 		religion = catholic
-		size = 25
+		size = 625
 	}
 
 	clergymen = {
 		culture = north_german
 		religion = catholic
-		size = 150
+		size = 2150
 	}
 
 	artisans = {
 		culture = north_german
 		religion = catholic
-		size = 750
+		size = 3750
 	}
 
 	soldiers = {
 		culture = north_german
 		religion = catholic
-		size = 2000
+		size = 4000
 	}
 
 	farmers = {
 		culture = north_german
 		religion = catholic
-		size = 14900
+		size = 74900
 	}
 
 	aristocrats = {
 		culture = french
 		religion = catholic
-		size = 250
+		size = 2250
 	}
 
 	officers = {
 		culture = french
 		religion = catholic
-		size = 50
+		size = 250
 	}
 
 	bureaucrats = {
 		culture = french
 		religion = catholic
-		size = 50
+		size = 650
 	}
 
 	clergymen = {
 		culture = french
 		religion = catholic
-		size = 275
+		size = 1275
 	}
 
 	artisans = {
 		culture = french
 		religion = catholic
-		size = 1750
+		size = 3750
 	}
 
 	soldiers = {
 		culture = french
 		religion = catholic
-		size = 250
+		size = 4250
 	}
 
 	farmers = {
 		culture = french
 		religion = catholic
-		size = 23375
+		size = 73375
 	}
 
 }

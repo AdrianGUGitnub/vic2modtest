@@ -3,27 +3,27 @@
 #Saint Thomas (44000/11000 POPS)
 2223 = {
 	aristocrats = {
-		culture = danish
+		culture = swedish
 		religion = protestant
 		size = 200
 	}
 
 	bureaucrats = {
-		culture = danish
+		culture = swedish
 		religion = protestant
 		size = 25
 	}
 
 	artisans = {
-		culture = danish
+		culture = swedish
 		religion = protestant
 		size = 375
 	}
 
 	farmers = {
-		culture = danish
+		culture = swedish
 		religion = protestant
-		size = 400
+		size = 1000
 	}
 
 	artisans = {
@@ -35,13 +35,13 @@
 	farmers = {
 		culture = afro_caribbean
 		religion = catholic
-		size = 3350
+		size = 13350
 	}
 
 	slaves = {
 		culture = afro_caribbean
 		religion = catholic
-		size = 6500
+		size = 16500
 	}
 
 }

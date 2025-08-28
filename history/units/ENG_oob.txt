@@ -1267,7 +1267,7 @@ navy = {
 
 navy = {
 	name = "Mediterranean Fleet"
-	location = 854 #Malta
+	location = 517 #Malta
 	ship = {
 		name= "HMS Agincourt"
 		type = manowar
