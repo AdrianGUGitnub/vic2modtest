@@ -8956,73 +8956,73 @@
 #New York (440000/110000 POPS)
 232 = {
 	capitalists = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 125
 	}
 
 	clergymen = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 675
 	}
 
 	clerks = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 125
 	}
 
 	craftsmen = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 6500
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 10000
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 10000
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 10000
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 10000
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 10000
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 8375
 	}
 
 	soldiers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 2000
 	}
 
 	farmers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 95125
 	}
@@ -9034,8 +9034,8 @@
 	}
 
 	artisans = {
-		culture = yankee
-		religion = catholic
+		culture = anglo_canadian
+		religion = protestant
 		size = 4000
 	}
 
@@ -9090,25 +9090,25 @@
 #Islip (100000/25000 POPS)
 233 = {
 	clergymen = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 175
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 1250
 	}
 
 	soldiers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 250
 	}
 
 	farmers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 23325
 	}
@@ -9116,37 +9116,37 @@
 #Albany (332000/83000 POPS)
 234 = {
 	bureaucrats = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 1800
 	}
 
 	officers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 500
 	}
 
 	clergymen = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 625
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 3125
 	}
 
 	soldiers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 2000
 	}
 
 	farmers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 70775
 	}
@@ -9190,25 +9190,25 @@
 #Binghamton (352000/88000 POPS)
 235 = {
 	clergymen = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 625
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 4400
 	}
 
 	soldiers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 2000
 	}
 
 	farmers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 80975
 	}
@@ -9216,25 +9216,25 @@
 #Buffalo (244000/61000 POPS)
 236 = {
 	clergymen = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 450
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 3050
 	}
 
 	soldiers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 625
 	}
 
 	farmers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 56875
 	}
@@ -9242,25 +9242,25 @@
 #Rochester (176000/44000 POPS)
 237 = {
 	clergymen = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 325
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 2200
 	}
 
 	soldiers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 450
 	}
 
 	farmers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 41025
 	}
@@ -9268,25 +9268,25 @@
 #Syracuse (304000/76000 POPS)
 238 = {
 	clergymen = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 525
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 3800
 	}
 
 	soldiers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 2000
 	}
 
 	farmers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 69675
 	}
@@ -9294,25 +9294,25 @@
 #Watertown (116000/29000 POPS)
 239 = {
 	clergymen = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 225
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 1450
 	}
 
 	soldiers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 300
 	}
 
 	farmers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 27025
 	}
@@ -9320,25 +9320,25 @@
 #Plattsburgh (76000/19000 POPS)
 240 = {
 	clergymen = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 125
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 950
 	}
 
 	soldiers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 200
 	}
 
 	farmers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 17725
 	}
@@ -9348,55 +9348,55 @@
 #Hartford (304000/76000 POPS)
 241 = {
 	bureaucrats = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 150
 	}
 
 	officers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 75
 	}
 
 	capitalists = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 15
 	}
 
 	clergymen = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 550
 	}
 
 	clerks = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 50
 	}
 
 	craftsmen = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 550
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 3050
 	}
 
 	soldiers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 2000
 	}
 
 	farmers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 66560
 	}
@@ -9424,55 +9424,55 @@
 #Providence (104000/26000 POPS)
 242 = {
 	bureaucrats = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 50
 	}
 
 	officers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 25
 	}
 
 	capitalists = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 25
 	}
 
 	clergymen = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 175
 	}
 
 	clerks = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 75
 	}
 
 	craftsmen = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 750
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 4175
 	}
 
 	soldiers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 250
 	}
 
 	farmers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 19475
 	}
@@ -9500,79 +9500,79 @@
 #Boston (444000/111000 POPS)
 243 = {
 	bureaucrats = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 300
 	}
 
 	officers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 150
 	}
 
 	capitalists = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 350
 	}
 
 	clergymen = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 675
 	}
 
 	clerks = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 825
 	}
 
 	craftsmen = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 16250
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 10000
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 10000
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 10000
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 10000
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 7925
 	}
 
 	soldiers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 2000
 	}
 
 	farmers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 22145
 	}
@@ -9634,37 +9634,37 @@
 #New Bedford (132000/33000 POPS)
 244 = {
 	clergymen = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 225
 	}
 
 	clerks = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 25
 	}
 
 	craftsmen = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 300
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 1125
 	}
 
 	soldiers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 300
 	}
 
 	farmers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 27025
 	}
@@ -9690,25 +9690,25 @@
 #Pittsfield (84000/21000 POPS)
 245 = {
 	clergymen = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 150
 	}
 
 	artisans = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 1050
 	}
 
 	soldiers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 225
 	}
 
 	farmers = {
-		culture = yankee
+		culture = anglo_canadian
 		religion = protestant
 		size = 19575
 	}
@@ -9718,63 +9718,39 @@
 #Montpelier (284000/71000 POPS)
 246 = {
 	bureaucrats = {
-		culture = yankee
-		religion = protestant
+		culture = french_canadian
+		religion = catholic
 		size = 125
 	}
 
 	officers = {
-		culture = yankee
-		religion = protestant
+		culture = french_canadian
+		religion = catholic
 		size = 75
 	}
 
 	clergymen = {
-		culture = yankee
-		religion = protestant
+		culture = french_canadian
+		religion = catholic
 		size = 500
 	}
 
 	artisans = {
-		culture = yankee
-		religion = protestant
-		size = 3150
+		culture = french_canadian
+		religion = catholic
+		size = 3850
 	}
 
 	soldiers = {
-		culture = yankee
-		religion = protestant
-		size = 650
+		culture = french_canadian
+		religion = catholic
+		size = 1250
 	}
 
 	farmers = {
-		culture = yankee
-		religion = protestant
-		size = 58200
-	}
-
-	clergymen = {
-		culture = yankee
+		culture = french_canadian
 		religion = catholic
-		size = 50
-	}
-
-	artisans = {
-		culture = yankee
-		religion = catholic
-		size = 400
-	}
-
-	soldiers = {
-		culture = yankee
-		religion = catholic
-		size = 75
-	}
-
-	farmers = {
-		culture = yankee
-		religion = catholic
-		size = 7475
+		size = 65200
 	}
 }
 #New Hampshire Region (276000)  
@@ -9782,51 +9758,51 @@
 #Concord (POPS)
 247 = {
 	bureaucrats = {
-		culture = yankee
-		religion = protestant
+		culture = french_canadian
+		religion = catholic
 		size = 250
 	}
 
 	officers = {
-		culture = yankee
-		religion = protestant
+		culture = french_canadian
+		religion = catholic
 		size = 75
 	}
 
 	clerks = {
-		culture = yankee
-		religion = protestant
+		culture = french_canadian
+		religion = catholic
 		size = 25
 	}
 
 	craftsmen = {
-		culture = yankee
-		religion = protestant
+		culture = french_canadian
+		religion = catholic
 		size = 500
 	}
 
 	clergymen = {
-		culture = yankee
-		religion = protestant
-		size = 1150
+		culture = french_canadian
+		religion = catholic
+		size = 1250
 	}
 
 	artisans = {
-		culture = yankee
-		religion = protestant
+		culture = french_canadian
+		religion = catholic
 		size = 2925
 	}
 
 	soldiers = {
-		culture = yankee
-		religion = protestant
+		culture = french_canadian
+		religion = catholic
 		size = 2000
 	}
 
 	farmers = {
-		culture = yankee
-		religion = protestant
-		size = 62200
+		culture = french_canadian
+		religion = catholic
+		size = 63300
 	}
 }
 #Maine Region (432000)  
@@ -9834,140 +9810,93 @@
 #Lewiston (240000/60000 POPS)
 248 = {
 	bureaucrats = {
-		culture = yankee
-		religion = protestant
+		culture = french_canadian
+		religion = catholic
 		size = 175
 	}
 
 	officers = {
-		culture = yankee
-		religion = protestant
+		culture = french_canadian
+		religion = catholic
 		size = 100
 	}
 
 	clergymen = {
-		culture = yankee
-		religion = protestant
+		culture = french_canadian
+		religion = catholic
 		size = 450
 	}
 
 	artisans = {
-		culture = yankee
-		religion = protestant
+		culture = french_canadian
+		religion = catholic
 		size = 3000
 	}
 
 	soldiers = {
-		culture = yankee
-		religion = protestant
-		size = 600
+		culture = french_canadian
+		religion = catholic
+		size = 1150
 	}
 
 	farmers = {
-		culture = yankee
-		religion = protestant
+		culture = french_canadian
+		religion = catholic
 		size = 55675
 	}
 }
 #Bangor (156000/44000 POPS)
 249 = {
-	clergymen = {
-		culture = yankee
-		religion = protestant
-		size = 250
-	}
-
-	artisans = {
-		culture = yankee
-		religion = protestant
-		size = 1900
-	}
-
-	soldiers = {
-		culture = yankee
-		religion = protestant
-		size = 375
-	}
-
-	farmers = {
-		culture = yankee
-		religion = protestant
-		size = 35475
-	}
 
 	clergymen = {
 		culture = french_canadian
 		religion = catholic
-		size = 50
+		size = 350
 	}
 
 	artisans = {
 		culture = french_canadian
 		religion = catholic
-		size = 300
+		size = 1300
 	}
 
 	soldiers = {
 		culture = french_canadian
 		religion = catholic
-		size = 75
+		size = 975
 	}
 
 	farmers = {
 		culture = french_canadian
 		religion = catholic
-		size = 5575
+		size = 50575
 	}
 }
 #ruled by the UK
 #Caribou (36000/9000 POPS)
 250 = {
 	clergymen = {
-		culture = yankee
-		religion = protestant
-		size = 75
+		culture = french_canadian
+		religion = catholic
+		size = 675
 	}
 
 	artisans = {
-		culture = yankee
-		religion = protestant
-		size = 250
+		culture = french_canadian
+		religion = catholic
+		size = 650
 	}
 
 	soldiers = {
-		culture = yankee
-		religion = protestant
-		size = 50
+		culture = french_canadian
+		religion = catholic
+		size = 750
 	}
 
 	farmers = {
-		culture = yankee
-		religion = protestant
-		size = 4625
-	}
-
-	clergymen = {
-		culture = anglo_canadian
-		religion = protestant
-		size = 50
-	}
-
-	artisans = {
-		culture = anglo_canadian
-		religion = protestant
-		size = 200
-	}
-
-	soldiers = {
-		culture = anglo_canadian
-		religion = protestant
-		size = 25
-	}
-
-	farmers = {
-		culture = anglo_canadian
-		religion = protestant
-		size = 3725
+		culture = french_canadian
+		religion = catholic
+		size = 49625
 	}
 
 }

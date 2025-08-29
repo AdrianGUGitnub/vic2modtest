@@ -1,0 +1,79 @@
+leader = {
+	name = "Manuelle François"
+	date = 1837.1.1
+	type = land
+	personality = resolute
+	background = gifted_administrator
+	prestige = 0.3
+}
+leader = {
+	name = "Luis François"
+	date = 1837.1.1
+	type = land
+	personality = resolute
+	background = gifted_administrator
+	prestige = 0.3
+}
+
+
+
+
+army = {
+	name = "L'armee Quebequose"
+	location = 65
+	regiment = {
+		name= "1. Brigade de Infantarie"
+		type = infantry
+		home = 65
+	}
+	
+	regiment = {
+		name= "2. Brigade de Infantarie"
+		type = infantry
+		home = 64
+	}
+	
+	regiment = {
+		name= "3. Brigade de Infantarie"
+		type = infantry
+		home = 63
+	}
+	
+	regiment = {
+		name= "4. Brigade de Infantarie"
+		type = infantry
+		home = 62
+	}
+	
+	regiment = {
+		name= "5. Brigade de Infantarie"
+		type = infantry
+		home = 61
+	}
+
+	regiment = {
+		name= "1. Brigade de Caballarie"
+		type = cuirassier
+		home = 66
+	}
+}
+
+navy = {
+	name = "Transport fleet"
+	location = 524
+	ship = {
+		name= "1o"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "2o"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "3o"
+		type = clipper_transport
+	}
+
+}
