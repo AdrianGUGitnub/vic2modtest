@@ -49,7 +49,8 @@ FRA = {
 }
 
 TUR = {
-	value = 25
+	value = -125
+	level = 0
 }
 
 SPA = {
@@ -199,7 +200,7 @@ leader = {
 
 army = {
 	name = "Army Corps of the Guard"
-	location = 354
+	location = 1006
 	regiment = {
 		name= "1.1-ya Gvardeiskaya Pekhotnaya Diviziya"
 		type = infantry
@@ -383,7 +384,7 @@ army = {
 
 army = {
 	name = "1. Line Corps"
-	location = 713
+	location = 962
 	regiment = {
 		name= "1.1-ya Pekhotnaya Diviziya"
 		type = infantry
@@ -442,7 +443,7 @@ army = {
 
 army = {
 	name = "Reserve Cavalry Corps"
-	location = 706
+	location = 954
 	regiment = {
 		name= "1.2-ya Kavalerijskaya Diviziya"
 		type = cuirassier

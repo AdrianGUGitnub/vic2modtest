@@ -3,62 +3,62 @@
 #Riga (220000/55000 POPS)  
 354 = {
 	clergymen = {
-		culture = latvian
-		religion = protestant
-		size = 325
+		culture = lithuanian
+		religion = catholic
+		size = 1325
 	}
 
 	artisans = {
-		culture = latvian
-		religion = protestant
-		size = 1500
+		culture = lithuanian
+		religion = catholic
+		size = 4500
 	}
 
 	soldiers = {
-		culture = latvian
-		religion = protestant
-		size = 400
+		culture = lithuanian
+		religion = catholic
+		size = 1400
 	}
 
 	farmers = {
-		culture = latvian
-		religion = protestant
-		size = 38775
+		culture = lithuanian
+		religion = catholic
+		size = 48775
 	}
 
 	aristocrats = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 650
 	}
 
 	bureaucrats = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 200
 	}
 
 	officers = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 250
 	}
 
 	clergymen = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 75
 	}
 
 	artisans = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 6725
 	}
 
 	soldiers = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 100
 	}
 
@@ -105,9 +105,9 @@
 	}
 
 	artisans = {
-		culture = ashkenazi
-		religion = jewish
-		size = 2875
+		culture = lithuanian
+		religion = catholic
+		size = 3875
 	}
 
 	soldiers = {
@@ -119,50 +119,50 @@
 #Valmeira (516000/129000 POPS)  
 355 = {
 	clergymen = {
-		culture = latvian
-		religion = protestant
-		size = 1100
+		culture = lithuanian
+		religion = catholic
+		size = 2100
 	}
 
 	artisans = {
-		culture = latvian
-		religion = protestant
-		size = 3350
+		culture = lithuanian
+		religion = catholic
+		size = 4350
 	}
 
 	soldiers = {
-		culture = latvian
-		religion = protestant
-		size = 1150
+		culture = lithuanian
+		religion = catholic
+		size = 1450
 	}
 
 	farmers = {
-		culture = latvian
-		religion = protestant
-		size = 106500
+		culture = lithuanian
+		religion = catholic
+		size = 116500
 	}
 
 	aristocrats = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 1250
 	}
 
 	clergymen = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 50
 	}
 
 	artisans = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 600
 	}
 
 	soldiers = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 100
 	}
 
@@ -253,50 +253,50 @@
 #Daugavpils (136000/34000 POPS)  
 356 = {
 	clergymen = {
-		culture = latvian
-		religion = protestant
-		size = 175
+		culture = lithuanian
+		religion = catholic
+		size = 1175
 	}
 
 	artisans = {
-		culture = latvian
-		religion = protestant
-		size = 650
+		culture = lithuanian
+		religion = catholic
+		size = 1650
 	}
 
 	soldiers = {
-		culture = latvian
-		religion = protestant
-		size = 250
+		culture = lithuanian
+		religion = catholic
+		size = 1250
 	}
 
 	farmers = {
-		culture = latvian
-		religion = protestant
-		size = 26675
+		culture = lithuanian
+		religion = catholic
+		size = 56675
 	}
 
 	aristocrats = {
-		culture = north_german
-		religion = protestant
-		size = 700
+		culture = lithuanian
+		religion = catholic
+		size = 1700
 	}
 
 	clergymen = {
 		culture = north_german
-		religion = protestant
-		size = 50
+		religion = catholic
+		size = 250
 	}
 
 	artisans = {
-		culture = north_german
-		religion = protestant
-		size = 2200
+		culture = lithuanian
+		religion = catholic
+		size = 3200
 	}
 
 	soldiers = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 50
 	}
 
@@ -357,50 +357,50 @@
 #Jelgava (128000/32000 POPS)  
 357 = {
 	clergymen = {
-		culture = latvian
-		religion = protestant
-		size = 225
+		culture = lithuanian
+		religion = catholic
+		size = 1225
 	}
 
 	artisans = {
-		culture = latvian
-		religion = protestant
-		size = 250
+		culture = lithuanian
+		religion = catholic
+		size = 1250
 	}
 
 	soldiers = {
-		culture = latvian
-		religion = protestant
-		size = 250
+		culture = lithuanian
+		religion = catholic
+		size = 1250
 	}
 
 	farmers = {
-		culture = latvian
-		religion = protestant
-		size = 28275
+		culture = lithuanian
+		religion = catholic
+		size = 128275
 	}
 
 	aristocrats = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 1150
 	}
 
 	clergymen = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 50
 	}
 
 	artisans = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 750
 	}
 
 	soldiers = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 50
 	}
 
@@ -432,56 +432,50 @@
 358 = {
 	clergymen = {
 		culture = ugrian
-		religion = protestant
-		size = 225
+		religion = catholic
+		size = 1225
 	}
 
 	artisans = {
-		culture = latvian
-		religion = protestant
-		size = 300
+		culture = lithuanian
+		religion = catholic
+		size = 1300
 	}
 
 	soldiers = {
-		culture = latvian
-		religion = protestant
-		size = 275
+		culture = lithuanian
+		religion = catholic
+		size = 1275
 	}
 
 	farmers = {
-		culture = latvian
-		religion = protestant
-		size = 29450
+		culture = lithuanian
+		religion = catholic
+		size = 94450
 	}
 
 	aristocrats = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 1200
 	}
 
 	clergymen = {
-		culture = north_german
-		religion = protestant
-		size = 50
+		culture = lithuanian
+		religion = catholic
+		size = 150
 	}
 
 	artisans = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 700
 	}
 
 	soldiers = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 50
-	}
-
-	farmers = {
-		culture = estonian
-		religion = protestant
-		size = 1500
 	}
 
 	clergymen = {
@@ -511,50 +505,50 @@
 #Liepaja (96000/24000 POPS)  
 359 = {
 	clergymen = {
-		culture = latvian
-		religion = protestant
-		size = 175
+		culture = lithuanian
+		religion = catholic
+		size = 1175
 	}
 
 	artisans = {
-		culture = latvian
-		religion = protestant
-		size = 150
+		culture = lithuanian
+		religion = catholic
+		size = 1150
 	}
 
 	soldiers = {
-		culture = latvian
-		religion = protestant
-		size = 200
+		culture = lithuanian
+		religion = catholic
+		size = 1200
 	}
 
 	farmers = {
-		culture = latvian
-		religion = protestant
-		size = 21475
+		culture = lithuanian
+		religion = catholic
+		size = 83475
 	}
 
 	aristocrats = {
-		culture = north_german
-		religion = protestant
+		culture = lithuanian
+		religion = catholic
 		size = 550
 	}
 
 	clergymen = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 25
 	}
 
 	artisans = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 400
 	}
 
 	soldiers = {
 		culture = north_german
-		religion = protestant
+		religion = catholic
 		size = 25
 	}
 

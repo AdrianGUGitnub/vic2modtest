@@ -1,0 +1,343 @@
+leader = {
+	name = "Grzegorz"
+	date = 1838.1.1
+	type = land
+	personality = diplomatic
+	background = war_college
+	prestige = 0.1
+}
+
+leader = {
+	name = "Slawomir Zbignew"
+	date = 1837.1.1
+	type = land
+	personality = expert
+	background = war_college
+	prestige = 0.0
+}
+
+leader = {
+	name = "Wojtek"
+	date = 1836.1.1
+	type = land
+	personality = efficient
+	background = rising_star
+	prestige = 0.0
+}
+
+#Army
+army = {
+	name = "Guards of the West"
+	location = 700
+	regiment = {
+		name= "1. Guards"
+		type = guard
+		home = 693
+	}
+
+	regiment = {
+		name= "2. Guards"
+		type = guard
+		home = 696
+	}
+
+	regiment = {
+		name= "3. Guards"
+		type = guard
+		home = 699
+	}
+
+	regiment = {
+		name= "4. Guards"
+		type = guard
+		home = 699
+	}
+
+	regiment = {
+		name= "5. Guards"
+		type = guard
+		home = 701
+	}
+
+	regiment = {
+		name= "6. Guards"
+		type = guard
+		home = 701
+	}
+
+	regiment = {
+		name= "1. Engeniir"
+		type = engineer
+		home = 712
+	}
+}
+
+army = {
+	name = "Wojska Ladowe"
+	location = 711
+	
+	regiment = {
+		name= "Infantry"
+		type = infantry
+		home = 717
+	}
+	
+	regiment = {
+		name= "Infantry"
+		type = infantry
+		home = 704
+	}	
+	
+	regiment = {
+		name= "Infantry"
+		type = infantry
+		home = 714
+	}
+	
+	regiment = {
+		name= "Infantry"
+		type = infantry
+		home = 713
+	}
+
+	regiment = {
+		name= "1. Artillery"
+		type = artillery
+		home = 715
+	}
+	
+	regiment = {
+		name= "2. Artillery"
+		type = artillery
+		home = 716
+	}
+	
+	regiment = {
+		name= "3. Artillery"
+		type = artillery
+		home = 705
+	}	
+	
+	regiment = {
+		name= "4. Artillery"
+		type = artillery
+		home = 706
+	}
+	
+	regiment = {
+		name= "5. Artillery"
+		type = artillery
+		home = 707
+	}
+	
+	regiment = {
+		name= "1. Hussa"
+		type = hussar
+		home = 703
+	}
+}
+
+army = {
+	name = "Wojska Ladowe 2"
+	location = 940
+	
+	regiment = {
+		name= "Infantry"
+		type = infantry
+		home = 717
+	}
+	
+	regiment = {
+		name= "Infantry"
+		type = infantry
+		home = 704
+	}	
+	
+	regiment = {
+		name= "Infantry"
+		type = infantry
+		home = 714
+	}
+	
+	regiment = {
+		name= "Infantry"
+		type = infantry
+		home = 713
+	}
+
+	regiment = {
+		name= "1. Artillery"
+		type = artillery
+		home = 715
+	}
+	
+	regiment = {
+		name= "2. Artillery"
+		type = artillery
+		home = 716
+	}
+	
+	regiment = {
+		name= "3. Artillery"
+		type = artillery
+		home = 705
+	}	
+	
+	regiment = {
+		name= "4. Artillery"
+		type = artillery
+		home = 706
+	}
+	
+	regiment = {
+		name= "5. Artillery"
+		type = artillery
+		home = 707
+	}
+	
+	regiment = {
+		name= "1. Hussa"
+		type = hussar
+		home = 703
+	}
+}
+
+army = {
+	name = "Wojska Ladowe 3"
+	location = 940
+	
+	regiment = {
+		name= "Infantry"
+		type = infantry
+		home = 717
+	}
+	
+	regiment = {
+		name= "Infantry"
+		type = infantry
+		home = 704
+	}	
+	
+	regiment = {
+		name= "Infantry"
+		type = infantry
+		home = 714
+	}
+	
+	regiment = {
+		name= "Infantry"
+		type = infantry
+		home = 713
+	}
+
+	regiment = {
+		name= "1. Artillery"
+		type = artillery
+		home = 715
+	}
+	
+	regiment = {
+		name= "2. Artillery"
+		type = artillery
+		home = 716
+	}
+	
+	regiment = {
+		name= "3. Artillery"
+		type = artillery
+		home = 705
+	}	
+	
+	regiment = {
+		name= "4. Artillery"
+		type = artillery
+		home = 706
+	}
+	
+	regiment = {
+		name= "5. Artillery"
+		type = artillery
+		home = 707
+	}
+	
+	regiment = {
+		name= "1. Hussa"
+		type = hussar
+		home = 703
+	}
+}
+
+
+army = {
+	name = "Alated Hussars or sms"
+	location = 718
+		
+	regiment = {
+		name= "1. Hussar"
+		type = hussar
+		home = 708
+	}
+	
+	regiment = {
+		name= "2. Hussar"
+		type = hussar
+		home = 709
+	}
+	
+	regiment = {
+		name= "3. Hussar"
+		type = hussar
+		home = 710
+	}
+	
+	regiment = {
+		name= "4. Hussar"
+		type = hussar
+		home = 711
+	}
+}
+
+navy = {
+	name = "Armada de Cuba"
+	location = 2212
+	
+	ship = {
+		name = "Santiago"
+		type = manowar
+	}
+	
+	ship = {
+		name = "Hespérides"
+		type = manowar
+	}
+	
+	ship = {
+		name = "Centinela"
+		type = manowar
+	}
+	
+	ship = {
+		name = "Isla de Cuba"
+		type = frigate
+	}
+	
+	ship = {
+		name = "Cristóbal Colón"
+		type = frigate
+	}
+	
+	ship = {
+		name= "1a Flotilla de Transporte"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "2a Flotilla de Transporte"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "3a Flotilla de Transporte"
+		type = clipper_transport
+	}
+}

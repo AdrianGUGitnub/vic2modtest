@@ -917,15 +917,15 @@
 	}
 
 	clergymen = {
-		culture = finnish
+		culture = swedish
 		religion = animist
 		size = 10
 	}
 
 	farmers = {
-		culture = finnish
+		culture = swedish
 		religion = animist
-		size = 490
+		size = 1490
 	}
 }
 #Kandalasksha (7000/1750 POPS)
@@ -1829,25 +1829,25 @@
 	}
 
 	clergymen = {
-		culture = finnish
+		culture = swedish
 		religion = protestant
 		size = 175
 	}
 
 	artisans = {
-		culture = finnish
+		culture = swedish
 		religion = protestant
 		size = 8000
 	}
 
 	soldiers = {
-		culture = finnish
+		culture = swedish
 		religion = protestant
 		size = 225
 	}
 
 	farmers = {
-		culture = finnish
+		culture = swedish
 		religion = protestant
 		size = 13600
 	}

@@ -11,7 +11,7 @@
 	artisans = {
 		culture = estonian
 		religion = protestant
-		size = 750
+		size = 1750
 	}
 
 	soldiers = {
@@ -23,23 +23,23 @@
 	farmers = {
 		culture = estonian
 		religion = protestant
-		size = 34925
+		size = 44925
 	}
 
 	aristocrats = {
-		culture = north_german
+		culture = estonian
 		religion = protestant
 		size = 375
 	}
 
 	bureaucrats = {
-		culture = north_german
+		culture = estonian
 		religion = protestant
 		size = 75
 	}
 
 	officers = {
-		culture = north_german
+		culture = estonian
 		religion = protestant
 		size = 125
 	}
@@ -51,9 +51,9 @@
 	}
 
 	artisans = {
-		culture = north_german
+		culture = estonian
 		religion = protestant
-		size = 825
+		size = 1825
 	}
 
 	soldiers = {
@@ -139,7 +139,7 @@
 	soldiers = {
 		culture = estonian
 		religion = protestant
-		size = 450
+		size = 650
 	}
 
 	farmers = {
@@ -149,7 +149,7 @@
 	}
 
 	aristocrats = {
-		culture = russian
+		culture = estonian
 		religion = orthodox
 		size = 800
 	}
@@ -161,9 +161,9 @@
 	}
 
 	artisans = {
-		culture = russian
+		culture = estonian
 		religion = orthodox
-		size = 100
+		size = 1100
 	}
 
 	soldiers = {
@@ -181,25 +181,25 @@
 #Parnu (92000/23000 POPS)  
 351 = {
 	aristocrats = {
-		culture = north_german
+		culture = swedish
 		religion = protestant
 		size = 350
 	}
 
 	clergymen = {
-		culture = north_german
+		culture = swedish
 		religion = protestant
 		size = 50
 	}
 
 	artisans = {
-		culture = north_german
+		culture = swedish
 		religion = protestant
 		size = 550
 	}
 
 	soldiers = {
-		culture = north_german
+		culture = swedish
 		religion = protestant
 		size = 50
 	}
@@ -231,25 +231,25 @@
 #Tartu/Dorpat (156000/39000 POPS)  
 352 = {
 	aristocrats = {
-		culture = north_german
+		culture = swedish
 		religion = protestant
 		size = 350
 	}
 
 	clergymen = {
-		culture = north_german
+		culture = swedish
 		religion = protestant
 		size = 50
 	}
 
 	artisans = {
-		culture = north_german
+		culture = swedish
 		religion = protestant
 		size = 550
 	}
 
 	soldiers = {
-		culture = north_german
+		culture = swedish
 		religion = protestant
 		size = 50
 	}
@@ -275,7 +275,7 @@
 	farmers = {
 		culture = estonian
 		religion = protestant
-		size = 34500
+		size = 41500
 	}
 
 	clergymen = {
@@ -305,25 +305,25 @@
 #Kuressaare (16000/4000 POPS)  
 353 = {
 	aristocrats = {
-		culture = north_german
+		culture = swedish
 		religion = protestant
 		size = 80
 	}
 
 	clergymen = {
-		culture = north_german
+		culture = swedish
 		religion = protestant
 		size = 10
 	}
 
 	artisans = {
-		culture = north_german
+		culture = swedish
 		religion = protestant
 		size = 50
 	}
 
 	soldiers = {
-		culture = north_german
+		culture = swedish
 		religion = protestant
 		size = 10
 	}
@@ -349,7 +349,7 @@
 	farmers = {
 		culture = estonian
 		religion = protestant
-		size = 3625
+		size = 13625
 	}
 
 }

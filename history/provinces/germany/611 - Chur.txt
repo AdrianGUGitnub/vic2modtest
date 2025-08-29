@@ -2,4 +2,4 @@ owner = SWI
 controller = SWI
 add_core = SWIadd_core = RME
 trade_goods = cattle
-life_rating = 40
+life_rating = 35

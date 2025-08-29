@@ -222,7 +222,7 @@ army = {
 
 army = {
 	name = "II. Armee"
-	location = 702
+	location = 637
 	regiment = {
 		name= "1.6. Infanteriedivision"
 		type = infantry

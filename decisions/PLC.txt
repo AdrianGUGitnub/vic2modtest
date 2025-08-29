@@ -1,0 +1,28 @@
+political_decisions = {
+	integrate_byelorussians = {
+		potential = {
+			tag = PLC
+			war = no
+			OR = {
+				government = absolute_monarchy
+			}
+			NOT = {
+				has_country_flag = dual_monarchy_done
+			}
+		}
+	
+		allow = {
+			state_n_government = 1
+			associationism = 1
+			romanticism = 1
+		}
+	
+		effect = {
+			add_accepted_culture = byelorussian
+			set_country_flag = dual_monarchy_done
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

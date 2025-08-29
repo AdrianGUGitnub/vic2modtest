@@ -4712,51 +4712,51 @@
 #Konigsberg (484000/121000 POPS)
 695 = {
 	aristocrats = {
-		culture = north_german
-		religion = protestant
-		size = 2250 
+		culture = lithuanian
+		religion = catholic
+		size = 2350 
 	}
 
 	bureaucrats = {
-		culture = north_german
-		religion = protestant
-		size = 1300
+		culture = lithuanian
+		religion = catholic
+		size = 1400
 	}
 
 	officers = {
-		culture = north_german
-		religion = protestant
-		size = 250  
+		culture = lithuanian
+		religion = catholic
+		size = 260  
 	}
 
 	clergymen = {
-		culture = north_german
-		religion = protestant
-		size = 825  
+		culture = lithuanian
+		religion = catholic
+		size = 1825  
 	}
 
 	artisans = {
-		culture = north_german
-		religion = protestant
-		size = 10000
+		culture = lithuanian
+		religion = catholic
+		size = 12000
 	}
 
 	artisans = {
-		culture = north_german
-		religion = protestant
-		size = 5000
+		culture = lithuanian
+		religion = catholic
+		size = 5300
 	}
 
 	soldiers = {
-		culture = north_german
-		religion = protestant
-		size = 3300   
+		culture = lithuanian
+		religion = catholic
+		size = 3600   
 	}
 
 	farmers = {
-		culture = north_german
-		religion = protestant
-		size = 68575
+		culture = lithuanian
+		religion = catholic
+		size = 88575
 	}
 
 	clergymen = {
@@ -4818,61 +4818,37 @@
 		religion = protestant
 		size = 4625 
 	}
-
-	clergymen = {
-		culture = lithuanian
-		religion = protestant
-		size = 50
-	}
-
-	artisans = {
-		culture = lithuanian
-		religion = protestant
-		size = 250
-	}
-
-	soldiers = {
-		culture = lithuanian
-		religion = protestant
-		size = 50 
-	}
-
-	farmers = {
-		culture = lithuanian
-		religion = protestant
-		size = 5650
-	}
 }
 #Gumbinnen (228000/57000 POPS) #now part of Russia 
 697 = {
 	aristocrats = {
-		culture = north_german
-		religion = protestant
+		culture = lithuanian
+		religion = catholic
 		size = 1100 
 	}
 
 	clergymen = {
-		culture = north_german
-		religion = protestant
-		size = 475   
+		culture = lithuanian
+		religion = catholic
+		size = 1475   
 	}
 
 	artisans = {
-		culture = north_german
-		religion = protestant
-		size = 2600
+		culture = lithuanian
+		religion = catholic
+		size = 3600
 	}
 
 	soldiers = {
-		culture = north_german
-		religion = protestant
-		size = 550  
+		culture = lithuanian
+		religion = catholic
+		size = 1550  
 	}
 
 	farmers = {
-		culture = north_german
-		religion = protestant
-		size = 47275
+		culture = lithuanian
+		religion = catholic
+		size = 77275
 	}
 
 	clergymen = {
@@ -4896,30 +4872,12 @@
 	farmers = {
 		culture = polish
 		religion = protestant
-		size = 1850 
-	}
-
-	clergymen = {
-		culture = lithuanian
-		religion = protestant
-		size = 25 
+		size = 2850 
 	}
 
 	artisans = {
 		culture = lithuanian
 		religion = protestant
 		size = 150
-	}
-
-	soldiers = {
-		culture = lithuanian
-		religion = protestant
-		size = 25 
-	}
-
-	farmers = {
-		culture = lithuanian
-		religion = protestant
-		size = 3800 
 	}
 }

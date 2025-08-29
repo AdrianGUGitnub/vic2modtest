@@ -11,7 +11,7 @@
 	bureaucrats = {
 		culture = romanian
 		religion = orthodox
-		size = 225 
+		size = 325 
 	}
 
 	officers = {
@@ -23,7 +23,7 @@
 	clergymen = {
 		culture = romanian
 		religion = orthodox
-		size = 700 
+		size = 900 
 	}
 
 	artisans = {
@@ -35,61 +35,13 @@
 	soldiers = {
 		culture = romanian
 		religion = orthodox
-		size = 750 
+		size = 1750 
 	}
 
 	farmers = {
 		culture = romanian
 		religion = orthodox
-		size = 56750 
-	}
-
-	clergymen = {
-		culture = ashkenazi
-		religion = jewish
-		size = 75     
-	}
-
-	artisans = {
-		culture = ashkenazi
-		religion = jewish
-		size = 1600
-	}
-
-	soldiers = {
-		culture = ashkenazi
-		religion = jewish
-		size = 75  
-	}
-
-	farmers = {
-		culture = ashkenazi
-		religion = jewish
-		size = 6250    
-	}
-
-	clergymen = {
-		culture = turkish #gagauz
-		religion = orthodox
-		size = 75  
-	}
-
-	artisans = {
-		culture = turkish
-		religion = orthodox
-		size = 250
-	}
-
-	soldiers = {
-		culture = turkish
-		religion = orthodox
-		size = 50  
-	}
-
-	farmers = {
-		culture = turkish
-		religion = orthodox
-		size = 4625  
+		size = 86750 
 	}
 }
 #Balti (320000/80000 POPS)  
@@ -97,15 +49,21 @@
 	aristocrats = {
 		culture = romanian
 		religion = orthodox
-		size = 1300 
+		size = 2300 
 	}
 
 	clergymen = {
 		culture = romanian
 		religion = orthodox
-		size = 700  
+		size = 2700  
 	}
 
+	artisans = {
+		culture = romanian
+		religion = orthodox
+		size = 3600
+	}
+	
 	artisans = {
 		culture = romanian
 		religion = orthodox
@@ -115,36 +73,12 @@
 	soldiers = {
 		culture = romanian
 		religion = orthodox
-		size = 725 
+		size = 1725 
 	}
 
 	farmers = {
 		culture = romanian
 		religion = orthodox
-		size = 65675
-	}
-
-	clergymen = {
-		culture = ashkenazi
-		religion = jewish
-		size = 75     
-	}
-
-	artisans = {
-		culture = ashkenazi
-		religion = jewish
-		size = 1800
-	}
-
-	soldiers = {
-		culture = ashkenazi
-		religion = jewish
-		size = 75  
-	}
-
-	farmers = {
-		culture = ashkenazi
-		religion = jewish
-		size = 7050   
+		size = 95675
 	}
 }

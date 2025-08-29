@@ -468,7 +468,7 @@ army = {
 
 army = {
 	name = "III. Korps"
-	location = 695
+	location = 680
 	regiment = {
 		name= "XIII. Linieninfanteriebrigade"
 		type = infantry
@@ -701,7 +701,7 @@ army = {
 
 navy = {
 	name = "Königlich Preußische Marine"
-	location = 690
+	location = 680
 	ship = {
 		name= "1. Klipperflottille"
 		type = clipper_transport

@@ -1,0 +1,55 @@
+
+leader = {
+	name = "Rye"
+	date = 1836.1.1
+	type = land
+	personality = daring
+	background = adventurer
+}
+
+army = {
+	name = "Danske Haeren"
+	location = 350
+	regiment = {
+		name= "1.1. Infanteridivision"
+		type = infantry
+		home = 372
+	}
+
+	regiment = {
+		name= "1.1. Kavalleridivision"
+		type = dragoon
+		home = 373
+	}
+
+}
+
+navy = {
+	name = "Royal Navy"
+	location = 349
+	ship = {
+		name= "Frederik den sjette"
+		type = manowar
+	}
+
+	ship = {
+		name= "Diana"
+		type = frigate
+	}
+
+	ship = {
+		name= "Freja"
+		type = frigate
+	}
+
+	ship = {
+		name= "Fylla"
+		type = frigate
+	}
+	ship = {
+		name= "1st Transport Flotilla"
+		type = clipper_transport
+	}
+
+}
+

@@ -51,7 +51,7 @@ vassal = {
 
 # Denmark-Holstein
 vassal = {
-	first = DEN
+	first = SCA
 	second = HOL
 	start_date = 1773.1.1
 	end_date = 1864.10.30
@@ -291,4 +291,12 @@ vassal = {
 	second = HDJ
 	start_date = 1861.1.1
 	end_date = 1936.1.1
+}
+
+# Scandi - Estonia 
+vassal = {
+	first = SCA
+	second = EST
+	start_date = 1831.1.1
+	end_date = 1996.1.1
 }
