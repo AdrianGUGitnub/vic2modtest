@@ -11,7 +11,7 @@
 	bureaucrats = {
 		culture = central_american
 		religion = catholic
-		size = 175
+		size = 875
 	}
 
 	officers = {
@@ -23,7 +23,7 @@
 	clergymen = {
 		culture = central_american
 		religion = catholic
-		size = 275
+		size = 475
 	}
 
 	artisans = {
@@ -41,7 +41,7 @@
 	farmers = {
 		culture = central_american
 		religion = catholic
-		size = 23350
+		size = 33350
 	}
 
 	clergymen = {
@@ -79,7 +79,7 @@
 	clergymen = {
 		culture = central_american
 		religion = catholic
-		size = 75
+		size = 475
 	}
 
 	artisans = {
@@ -121,7 +121,7 @@
 	farmers = {
 		culture = mayan
 		religion = catholic
-		size = 19625
+		size = 39625
 	}
 }
 #Puerto Barrios (72000/18000 POPS)
@@ -159,25 +159,25 @@
 	clergymen = {
 		culture = mayan
 		religion = catholic
-		size = 50
+		size = 550
 	}
 
 	artisans = {
 		culture = mayan
 		religion = catholic
-		size = 600
+		size = 1600
 	}
 
 	soldiers = {
 		culture = mayan
 		religion = catholic
-		size = 125
+		size = 625
 	}
 
 	farmers = {
 		culture = mayan
 		religion = catholic
-		size = 11225
+		size = 31225
 	}
 }
 #Sayaxche (16000/4000 POPS)
@@ -215,25 +215,25 @@
 	clergymen = {
 		culture = mayan
 		religion = catholic
-		size = 25
+		size = 625
 	}
 
 	artisans = {
 		culture = mayan
 		religion = catholic
-		size = 150
+		size = 750
 	}
 
 	soldiers = {
 		culture = mayan
 		religion = catholic
-		size = 25
+		size = 1125
 	}
 
 	farmers = {
 		culture = mayan
 		religion = catholic
-		size = 2800
+		size = 32800
 	}
 
 }

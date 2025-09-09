@@ -11,7 +11,7 @@
 	bureaucrats = {
 		culture = north_andean
 		religion = catholic
-		size = 125
+		size = 525
 	}
 
 	officers = {
@@ -23,7 +23,7 @@
 	clergymen = {
 		culture = north_andean
 		religion = catholic
-		size = 400
+		size = 1400
 	}
 
 	artisans = {
@@ -35,13 +35,13 @@
 	soldiers = {
 		culture = north_andean
 		religion = catholic
-		size = 1100
+		size = 3100
 	}
 
 	farmers = {
 		culture = north_andean
 		religion = catholic
-		size = 40725
+		size = 60725
 	}
 
 	clergymen = {
@@ -79,13 +79,13 @@
 	aristocrats = {
 		culture = north_andean
 		religion = catholic
-		size = 125
+		size = 525
 	}
 
 	clergymen = {
 		culture = north_andean
 		religion = catholic
-		size = 50
+		size = 500
 	}
 
 	artisans = {
@@ -103,7 +103,7 @@
 	farmers = {
 		culture = north_andean
 		religion = catholic
-		size = 3575
+		size = 33575
 	}
 
 	clergymen = {
@@ -141,19 +141,19 @@
 	aristocrats = {
 		culture = north_andean
 		religion = catholic
-		size = 225
+		size = 425
 	}
 
 	clergymen = {
 		culture = north_andean
 		religion = catholic
-		size = 75
+		size = 775
 	}
 
 	artisans = {
 		culture = north_andean
 		religion = catholic
-		size = 450
+		size = 1000
 	}
 
 	soldiers = {
@@ -165,7 +165,7 @@
 	farmers = {
 		culture = north_andean
 		religion = catholic
-		size = 8200
+		size = 28200
 	}
 
 	clergymen = {
@@ -203,19 +203,19 @@
 	aristocrats = {
 		culture = north_andean
 		religion = catholic
-		size = 200
+		size = 300
 	}
 
 	clergymen = {
 		culture = north_andean
 		religion = catholic
-		size = 75
+		size = 775
 	}
 
 	artisans = {
 		culture = north_andean
 		religion = catholic
-		size = 450
+		size = 1000
 	}
 
 	soldiers = {
@@ -227,7 +227,7 @@
 	farmers = {
 		culture = north_andean
 		religion = catholic
-		size = 7275
+		size = 27275
 	}
 
 	clergymen = {
@@ -261,43 +261,43 @@
 	aristocrats = {
 		culture = north_andean
 		religion = catholic
-		size = 100
+		size = 300
 	}
 
 	bureaucrats = {
 		culture = north_andean
 		religion = catholic
-		size = 25
+		size = 525
 	}
 
 	officers = {
 		culture = north_andean
 		religion = catholic
-		size = 25
+		size = 125
 	}
 
 	clergymen = {
 		culture = north_andean
 		religion = catholic
-		size = 75
+		size = 575
 	}
 
 	artisans = {
 		culture = north_andean
 		religion = catholic
-		size = 150
+		size = 1500
 	}
 
 	soldiers = {
 		culture = north_andean
 		religion = catholic
-		size = 50
+		size = 550
 	}
 
 	farmers = {
 		culture = north_andean
 		religion = catholic
-		size = 2575
+		size = 25750
 	}
 
 	clergymen = {
@@ -335,31 +335,31 @@
 	aristocrats = {
 		culture = north_andean
 		religion = catholic
-		size = 225
+		size = 325
 	}
 
 	clergymen = {
 		culture = north_andean
 		religion = catholic
-		size = 75
+		size = 775
 	}
 
 	artisans = {
 		culture = north_andean
 		religion = catholic
-		size = 400
+		size = 1400
 	}
 
 	soldiers = {
 		culture = north_andean
 		religion = catholic
-		size = 75
+		size = 575
 	}
 
 	farmers = {
 		culture = north_andean
 		religion = catholic
-		size = 7225
+		size = 37225
 	}
 
 	clergymen = {
@@ -397,31 +397,31 @@
 	aristocrats = {
 		culture = north_andean
 		religion = catholic
-		size = 175
+		size = 375
 	}
 
 	clergymen = {
 		culture = north_andean
 		religion = catholic
-		size = 50
+		size = 650
 	}
 
 	artisans = {
 		culture = north_andean
 		religion = catholic
-		size = 250
+		size = 650
 	}
 
 	soldiers = {
 		culture = north_andean
 		religion = catholic
-		size = 50
+		size = 650
 	}
 
 	farmers = {
 		culture = north_andean
 		religion = catholic
-		size = 4475
+		size = 24475
 	}
 
 	clergymen = {
@@ -485,13 +485,13 @@
 	aristocrats = {
 		culture = north_andean
 		religion = catholic
-		size = 550
+		size = 1150
 	}
 
 	bureaucrats = {
 		culture = north_andean
 		religion = catholic
-		size = 150
+		size = 650
 	}
 
 	officers = {
@@ -503,25 +503,25 @@
 	clergymen = {
 		culture = north_andean
 		religion = catholic
-		size = 200
+		size = 600
 	}
 
 	artisans = {
 		culture = north_andean
 		religion = catholic
-		size = 700
+		size = 1100
 	}
 
 	soldiers = {
 		culture = north_andean
 		religion = catholic
-		size = 150
+		size = 1150
 	}
 
 	farmers = {
 		culture = north_andean
 		religion = catholic
-		size = 12275
+		size = 32275
 	}
 
 	clergymen = {
@@ -675,25 +675,25 @@
 	clergymen = {
 		culture = north_andean
 		religion = catholic
-		size = 125
+		size = 925
 	}
 
 	artisans = {
 		culture = north_andean
 		religion = catholic
-		size = 500
+		size = 1000
 	}
 
 	soldiers = {
 		culture = north_andean
 		religion = catholic
-		size = 100
+		size = 1100
 	}
 
 	farmers = {
 		culture = north_andean
 		religion = catholic
-		size = 8950
+		size = 28950
 	}
 
 	clergymen = {
@@ -737,7 +737,7 @@
 	clergymen = {
 		culture = north_andean
 		religion = catholic
-		size = 200
+		size = 700
 	}
 
 	artisans = {
@@ -755,7 +755,7 @@
 	farmers = {
 		culture = north_andean
 		religion = catholic
-		size = 18075
+		size = 22075
 	}
 
 	clergymen = {
@@ -801,7 +801,7 @@
 	clergymen = {
 		culture = north_andean
 		religion = catholic
-		size = 50
+		size = 650
 	}
 
 	artisans = {
@@ -819,7 +819,7 @@
 	farmers = {
 		culture = north_andean
 		religion = catholic
-		size = 4475
+		size = 14475
 	}
 
 	aristocrats = {
@@ -863,19 +863,19 @@
 	bureaucrats = {
 		culture = north_andean
 		religion = catholic
-		size = 25
+		size = 525
 	}
 
 	officers = {
 		culture = north_andean
 		religion = catholic
-		size = 25
+		size = 125
 	}
 
 	clergymen = {
 		culture = north_andean
 		religion = catholic
-		size = 225
+		size = 925
 	}
 
 	artisans = {
@@ -887,13 +887,13 @@
 	soldiers = {
 		culture = north_andean
 		religion = catholic
-		size = 225
+		size = 1225
 	}
 
 	farmers = {
 		culture = north_andean
 		religion = catholic
-		size = 18900
+		size = 38900
 	}
 
 	clergymen = {
@@ -938,7 +938,7 @@
 	clergymen = {
 		culture = north_andean
 		religion = catholic
-		size = 25
+		size = 225
 	}
 
 	artisans = {
@@ -956,7 +956,7 @@
 	farmers = {
 		culture = north_andean
 		religion = catholic
-		size = 900
+		size = 5900
 	}
 
 	aristocrats = {
@@ -1018,7 +1018,7 @@
 	farmers = {
 		culture = amazonian
 		religion = animist
-		size = 900
+		size = 2900
 	}
 
 }

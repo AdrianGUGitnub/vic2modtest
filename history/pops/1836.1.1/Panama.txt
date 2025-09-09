@@ -11,7 +11,7 @@
 	clergymen = {
 		culture = central_american
 		religion = catholic
-		size = 25
+		size = 225
 	}
 
 	artisans = {
@@ -23,13 +23,13 @@
 	soldiers = {
 		culture = central_american
 		religion = catholic
-		size = 10
+		size = 110
 	}
 
 	farmers = {
 		culture = central_american
 		religion = catholic
-		size = 895
+		size = 5895
 	}
 
 	clergymen = {
@@ -74,7 +74,7 @@
 	bureaucrats = {
 		culture = central_american
 		religion = catholic
-		size = 25
+		size = 125
 	}
 
 	officers = {
@@ -86,25 +86,25 @@
 	clergymen = {
 		culture = central_american
 		religion = catholic
-		size = 100
+		size = 300
 	}
 
 	artisans = {
 		culture = central_american
 		religion = catholic
-		size = 450
+		size = 650
 	}
 
 	soldiers = {
 		culture = central_american
 		religion = catholic
-		size = 100
+		size = 400
 	}
 
 	farmers = {
 		culture = central_american
 		religion = catholic
-		size = 8050
+		size = 28050
 	}
 
 	clergymen = {
@@ -148,25 +148,25 @@
 	clergymen = {
 		culture = central_american
 		religion = catholic
-		size = 50
+		size = 250
 	}
 
 	artisans = {
 		culture = central_american
 		religion = catholic
-		size = 300
+		size = 700
 	}
 
 	soldiers = {
 		culture = central_american
 		religion = catholic
-		size = 75
+		size = 375
 	}
 
 	farmers = {
 		culture = central_american
 		religion = catholic
-		size = 5375
+		size = 25375
 	}
 
 	clergymen = {
@@ -210,7 +210,7 @@
 	clergymen = {
 		culture = central_american
 		religion = catholic
-		size = 50
+		size = 150
 	}
 
 	artisans = {
@@ -222,13 +222,13 @@
 	soldiers = {
 		culture = central_american
 		religion = catholic
-		size = 50
+		size = 250
 	}
 
 	farmers = {
 		culture = central_american
 		religion = catholic
-		size = 4500
+		size = 24500
 	}
 
 	clergymen = {
@@ -266,31 +266,31 @@
 	aristocrats = {
 		culture = central_american
 		religion = catholic
-		size = 20
+		size = 30
 	}
 
 	clergymen = {
 		culture = central_american
 		religion = catholic
-		size = 25
+		size = 225
 	}
 
 	artisans = {
 		culture = central_american
 		religion = catholic
-		size = 50
+		size = 250
 	}
 
 	soldiers = {
 		culture = central_american
 		religion = catholic
-		size = 10
+		size = 210
 	}
 
 	farmers = {
 		culture = central_american
 		religion = catholic
-		size = 895
+		size = 12895
 	}
 
 	aristocrats = {

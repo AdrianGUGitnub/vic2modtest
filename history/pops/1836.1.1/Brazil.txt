@@ -424,13 +424,13 @@
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 25
+		size = 125
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 1750
+		size = 3750
 	}
 
 	clergymen = {
@@ -454,7 +454,7 @@
 	farmers = {
 		culture = afro_brazilian
 		religion = catholic
-		size = 315
+		size = 1315
 	}
 
 	slaves = {
@@ -505,19 +505,19 @@
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 25
+		size = 125
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 900
+		size = 2900
 	}
 
 	aristocrats = {
 		culture = amazonian
 		religion = animist
-		size = 10
+		size = 410
 	}
 
 	clergymen = {
@@ -555,7 +555,7 @@
 	artisans = {
 		culture = brazilian
 		religion = catholic
-		size = 50
+		size = 250
 	}
 
 	soldiers = {
@@ -579,7 +579,7 @@
 	clergymen = {
 		culture = amazonian
 		religion = animist
-		size = 50
+		size = 450
 	}
 
 	artisans = {
@@ -605,7 +605,7 @@
 	aristocrats = {
 		culture = french
 		religion = catholic
-		size = 40
+		size = 140
 	}
 
 	clergymen = {
@@ -629,7 +629,7 @@
 	clergymen = {
 		culture = afro_antillean
 		religion = catholic
-		size = 10
+		size = 140
 	}
 
 	artisans = {
@@ -641,7 +641,7 @@
 	soldiers = {
 		culture = afro_antillean
 		religion = catholic
-		size = 10
+		size = 102
 	}
 
 	farmers = {
@@ -671,13 +671,13 @@
 	soldiers = {
 		culture = amazonian
 		religion = animist
-		size = 15
+		size = 154
 	}
 
 	farmers = {
 		culture = amazonian
 		religion = animist
-		size = 910
+		size = 9101
 	}
 }
 #Macapa (8000/2000 POPS)
@@ -685,7 +685,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 25
+		size = 125
 	}
 
 	artisans = {
@@ -703,19 +703,19 @@
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 900
+		size = 2900
 	}
 
 	aristocrats = {
 		culture = amazonian
 		religion = animist
-		size = 10
+		size = 103
 	}
 
 	clergymen = {
 		culture = amazonian
 		religion = animist
-		size = 25
+		size = 35
 	}
 
 	artisans = {
@@ -727,7 +727,7 @@
 	soldiers = {
 		culture = amazonian
 		religion = animist
-		size = 15
+		size = 155
 	}
 
 	farmers = {
@@ -753,13 +753,13 @@
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 25
+		size = 115
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 900
+		size = 2900
 	}
 
 	aristocrats = {
@@ -805,7 +805,7 @@
 	bureaucrats = {
 		culture = brazilian
 		religion = catholic
-		size = 10
+		size = 110
 	}
 
 	officers = {
@@ -835,7 +835,7 @@
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 5400
+		size = 15400
 	}
 
 	clergymen = {
@@ -886,7 +886,7 @@
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 1825
+		size = 11825
 	}
 
 	aristocrats = {
@@ -936,13 +936,13 @@
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 25
+		size = 225
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 900
+		size = 5900
 	}
 
 	aristocrats = {
@@ -1010,7 +1010,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 25
+		size = 525
 	}
 
 	artisans = {
@@ -1028,7 +1028,7 @@
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 900
+		size = 5900
 	}
 
 	aristocrats = {
@@ -1065,6 +1065,36 @@
 #Under loose authority of Paraguay 1836
 #Igautemi (20000/5000 POPS) #now part of Brazil
 2420 = {
+	aristocrats = {
+		culture = platinean
+		religion = catholic
+		size = 275
+	}
+
+	clergymen = {
+		culture = platinean
+		religion = catholic
+		size = 575
+	}
+
+	artisans = {
+		culture = platinean
+		religion = catholic
+		size = 1000
+	}
+	
+	soldiers = {
+		culture = platinean
+		religion = catholic
+		size = 150
+	}
+
+	farmers = {
+		culture = platinean
+		religion = catholic
+		size = 10675
+	}
+	
 	clergymen = {
 		culture = brazilian
 		religion = catholic
@@ -1275,7 +1305,7 @@
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 900
+		size = 4900
 	}
 
 	aristocrats = {
@@ -1321,7 +1351,7 @@
 	bureaucrats = {
 		culture = brazilian
 		religion = catholic
-		size = 125
+		size = 225
 	}
 
 	officers = {
@@ -1333,7 +1363,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 325
+		size = 825
 	}
 
 	artisans = {
@@ -1345,13 +1375,13 @@
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 250
+		size = 1250
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 22375
+		size = 42375
 	}
 
 	clergymen = {
@@ -1395,7 +1425,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 100
+		size = 900
 	}
 
 	artisans = {
@@ -1407,13 +1437,13 @@
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 100
+		size = 1100
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 8125
+		size = 28125
 	}
 
 	clergymen = {
@@ -1451,7 +1481,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 300
+		size = 900
 	}
 
 	artisans = {
@@ -1463,13 +1493,13 @@
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 1100
+		size = 1300
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 19000
+		size = 29000
 	}
 
 	clergymen = {
@@ -1513,7 +1543,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 100
+		size = 600
 	}
 
 	artisans = {
@@ -1525,13 +1555,13 @@
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 100
+		size = 1100
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 9075
+		size = 29075
 	}
 
 	clergymen = {
@@ -1571,7 +1601,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 200
+		size = 700
 	}
 
 	artisans = {
@@ -1583,13 +1613,13 @@
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 175
+		size = 575
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 16425
+		size = 26425
 	}
 
 	clergymen = {
@@ -1645,7 +1675,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 300
+		size = 1000
 	}
 
 	artisans = {
@@ -1657,13 +1687,13 @@
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 1100
+		size = 1300
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 23250
+		size = 43250
 	}
 
 	clergymen = {
@@ -1769,7 +1799,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 250
+		size = 750
 	}
 
 	artisans = {
@@ -1781,13 +1811,13 @@
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 200
+		size = 1200
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 14025
+		size = 24025
 	}
 
 	clergymen = {
@@ -1833,7 +1863,7 @@
 	bureaucrats = {
 		culture = brazilian
 		religion = catholic
-		size = 200
+		size = 600
 	}
 
 	officers = {
@@ -1845,7 +1875,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 325
+		size = 1125
 	}
 
 	artisans = {
@@ -1857,13 +1887,13 @@
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 250
+		size = 1250
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 13150
+		size = 33150
 	}
 
 	clergymen = {
@@ -1907,7 +1937,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 125
+		size = 445
 	}
 
 	artisans = {
@@ -1919,13 +1949,13 @@
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 75
+		size = 475
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 7025
+		size = 27025
 	}
 
 	clergymen = {
@@ -1969,7 +1999,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 300
+		size = 1000
 	}
 
 	artisans = {
@@ -1987,7 +2017,7 @@
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 19025
+		size = 29025
 	}
 
 	clergymen = {
@@ -2137,7 +2167,7 @@
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 27850
+		size = 37850
 	}
 
 	clergymen = {
@@ -2181,7 +2211,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 300
+		size = 500
 	}
 
 	artisans = {
@@ -2193,13 +2223,13 @@
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 200
+		size = 500
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 16825
+		size = 26825
 	}
 
 	clergymen = {
@@ -2243,7 +2273,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 275
+		size = 575
 	}
 
 	artisans = {
@@ -2261,7 +2291,7 @@
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 18000
+		size = 28000
 	}
 
 	clergymen = {
@@ -2305,7 +2335,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 225
+		size = 625
 	}
 
 	artisans = {
@@ -2323,7 +2353,7 @@
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 15275
+		size = 25275
 	}
 
 	clergymen = {
@@ -2367,7 +2397,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 175
+		size = 675
 	}
 
 	artisans = {
@@ -2385,7 +2415,7 @@
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 9725
+		size = 29725
 	}
 
 	clergymen = {
@@ -2505,7 +2535,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 200
+		size = 500
 	}
 
 	artisans = {
@@ -2523,7 +2553,7 @@
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 13200
+		size = 23200
 	}
 
 	clergymen = {
@@ -2567,7 +2597,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 175
+		size = 475
 	}
 
 	artisans = {
@@ -2585,7 +2615,7 @@
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 8775
+		size = 18775
 	}
 
 	clergymen = {
@@ -2629,25 +2659,25 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 150
+		size = 550
 	}
 
 	artisans = {
 		culture = brazilian
 		religion = catholic
-		size = 450
+		size = 1050
 	}
 
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 125
+		size = 725
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 9650
+		size = 29650
 	}
 
 	clergymen = {
@@ -2691,25 +2721,25 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 125
+		size = 425
 	}
 
 	artisans = {
 		culture = brazilian
 		religion = catholic
-		size = 275
+		size = 575
 	}
 
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 75
+		size = 275
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 6175
+		size = 16175
 	}
 
 	clergymen = {
@@ -2753,25 +2783,25 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 225
+		size = 625
 	}
 
 	artisans = {
 		culture = brazilian
 		religion = catholic
-		size = 525
+		size = 1025
 	}
 
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 125
+		size = 525
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 11500
+		size = 24500
 	}
 
 	clergymen = {
@@ -2829,7 +2859,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 1600
+		size = 2600
 	}
 
 	artisans = {
@@ -2859,13 +2889,13 @@
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 10000
+		size = 11000
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 108900
+		size = 128900
 	}
 
 	clergymen = {
@@ -2889,7 +2919,7 @@
 	farmers = {
 		culture = afro_brazilian
 		religion = catholic
-		size = 9200
+		size = 13200
 	}
 
 	slaves = {
@@ -2909,7 +2939,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 300
+		size = 800
 	}
 
 	artisans = {
@@ -2921,13 +2951,13 @@
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 200
+		size = 800
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 17850
+		size = 27850
 	}
 
 	clergymen = {
@@ -2971,25 +3001,25 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 225
+		size = 625
 	}
 
 	artisans = {
 		culture = brazilian
 		religion = catholic
-		size = 725
+		size = 1025
 	}
 
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 175
+		size = 715
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 16250
+		size = 23250
 	}
 
 	clergymen = {
@@ -3029,25 +3059,25 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 25
+		size = 425
 	}
 
 	artisans = {
 		culture = brazilian
 		religion = catholic
-		size = 50
+		size = 1000
 	}
 
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 25
+		size = 425
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 900
+		size = 20900
 	}
 
 	aristocrats = {
@@ -3091,19 +3121,19 @@
 	bureaucrats = {
 		culture = brazilian
 		religion = catholic
-		size = 125
+		size = 445
 	}
 
 	officers = {
 		culture = brazilian
 		religion = catholic
-		size = 150
+		size = 220
 	}
 
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 550
+		size = 850
 	}
 
 	artisans = {
@@ -3121,7 +3151,7 @@
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 42900
+		size = 43900
 	}
 
 	clergymen = {
@@ -3165,31 +3195,31 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 275
+		size = 775
 	}
 
 	artisans = {
 		culture = brazilian
 		religion = catholic
-		size = 925
+		size = 1125
 	}
 
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 250
+		size = 550
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 20875
+		size = 30875
 	}
 
 	clergymen = {
 		culture = afro_brazilian
 		religion = catholic
-		size = 50
+		size = 150
 	}
 
 	artisans = {
@@ -3201,7 +3231,7 @@
 	soldiers = {
 		culture = afro_brazilian
 		religion = catholic
-		size = 100
+		size = 300
 	}
 
 	farmers = {
@@ -3227,25 +3257,25 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 125
+		size = 625
 	}
 
 	artisans = {
 		culture = brazilian
 		religion = catholic
-		size = 400
+		size = 1400
 	}
 
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 100
+		size = 600
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 9050
+		size = 22050
 	}
 
 	clergymen = {
@@ -3289,25 +3319,25 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 100
+		size = 500
 	}
 
 	artisans = {
 		culture = brazilian
 		religion = catholic
-		size = 400
+		size = 1400
 	}
 
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 100
+		size = 500
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 9100
+		size = 22100
 	}
 
 	clergymen = {
@@ -3351,25 +3381,25 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 125
+		size = 525
 	}
 
 	artisans = {
 		culture = brazilian
 		religion = catholic
-		size = 450
+		size = 1450
 	}
 
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 125
+		size = 1125
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 9975
+		size = 19975
 	}
 
 	clergymen = {
@@ -3407,13 +3437,13 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 25
+		size = 525
 	}
 
 	artisans = {
 		culture = brazilian
 		religion = catholic
-		size = 50
+		size = 550
 	}
 
 	soldiers = {
@@ -3425,13 +3455,13 @@
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 900
+		size = 12900
 	}
 
 	aristocrats = {
 		culture = tupinamba
 		religion = animist
-		size = 10
+		size = 110
 	}
 
 	clergymen = {
@@ -3483,7 +3513,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 400
+		size = 900
 	}
 
 	artisans = {
@@ -3495,13 +3525,13 @@
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 1100
+		size = 1300
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 33875
+		size = 35875
 	}
 
 	clergymen = {
@@ -3545,7 +3575,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 75
+		size = 675
 	}
 
 	artisans = {
@@ -3563,7 +3593,7 @@
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 5400
+		size = 15400
 	}
 
 	clergymen = {
@@ -3631,7 +3661,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 75
+		size = 575
 	}
 
 	artisans = {
@@ -3643,13 +3673,13 @@
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 75
+		size = 475
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 5375
+		size = 15375
 	}
 
 	clergymen = {
@@ -3723,7 +3753,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 150
+		size = 650
 	}
 
 	artisans = {
@@ -3735,13 +3765,13 @@
 	soldiers = {
 		culture = brazilian
 		religion = catholic
-		size = 125
+		size = 425
 	}
 
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 11825
+		size = 21825
 	}
 
 	clergymen = {
@@ -3809,7 +3839,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 200
+		size = 600
 	}
 
 	artisans = {
@@ -3827,7 +3857,7 @@
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 14525
+		size = 24525
 	}
 
 	clergymen = {
@@ -3871,7 +3901,7 @@
 	clergymen = {
 		culture = brazilian
 		religion = catholic
-		size = 150
+		size = 650
 	}
 
 	artisans = {
@@ -3889,7 +3919,7 @@
 	farmers = {
 		culture = brazilian
 		religion = catholic
-		size = 11775
+		size = 23775
 	}
 
 	clergymen = {
@@ -3926,6 +3956,36 @@
 #Under the rule of Brazil 1836
 #Porto Alegre (224000/56000 POPS)
 2463 = {
+	aristocrats = {
+		culture = platinean
+		religion = catholic
+		size = 275
+	}
+
+	clergymen = {
+		culture = platinean
+		religion = catholic
+		size = 575
+	}
+
+	artisans = {
+		culture = platinean
+		religion = catholic
+		size = 1000
+	}
+	
+	soldiers = {
+		culture = platinean
+		religion = catholic
+		size = 150
+	}
+
+	farmers = {
+		culture = platinean
+		religion = catholic
+		size = 10675
+	}
+	
 	aristocrats = {
 		culture = brazilian
 		religion = catholic
@@ -4001,6 +4061,36 @@
 #Sao Pedro (44000/11000 POPS)
 2464 = {
 	aristocrats = {
+		culture = platinean
+		religion = catholic
+		size = 275
+	}
+
+	clergymen = {
+		culture = platinean
+		religion = catholic
+		size = 575
+	}
+
+	artisans = {
+		culture = platinean
+		religion = catholic
+		size = 1000
+	}
+	
+	soldiers = {
+		culture = platinean
+		religion = catholic
+		size = 150
+	}
+
+	farmers = {
+		culture = platinean
+		religion = catholic
+		size = 10675
+	}
+	
+	aristocrats = {
 		culture = brazilian
 		religion = catholic
 		size = 225
@@ -4062,6 +4152,36 @@
 }
 #Passo Fundo (112000/28000 POPS)
 2465 = {
+	aristocrats = {
+		culture = platinean
+		religion = catholic
+		size = 275
+	}
+
+	clergymen = {
+		culture = platinean
+		religion = catholic
+		size = 575
+	}
+
+	artisans = {
+		culture = platinean
+		religion = catholic
+		size = 1000
+	}
+	
+	soldiers = {
+		culture = platinean
+		religion = catholic
+		size = 150
+	}
+
+	farmers = {
+		culture = platinean
+		religion = catholic
+		size = 10675
+	}
+	
 	aristocrats = {
 		culture = brazilian
 		religion = catholic
@@ -4149,6 +4269,36 @@
 #Santa Maria (88000/22000 POPS)
 2466 = {
 	aristocrats = {
+		culture = platinean
+		religion = catholic
+		size = 275
+	}
+
+	clergymen = {
+		culture = platinean
+		religion = catholic
+		size = 575
+	}
+
+	artisans = {
+		culture = platinean
+		religion = catholic
+		size = 1000
+	}
+	
+	soldiers = {
+		culture = platinean
+		religion = catholic
+		size = 150
+	}
+
+	farmers = {
+		culture = platinean
+		religion = catholic
+		size = 10675
+	}
+	
+	aristocrats = {
 		culture = brazilian
 		religion = catholic
 		size = 450
@@ -4210,6 +4360,36 @@
 }
 #Alegrete (64000/16000 POPS)
 2467 = {
+	aristocrats = {
+		culture = platinean
+		religion = catholic
+		size = 275
+	}
+
+	clergymen = {
+		culture = platinean
+		religion = catholic
+		size = 575
+	}
+
+	artisans = {
+		culture = platinean
+		religion = catholic
+		size = 1000
+	}
+	
+	soldiers = {
+		culture = platinean
+		religion = catholic
+		size = 150
+	}
+
+	farmers = {
+		culture = platinean
+		religion = catholic
+		size = 10675
+	}
+	
 	clergymen = {
 		culture = brazilian
 		religion = catholic

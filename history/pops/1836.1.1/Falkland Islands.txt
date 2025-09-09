@@ -2,21 +2,75 @@
 #Ruled by Britain 1836
 #Falkland Islands (300/75 POPS)
 2131 = {
+	aristocrats = {
+		culture = platinean
+		religion = catholic
+		size = 2
+	}
+
+	bureaucrats = {
+		culture = platinean
+		religion = catholic
+		size = 10
+	}
+
+	officers = {
+		culture = platinean
+		religion = catholic
+		size = 7
+	}
+
 	soldiers = {
-		culture = british
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 25
 	}
 
 	farmers = {
+		culture = platinean
+		religion = catholic
+		size = 50
+	}
+
+	slaves = {
 		culture = british
 		religion = protestant
-		size = 50
+		size = 75
 	}
 }
 #South Georgia (60/15 POPS)
 2133 = {
+	aristocrats = {
+		culture = platinean
+		religion = catholic
+		size = 1
+	}
+
+	bureaucrats = {
+		culture = platinean
+		religion = catholic
+		size = 1
+	}
+
+	officers = {
+		culture = platinean
+		religion = catholic
+		size = 1
+	}
+
+	soldiers = {
+		culture = platinean
+		religion = catholic
+		size = 2
+	}
+
 	farmers = {
+		culture = platinean
+		religion = catholic
+		size = 5
+	}
+	
+	slaves = {
 		culture = british
 		religion = protestant
 		size = 15

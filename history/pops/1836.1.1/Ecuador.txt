@@ -23,7 +23,7 @@
 	clergymen = {
 		culture = north_andean
 		religion = catholic
-		size = 600
+		size = 800
 	}
 
 	artisans = {
@@ -41,7 +41,7 @@
 	farmers = {
 		culture = north_andean
 		religion = catholic
-		size = 21600
+		size = 31600
 	}
 
 	clergymen = {
@@ -79,7 +79,7 @@
 	clergymen = {
 		culture = north_andean
 		religion = catholic
-		size = 275
+		size = 475
 	}
 
 	artisans = {
@@ -97,7 +97,7 @@
 	farmers = {
 		culture = north_andean
 		religion = catholic
-		size = 7275
+		size = 7475
 	}
 
 	clergymen = {
@@ -121,7 +121,7 @@
 	farmers = {
 		culture = quechua
 		religion = catholic
-		size = 31775
+		size = 34775
 	}
 }
 #Tena (32000/8000 POPS)
@@ -135,7 +135,7 @@
 	clergymen = {
 		culture = north_andean
 		religion = catholic
-		size = 75
+		size = 375
 	}
 
 	artisans = {
@@ -177,7 +177,7 @@
 	farmers = {
 		culture = quechua
 		religion = catholic
-		size = 1850
+		size = 11850
 	}
 
 	aristocrats = {
@@ -201,7 +201,7 @@
 	soldiers = {
 		culture = amazonian
 		religion = animist
-		size = 25
+		size = 125
 	}
 
 	farmers = {
@@ -235,25 +235,25 @@
 	clergymen = {
 		culture = north_andean
 		religion = catholic
-		size = 175
+		size = 575
 	}
 
 	artisans = {
 		culture = north_andean
 		religion = catholic
-		size = 850
+		size = 1850
 	}
 
 	soldiers = {
 		culture = north_andean
 		religion = catholic
-		size = 175
+		size = 475
 	}
 
 	farmers = {
 		culture = north_andean
 		religion = catholic
-		size = 15150
+		size = 35150
 	}
 
 	clergymen = {
@@ -297,25 +297,25 @@
 	clergymen = {
 		culture = north_andean
 		religion = catholic
-		size = 175
+		size = 375
 	}
 
 	artisans = {
 		culture = north_andean
 		religion = catholic
-		size = 350
+		size = 1350
 	}
 
 	soldiers = {
 		culture = north_andean
 		religion = catholic
-		size = 75
+		size = 375
 	}
 
 	farmers = {
 		culture = north_andean
 		religion = catholic
-		size = 6800
+		size = 26800
 	}
 
 	clergymen = {
@@ -359,7 +359,7 @@
 	clergymen = {
 		culture = north_andean
 		religion = catholic
-		size = 275
+		size = 475
 	}
 
 	artisans = {
@@ -371,13 +371,13 @@
 	soldiers = {
 		culture = north_andean
 		religion = catholic
-		size = 150
+		size = 350
 	}
 
 	farmers = {
 		culture = north_andean
 		religion = catholic
-		size = 13000
+		size = 15000
 	}
 
 	clergymen = {
@@ -411,31 +411,31 @@
 	bureaucrats = {
 		culture = north_andean
 		religion = catholic
-		size = 1
+		size = 20
 	}
 
 	clergymen = {
 		culture = north_andean
 		religion = catholic
-		size = 1
+		size = 50
 	}
 
 	artisans = {
 		culture = north_andean
 		religion = catholic
-		size = 3
+		size = 125
 	}
 
 	soldiers = {
 		culture = north_andean
 		religion = catholic
-		size = 25
+		size = 125
 	}
 
 	farmers = {
 		culture = north_andean
 		religion = catholic
-		size = 45
+		size = 3045
 	}
 
 }

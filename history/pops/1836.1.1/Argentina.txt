@@ -23,7 +23,7 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 375
+		size = 1375
 	}
 
 	artisans = {
@@ -47,7 +47,13 @@
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 9825
+		size = 49825
+	}
+	
+	slaves = {
+		culture = british
+		religion = protestant
+		size = 2000
 	}
 }
 #Junin (56000/14000 POPS)
@@ -61,7 +67,7 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 175
+		size = 575
 	}
 
 	artisans = {
@@ -79,7 +85,13 @@
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 5550
+		size = 35550
+	}
+	
+	slaves = {
+		culture = british
+		religion = protestant
+		size = 500
 	}
 }
 #Azul (12000/3000 POPS)
@@ -93,25 +105,31 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 75
+		size = 575
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 150
+		size = 550
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 1025
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 2700
+		size = 42700
+	}
+	
+	slaves = {
+		culture = british
+		religion = protestant
+		size = 500
 	}
 }
 #La Plata (4000/1000 POPS)
@@ -119,31 +137,37 @@
 	aristocrats = {
 		culture = platinean
 		religion = catholic
-		size = 15
+		size = 215
 	}
 
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 525
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 750
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 10
+		size = 410
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 900
+		size = 41900
+	}
+	
+	slaves = {
+		culture = british
+		religion = protestant
+		size = 250
 	}
 }
 #Mar del Plata (12000/3000 POPS)
@@ -151,31 +175,31 @@
 	aristocrats = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 150
 	}
 
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 75
+		size = 575
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 150
+		size = 1500
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 500
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 2700
+		size = 27000
 	}
 }
 #Under loose authority of Argentina 1836
@@ -184,25 +208,25 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 450
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 500
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 250
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 900
+		size = 19000
 	}
 
 	aristocrats = {
@@ -240,25 +264,25 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 75
+		size = 475
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 150
+		size = 550
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 250
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 2725
+		size = 12725
 	}
 
 	aristocrats = {
@@ -296,25 +320,25 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 150
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 100
+		size = 500
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 125
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 1875
+		size = 8750
 	}
 
 	aristocrats = {
@@ -360,19 +384,19 @@
 	bureaucrats = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 250
 	}
 
 	officers = {
 		culture = platinean
 		religion = catholic
-		size = 35
+		size = 135
 	}
 
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 225
+		size = 1225
 	}
 
 	artisans = {
@@ -384,13 +408,13 @@
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 225
+		size = 2225
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 16015
+		size = 36015
 	}
 
 	clergymen = {
@@ -422,31 +446,31 @@
 	aristocrats = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 125
 	}
 
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 550
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 100
+		size = 1000
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 225
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 1800
+		size = 28000
 	}
 
 	clergymen = {
@@ -478,25 +502,25 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 350
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 100
+		size = 1000
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 525
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 1875
+		size = 28750
 	}
 
 	clergymen = {
@@ -558,31 +582,31 @@
 	aristocrats = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 225
 	}
 
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 550
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 100
+		size = 1000
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 1125
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 1800
+		size = 24800
 	}
 }
 #Parana (16000/4000 POPS)
@@ -590,31 +614,31 @@
 	aristocrats = {
 		culture = platinean
 		religion = catholic
-		size = 75
+		size = 275
 	}
 
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 350
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 200
+		size = 1200
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 350
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 3625
+		size = 33625
 	}
 }
 #Santa Fe Region (72000)
@@ -624,31 +648,31 @@
 	aristocrats = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 225
 	}
 
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 450
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 100
+		size = 1000
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 425
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 1800
+		size = 25800
 	}
 }
 #Rosario (56000/14000 POPS)
@@ -656,25 +680,25 @@
 	aristocrats = {
 		culture = platinean
 		religion = catholic
-		size = 275
+		size = 300
 	}
 
 	bureaucrats = {
 		culture = platinean
 		religion = catholic
-		size = 30
+		size = 150
 	}
 
 	officers = {
 		culture = platinean
 		religion = catholic
-		size = 20
+		size = 50
 	}
 
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 175
+		size = 675
 	}
 
 	artisans = {
@@ -686,13 +710,13 @@
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 150
+		size = 550
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 9350
+		size = 29350
 	}
 }
 #Reconquista (8000/2000 POPS)
@@ -700,31 +724,31 @@
 	aristocrats = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 125
 	}
 
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 350
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 100
+		size = 500
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 325
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 1800
+		size = 28100
 	}
 }
 #Chaco Region (76000) #see Paraguay.txt for balance of region
@@ -764,31 +788,31 @@
 	bureaucrats = {
 		culture = platinean
 		religion = catholic
-		size = 2
+		size = 20
 	}
 
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 23
+		size = 230
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 500
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 250
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 900
+		size = 19000
 	}
 }
 #Villa Angela (16000/4000 POPS)
@@ -826,25 +850,25 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 325
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 250
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 225
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 900
+		size = 19000
 	}
 }
 #Under loose authority of Paraguay 1836
@@ -877,7 +901,7 @@
 	farmers = {
 		culture = guarani
 		religion = animist
-		size = 4575
+		size = 14575
 	}
 
 	bureaucrats = {
@@ -921,7 +945,7 @@
 	clergymen = {
 		culture = guarani
 		religion = animist
-		size = 75
+		size = 175
 	}
 
 	artisans = {
@@ -933,13 +957,13 @@
 	soldiers = {
 		culture = guarani
 		religion = animist
-		size = 50
+		size = 150
 	}
 
 	farmers = {
 		culture = guarani
 		religion = animist
-		size = 4575
+		size = 14575
 	}
 }
 #Salta Region (36000)
@@ -955,7 +979,7 @@
 	bureaucrats = {
 		culture = platinean
 		religion = catholic
-		size = 15
+		size = 55
 	}
 
 	officers = {
@@ -967,7 +991,7 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 150
 	}
 
 	artisans = {
@@ -979,13 +1003,13 @@
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 150
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 2300
+		size = 10300
 	}
 }
 #Jujuy (8000/2000 POPS)
@@ -1017,7 +1041,7 @@
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 900
+		size = 5900
 	}
 }
 #Cochinoca (4000/1000 POPS)
@@ -1049,7 +1073,7 @@
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 900
+		size = 3900
 	}
 }
 #Equia (4000/1000 POPS)
@@ -1063,25 +1087,25 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 65
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 100
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 10
+		size = 110
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 900
+		size = 2900
 	}
 }
 #Rivadavia (4000/1000 POPS)
@@ -1089,31 +1113,31 @@
 	aristocrats = {
 		culture = platinean
 		religion = catholic
-		size = 15
+		size = 25
 	}
 
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 125
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 150
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 10
+		size = 110
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 900
+		size = 3900
 	}
 }
 #Tucuman Region (36000)
@@ -1129,19 +1153,19 @@
 	bureaucrats = {
 		culture = platinean
 		religion = catholic
-		size = 15
+		size = 55
 	}
 
 	officers = {
 		culture = platinean
 		religion = catholic
-		size = 10
+		size = 20
 	}
 
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 100
+		size = 200
 	}
 
 	artisans = {
@@ -1153,13 +1177,13 @@
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 250
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 3225
+		size = 13225
 	}
 }
 #Catamarca (12000/3000 POPS)
@@ -1173,25 +1197,25 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 75
+		size = 175
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 150
+		size = 250
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 125
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 2700
+		size = 12700
 	}
 }
 #Vinchina (4000/1000 POPS)
@@ -1205,7 +1229,7 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 45
 	}
 
 	artisans = {
@@ -1223,7 +1247,7 @@
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 900
+		size = 1900
 	}
 }
 #Santiago del Estero Region (40000)
@@ -1239,37 +1263,37 @@
 	bureaucrats = {
 		culture = platinean
 		religion = catholic
-		size = 10
+		size = 60
 	}
 
 	officers = {
 		culture = platinean
 		religion = catholic
-		size = 10
+		size = 30
 	}
 
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 150
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 200
+		size = 500
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 250
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 3605
+		size = 15605
 	}
 }
 #Anatuya (16000/4000 POPS)
@@ -1277,25 +1301,25 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 125
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 250
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 325
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 900
+		size = 21900
 	}
 
 	aristocrats = {
@@ -1333,31 +1357,31 @@
 	aristocrats = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 125
 	}
 
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 250
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 100
+		size = 500
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 225
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 1800
+		size = 11800
 	}
 }
 #Cordoba Region (136000)
@@ -1373,19 +1397,19 @@
 	bureaucrats = {
 		culture = platinean
 		religion = catholic
-		size = 40
+		size = 140
 	}
 
 	officers = {
 		culture = platinean
 		religion = catholic
-		size = 35
+		size = 65
 	}
 
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 200
+		size = 800
 	}
 
 	artisans = {
@@ -1403,7 +1427,7 @@
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 10300
+		size = 30300
 	}
 }
 #Villa Nueva (8000/2000 POPS)
@@ -1417,25 +1441,25 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 150
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 100
+		size = 600
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 325
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 1800
+		size = 11800
 	}
 }
 #Rio Cuarto (8000/2000 POPS)
@@ -1443,31 +1467,31 @@
 	aristocrats = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 55
 	}
 
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 150
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 100
+		size = 500
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 225
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 1800
+		size = 18800
 	}
 }
 #San Luis (8000/2000 POPS)
@@ -1481,7 +1505,7 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 150
 	}
 
 	artisans = {
@@ -1493,13 +1517,13 @@
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 125
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 1800
+		size = 11800
 	}
 }
 #Under the loose rule of Argentina 1836
@@ -1508,7 +1532,7 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 150
 	}
 
 	artisans = {
@@ -1520,13 +1544,13 @@
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 125
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 1825
+		size = 11825
 	}
 
 	aristocrats = {
@@ -1576,13 +1600,13 @@
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 125
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 900
+		size = 2900
 	}
 
 	aristocrats = {
@@ -1658,7 +1682,7 @@
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 3700
+		size = 4700
 	}
 }
 #Santa Rita (8000/2000 POPS)
@@ -1672,7 +1696,7 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 150
 	}
 
 	artisans = {
@@ -1690,7 +1714,7 @@
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 1800
+		size = 3800
 	}
 }
 #San Juan de la Frontera (12000/3000 POPS)
@@ -1722,7 +1746,7 @@
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 2700
+		size = 5700
 	}
 }
 #Calingasta (4000/1000 POPS)
@@ -1754,7 +1778,7 @@
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 900
+		size = 2900
 	}
 }
 #Mendoza Region (32000)

@@ -11,25 +11,31 @@
 	bureaucrats = {
 		culture = spanish
 		religion = catholic
-		size = 75
+		size = 275
 	}
 
 	clergymen = {
 		culture = spanish
 		religion = catholic
-		size = 300
+		size = 700
 	}
 
 	artisans = {
 		culture = spanish
 		religion = catholic
-		size = 800
+		size = 1800
 	}
 
 	soldiers = {
 		culture = spanish
 		religion = catholic
-		size = 50
+		size = 250
+	}
+	
+	farmers = {
+		culture = spanish
+		religion = catholic
+		size = 40850
 	}
 
 	aristocrats = {

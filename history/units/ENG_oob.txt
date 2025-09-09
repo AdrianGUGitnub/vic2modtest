@@ -435,7 +435,7 @@ army = {
 
 army = {
 	name = "The Canada Garrison"
-	location = 57 
+	location = 233
 	regiment = {
 		name= "1.6th Division"
 		type = infantry
@@ -1387,7 +1387,7 @@ navy = {
 
 navy = {
 	name = "North America Station"
-	location = 71 #Halifax
+	location = 233 #Halifax
 	ship = {
 		name= "HMS Saint Vincent"
 		type = manowar

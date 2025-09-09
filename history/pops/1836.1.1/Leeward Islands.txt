@@ -3,219 +3,219 @@
 #Antigua (25000/6250 POPS) #now independent
 2224 = {
 	aristocrats = {
-		culture = british
-		religion = protestant
+		culture = spanish
+		religion = catholic
 		size = 50
 	}
 
 	bureaucrats = {
-		culture = british
-		religion = protestant
+		culture = spanish
+		religion = catholic
 		size = 30
 	}
 
 	clergymen = {
-		culture = british
-		religion = protestant
+		culture = spanish
+		religion = catholic
 		size = 10
 	}
 
 	artisans = {
-		culture = british
-		religion = protestant
+		culture = spanish
+		religion = catholic
 		size = 200
 	}
 
 	soldiers = {
-		culture = british
-		religion = protestant
+		culture = spanish
+		religion = catholic
 		size = 10
 	}
 
 	farmers = {
-		culture = british
-		religion = protestant
-		size = 200
+		culture = spanish
+		religion = catholic
+		size = 3200
 	}
 
 	clergymen = {
-		culture = afro_caribbean
-		religion = protestant
+		culture = afro_caribeno
+		religion = catholic
 		size = 75
 	}
 
 	artisans = {
-		culture = afro_caribbean
-		religion = protestant
+		culture = afro_caribeno
+		religion = catholic
 		size = 150
 	}
 
 	soldiers = {
-		culture = afro_caribbean
-		religion = protestant
-		size = 50
+		culture = afro_caribeno
+		religion = catholic
+		size = 150
 	}
 
 	farmers = {
-		culture = afro_caribbean
-		religion = protestant
-		size = 5470
+		culture = afro_caribeno
+		religion = catholic
+		size = 15470
 	}
 }
 #Montserrat (5300/1325 POPS) #still British Colony
 2225 = {
 	aristocrats = {
-		culture = british
-		religion = protestant
-		size = 10
+		culture = spanish
+		religion = catholic
+		size = 50
 	}
 
 	clergymen = {
-		culture = british
-		religion = protestant
-		size = 5
+		culture = spanish
+		religion = catholic
+		size = 55
 	}
 
 	artisans = {
-		culture = british
-		religion = protestant
-		size = 30
+		culture = spanish
+		religion = catholic
+		size = 330
 	}
 
 	farmers = {
-		culture = british
-		religion = protestant
-		size = 30
+		culture = spanish
+		religion = catholic
+		size = 2330
 	}
 
 	clergymen = {
-		culture = afro_caribbean
-		religion = protestant
-		size = 15
+		culture = afro_caribeno
+		religion = catholic
+		size = 35
 	}
 
 	artisans = {
-		culture = afro_caribbean
-		religion = protestant
-		size = 45
+		culture = afro_caribeno
+		religion = catholic
+		size = 145
 	}
 
 	soldiers = {
-		culture = afro_caribbean
-		religion = protestant
-		size = 10
+		culture = afro_caribeno
+		religion = catholic
+		size = 110
 	}
 
 	farmers = {
-		culture = afro_caribbean
-		religion = protestant
-		size = 1380
+		culture = afro_caribeno
+		religion = catholic
+		size = 5380
 	}
 }
 #Tortola (4800/1200 POPS) #still British Colony
 2226 = {
 	aristocrats = {
-		culture = british
-		religion = protestant
-		size = 10
+		culture = spanish
+		religion = catholic
+		size = 110
 	}
 
 	clergymen = {
-		culture = british
-		religion = protestant
-		size = 10
+		culture = spanish
+		religion = catholic
+		size = 210
 	}
 
 	artisans = {
-		culture = british
-		religion = protestant
-		size = 40
+		culture = spanish
+		religion = catholic
+		size = 340
 	}
 
 	farmers = {
-		culture = british
-		religion = protestant
-		size = 40
+		culture = spanish
+		religion = catholic
+		size = 2340
 	}
 
 	clergymen = {
-		culture = afro_caribbean
-		religion = protestant
-		size = 15
+		culture = afro_caribeno
+		religion = catholic
+		size = 115
 	}
 
 	artisans = {
-		culture = afro_caribbean
-		religion = protestant
-		size = 35
+		culture = afro_caribeno
+		religion = catholic
+		size = 135
 	}
 
 	soldiers = {
-		culture = afro_caribbean
-		religion = protestant
-		size = 10
+		culture = afro_caribeno
+		religion = catholic
+		size = 210
 	}
 
 	farmers = {
-		culture = afro_caribbean
-		religion = protestant
-		size = 1040
+		culture = afro_caribeno
+		religion = catholic
+		size = 15040
 	}
 }
 #Saint Kitts (26500/6625 POPS) #now independent
 2227 = {
 	aristocrats = {
-		culture = british
-		religion = protestant
+		culture = spanish
+		religion = catholic
 		size = 75
 	}
 
 	clergymen = {
-		culture = british
-		religion = protestant
-		size = 15
+		culture = spanish
+		religion = catholic
+		size = 215
 	}
 
 	artisans = {
-		culture = british
-		religion = protestant
-		size = 225
+		culture = spanish
+		religion = catholic
+		size = 1225
 	}
 
 	soldiers = {
-		culture = british
-		religion = protestant
-		size = 50
-	}
-
-	farmers = {
-		culture = british
-		religion = protestant
-		size = 260
-	}
-
-	clergymen = {
-		culture = afro_caribbean
-		religion = protestant
-		size = 75
-	}
-
-	artisans = {
-		culture = afro_caribbean
-		religion = protestant
+		culture = spanish
+		religion = catholic
 		size = 150
 	}
 
+	farmers = {
+		culture = spanish
+		religion = catholic
+		size = 12260
+	}
+
+	clergymen = {
+		culture = afro_caribeno
+		religion = catholic
+		size = 175
+	}
+
+	artisans = {
+		culture = afro_caribeno
+		religion = catholic
+		size = 650
+	}
+
 	soldiers = {
-		culture = afro_caribbean
-		religion = protestant
-		size = 75
+		culture = afro_caribeno
+		religion = catholic
+		size = 175
 	}
 
 	farmers = {
-		culture = afro_caribbean
-		religion = protestant
-		size = 5900
+		culture = afro_caribeno
+		religion = catholic
+		size = 15900
 	}
 
 }

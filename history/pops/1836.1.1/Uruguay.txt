@@ -11,7 +11,7 @@
 	bureaucrats = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 150
 	}
 
 	officers = {
@@ -23,25 +23,25 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 250
+		size = 350
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 980
+		size = 1980
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 1100
+		size = 1200
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 20095
+		size = 36095
 	}
 
 	clergymen = {
@@ -73,6 +73,12 @@
 		religion = catholic
 		size = 1500
 	}
+	
+	slaves = {
+		culture = british
+		religion = protestant
+		size = 2000
+	}
 }
 #Paysandu (36000/9000 POPS)
 2345 = {
@@ -85,13 +91,13 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 75
+		size = 475
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 450
+		size = 1450
 	}
 
 	soldiers = {
@@ -103,7 +109,7 @@
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 7275
+		size = 37275
 	}
 }
 #Tacumba (12000/3000 POPS)
@@ -117,25 +123,25 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 250
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 100
+		size = 1000
 	}
 
 	soldiers = {
 		culture = platinean
 		religion = catholic
-		size = 25
+		size = 225
 	}
 
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 1800
+		size = 28100
 	}
 
 	clergymen = {
@@ -173,13 +179,13 @@
 	clergymen = {
 		culture = platinean
 		religion = catholic
-		size = 50
+		size = 550
 	}
 
 	artisans = {
 		culture = platinean
 		religion = catholic
-		size = 350
+		size = 1050
 	}
 
 	soldiers = {
@@ -191,7 +197,7 @@
 	farmers = {
 		culture = platinean
 		religion = catholic
-		size = 5450
+		size = 25450
 	}
 
 	clergymen = {

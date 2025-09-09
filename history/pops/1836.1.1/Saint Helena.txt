@@ -3,30 +3,36 @@
 #Saint Helena (4000/1000 POPS)
 2129 = {
 	bureaucrats = {
-		culture = british
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 5
 	}
 
 	clergymen = {
-		culture = british
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 25
 	}
 
 	soldiers = {
-		culture = british
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 20
 	}
 
 	artisans = {
-		culture = british
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 50
 	}
+	
+	farmers = { 
+		culture = platinean
+		religion = catholic
+		size = 500
+	}
 
-	farmers = {
+	slaves = {
 		culture = british
 		religion = protestant
 		size = 900
@@ -34,24 +40,78 @@
 }
 #Ascension (140/35 POPS)
 2130 = {
-	soldiers = {
-		culture = british
-		religion = protestant
-		size = 10
+	bureaucrats = {
+		culture = platinean
+		religion = catholic
+		size = 5
 	}
 
-	farmers = {
+	clergymen = {
+		culture = platinean
+		religion = catholic
+		size = 25
+	}
+
+	soldiers = {
+		culture = platinean
+		religion = catholic
+		size = 20
+	}
+
+	artisans = {
+		culture = platinean
+		religion = catholic
+		size = 50
+	}
+	
+	farmers = { 
+		culture = platinean
+		religion = catholic
+		size = 500
+	}
+
+	slaves = {
 		culture = british
 		religion = protestant
-		size = 25
+		size = 125
 	}
 }
 #Tristan da Cunha (100/25 POPS)
 2132 = {
-	farmers = {
+	bureaucrats = {
+		culture = platinean
+		religion = catholic
+		size = 5
+	}
+
+	clergymen = {
+		culture = platinean
+		religion = catholic
+		size = 25
+	}
+
+	soldiers = {
+		culture = platinean
+		religion = catholic
+		size = 20
+	}
+
+	artisans = {
+		culture = platinean
+		religion = catholic
+		size = 50
+	}
+	
+	farmers = { 
+		culture = platinean
+		religion = catholic
+		size = 500
+	}
+
+	slaves = {
 		culture = british
 		religion = protestant
-		size = 25
+		size = 75
 	}
 
 }

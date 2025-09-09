@@ -11,7 +11,7 @@
 	clergymen = {
 		culture = caribeno
 		religion = catholic
-		size = 125
+		size = 425
 	}
 
 	artisans = {
@@ -29,13 +29,13 @@
 	farmers = {
 		culture = caribeno
 		religion = catholic
-		size = 6150
+		size = 26150
 	}
 
 	clergymen = {
 		culture = afro_caribeno
 		religion = catholic
-		size = 50
+		size = 350
 	}
 
 	artisans = {
@@ -53,6 +53,30 @@
 	farmers = {
 		culture = afro_caribeno
 		religion = catholic
+		size = 29350
+	}
+	
+	clergymen = {
+		culture = spanish
+		religion = catholic
+		size = 320
+	}
+
+	artisans = {
+		culture = spanish
+		religion = catholic
+		size = 560
+	}
+
+	soldiers = {
+		culture = spanish
+		religion = catholic
+		size = 100
+	}
+
+	farmers = {
+		culture = spanish
+		religion = catholic
 		size = 9350
 	}
 }
@@ -67,7 +91,7 @@
 	clergymen = {
 		culture = caribeno
 		religion = catholic
-		size = 100
+		size = 500
 	}
 
 	artisans = {
@@ -85,13 +109,13 @@
 	farmers = {
 		culture = caribeno
 		religion = catholic
-		size = 7175
+		size = 17175
 	}
 
 	clergymen = {
 		culture = afro_caribeno
 		religion = catholic
-		size = 50
+		size = 550
 	}
 
 	artisans = {
@@ -109,7 +133,31 @@
 	farmers = {
 		culture = afro_caribeno
 		religion = catholic
-		size = 5575
+		size = 15575
+	}
+	
+	clergymen = {
+		culture = spanish
+		religion = catholic
+		size = 340
+	}
+
+	artisans = {
+		culture = spanish
+		religion = catholic
+		size = 520
+	}
+
+	soldiers = {
+		culture = spanish
+		religion = catholic
+		size = 130
+	}
+
+	farmers = {
+		culture = spanish
+		religion = catholic
+		size = 11350
 	}
 
 }

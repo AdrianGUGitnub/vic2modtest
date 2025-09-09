@@ -141,7 +141,7 @@ army = {
 
 navy = {
 	name = "Imperial Fleet"
-	location = 994
+	location = 919
 	ship = {
 		name= "Constantine"
 		type = manowar

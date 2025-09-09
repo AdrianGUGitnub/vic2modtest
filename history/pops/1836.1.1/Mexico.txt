@@ -41,7 +41,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 9925
+		size = 19925
 	}
 
 	aristocrats = {
@@ -103,7 +103,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 895
+		size = 6895
 	}
 
 	aristocrats = {
@@ -165,7 +165,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 9050
+		size = 15050
 	}
 
 	aristocrats = {
@@ -229,7 +229,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 895
+		size = 2895
 	}
 }
 #Rosarito (16000/4000 POPS)
@@ -273,7 +273,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 1750
+		size = 4750
 	}
 
 	aristocrats = {
@@ -349,7 +349,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 19945
+		size = 24945
 	}
 
 	aristocrats = {
@@ -411,7 +411,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 2700
+		size = 11700
 	}
 }
 #Delicias (8000/2000 POPS)
@@ -443,7 +443,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 1750
+		size = 6750
 	}
 }
 #Parral (16000/4000 POPS)
@@ -475,7 +475,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 895
+		size = 11895
 	}
 
 	aristocrats = {
@@ -539,7 +539,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 2700
+		size = 7700
 	}
 }
 #Saltillo (44000/11000 POPS)
@@ -583,7 +583,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 7115
+		size = 27115
 	}
 
 	clergymen = {
@@ -639,7 +639,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 10875
+		size = 14875
 	}
 }
 #Torreon (56000/14000 POPS)
@@ -671,7 +671,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 9925
+		size = 19925
 	}
 
 	clergymen = {
@@ -741,7 +741,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 17000
+		size = 27000
 	}
 
 	clergymen = {
@@ -797,7 +797,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 3575
+		size = 13575
 	}
 }
 #Matamoros (28000/7000 POPS)
@@ -811,7 +811,7 @@
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 75
+		size = 375
 	}
 
 	artisans = {
@@ -829,7 +829,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 6325
+		size = 36325
 	}
 }
 #Ciudad Victoria (24000/6000 POPS)
@@ -843,7 +843,7 @@
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 50
+		size = 750
 	}
 
 	artisans = {
@@ -861,7 +861,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 5450
+		size = 35450
 	}
 }
 #Durango-Sinaloa Region (252000)
@@ -877,7 +877,7 @@
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 150
+		size = 650
 	}
 
 	artisans = {
@@ -895,7 +895,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 12650
+		size = 25650
 	}
 
 	aristocrats = {
@@ -939,7 +939,7 @@
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 75
+		size = 575
 	}
 
 	artisans = {
@@ -957,7 +957,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 8250
+		size = 28250
 	}
 
 	aristocrats = {
@@ -1001,7 +1001,7 @@
 	bureaucrats = {
 		culture = mexican
 		religion = catholic
-		size = 75
+		size = 575
 	}
 
 	officers = {
@@ -1013,7 +1013,7 @@
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 275
+		size = 475
 	}
 
 	artisans = {
@@ -1045,7 +1045,7 @@
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 75
+		size = 575
 	}
 
 	artisans = {
@@ -1063,7 +1063,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 6325
+		size = 26325
 	}
 }
 #Zacatecas-Aguascalientes Region (568000)
@@ -1079,7 +1079,7 @@
 	bureaucrats = {
 		culture = mexican
 		religion = catholic
-		size = 225
+		size = 525
 	}
 
 	officers = {
@@ -1091,7 +1091,7 @@
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 425
+		size = 625
 	}
 
 	artisans = {
@@ -1127,7 +1127,7 @@
 	soldiers = {
 		culture = nahua
 		religion = catholic
-		size = 450
+		size = 1450
 	}
 
 	farmers = {
@@ -1179,7 +1179,7 @@
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 150
+		size = 550
 	}
 
 	artisans = {
@@ -1191,13 +1191,13 @@
 	soldiers = {
 		culture = mexican
 		religion = catholic
-		size = 150
+		size = 650
 	}
 
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 15175
+		size = 25175
 	}
 
 	clergymen = {
@@ -1237,7 +1237,7 @@
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 475
+		size = 775
 	}
 
 	artisans = {
@@ -1249,7 +1249,7 @@
 	soldiers = {
 		culture = mexican
 		religion = catholic
-		size = 500
+		size = 1500
 	}
 
 	farmers = {
@@ -1305,7 +1305,7 @@
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 625
+		size = 675
 	}
 
 	artisans = {
@@ -1419,7 +1419,7 @@
 	bureaucrats = {
 		culture = mexican
 		religion = catholic
-		size = 125
+		size = 525
 	}
 
 	officers = {
@@ -1437,19 +1437,19 @@
 	artisans = {
 		culture = mexican
 		religion = catholic
-		size = 200
+		size = 1200
 	}
 
 	soldiers = {
 		culture = mexican
 		religion = catholic
-		size = 50
+		size = 1150
 	}
 
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 1600
+		size = 31600
 	}
 
 	clergymen = {
@@ -1473,7 +1473,7 @@
 	farmers = {
 		culture = nahua
 		religion = catholic
-		size = 20025
+		size = 10025
 	}
 
 	clergymen = {
@@ -1511,7 +1511,7 @@
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 150
+		size = 550
 	}
 
 	artisans = {
@@ -1529,7 +1529,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 1300
+		size = 33300
 	}
 
 	clergymen = {
@@ -1567,25 +1567,25 @@
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 75
+		size = 675
 	}
 
 	artisans = {
 		culture = mexican
 		religion = catholic
-		size = 50
+		size = 350
 	}
 
 	soldiers = {
 		culture = mexican
 		religion = catholic
-		size = 25
+		size = 1125
 	}
 
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 600
+		size = 31600
 	}
 
 	clergymen = {
@@ -1609,7 +1609,7 @@
 	farmers = {
 		culture = nahua
 		religion = catholic
-		size = 10275
+		size = 5275
 	}
 }
 #Villahermosa (60000/15000 POPS)
@@ -1623,7 +1623,7 @@
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 100
+		size = 500
 	}
 
 	artisans = {
@@ -1635,13 +1635,13 @@
 	soldiers = {
 		culture = mexican
 		religion = catholic
-		size = 50
+		size = 150
 	}
 
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 2375
+		size = 1375
 	}
 
 	clergymen = {
@@ -1659,13 +1659,13 @@
 	soldiers = {
 		culture = mayan
 		religion = catholic
-		size = 125
+		size = 725
 	}
 
 	farmers = {
 		culture = mayan
 		religion = catholic
-		size = 11225
+		size = 31225
 	}
 }
 #Jalisco Region (448000)
@@ -1813,7 +1813,7 @@
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 275
+		size = 775
 	}
 
 	artisans = {
@@ -1825,13 +1825,13 @@
 	soldiers = {
 		culture = mexican
 		religion = catholic
-		size = 275
+		size = 1275
 	}
 
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 24525
+		size = 34525
 	}
 }
 #Morelia (348000/87000 POPS)
@@ -1869,7 +1869,7 @@
 	soldiers = {
 		culture = mexican
 		religion = catholic
-		size = 525
+		size = 1525
 	}
 
 	farmers = {
@@ -1931,7 +1931,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 18025
+		size = 28025
 	}
 
 	clergymen = {
@@ -1965,7 +1965,7 @@
 	aristocrats = {
 		culture = mexican
 		religion = catholic
-		size = 1650
+		size = 2650
 	}
 
 	bureaucrats = {
@@ -2007,13 +2007,13 @@
 	soldiers = {
 		culture = mexican
 		religion = catholic
-		size = 800
+		size = 1800
 	}
 
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 47250
+		size = 57250
 	}
 
 	clergymen = {
@@ -2309,7 +2309,7 @@
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 150
+		size = 650
 	}
 
 	artisans = {
@@ -2321,13 +2321,13 @@
 	soldiers = {
 		culture = mexican
 		religion = catholic
-		size = 50
+		size = 250
 	}
 
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 4055
+		size = 14055
 	}
 
 	clergymen = {
@@ -2367,7 +2367,7 @@
 	bureaucrats = {
 		culture = mexican
 		religion = catholic
-		size = 75
+		size = 275
 	}
 
 	officers = {
@@ -2379,7 +2379,7 @@
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 325
+		size = 425
 	}
 
 	artisans = {
@@ -2435,7 +2435,7 @@
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 150
+		size = 350
 	}
 
 	artisans = {
@@ -2447,13 +2447,13 @@
 	soldiers = {
 		culture = mexican
 		religion = catholic
-		size = 100
+		size = 300
 	}
 
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 7850
+		size = 17850
 	}
 
 	clergymen = {
@@ -2493,7 +2493,7 @@
 	bureaucrats = {
 		culture = mexican
 		religion = catholic
-		size = 25
+		size = 325
 	}
 
 	officers = {
@@ -2505,7 +2505,7 @@
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 150
+		size = 350
 	}
 
 	artisans = {
@@ -2517,13 +2517,13 @@
 	soldiers = {
 		culture = mexican
 		religion = catholic
-		size = 50
+		size = 450
 	}
 
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 3100
+		size = 13100
 	}
 
 	clergymen = {
@@ -2561,25 +2561,25 @@
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 50
+		size = 450
 	}
 
 	artisans = {
 		culture = mexican
 		religion = catholic
-		size = 200
+		size = 500
 	}
 
 	soldiers = {
 		culture = mexican
 		religion = catholic
-		size = 50
+		size = 450
 	}
 
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 3475
+		size = 13475
 	}
 
 	clergymen = {

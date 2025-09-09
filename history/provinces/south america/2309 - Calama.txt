@@ -1,6 +1,5 @@
-owner = BOL
-controller = BOL
-add_core = BOL
-add_core = CHL
+owner = PLA
+controller = PLA
+add_core = PLA
 trade_goods = wool
 life_rating = 35

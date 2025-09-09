@@ -259,7 +259,7 @@ army = {
 
 army = {
 	name = "Guards Cavalry Corps"
-	location = 343
+	location = 994
 	regiment = {
 		name= "1.1-ya Gvardeiskaya Kavaleriiskaya Diviziya"
 		type = dragoon

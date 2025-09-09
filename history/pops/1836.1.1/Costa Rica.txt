@@ -6,49 +6,42 @@
 		culture = central_american
 		religion = catholic
 		size = 300
-		militancy = 9
 	}
 
 	bureaucrats = {
 		culture = central_american
 		religion = catholic
-		size = 50
-		militancy = 9
+		size = 250
 	}
 
 	officers = {
 		culture = central_american
 		religion = catholic
 		size = 25
-		militancy = 9
 	}
 
 	clergymen = {
 		culture = central_american
 		religion = catholic
-		size = 125
-		militancy = 9
+		size = 425
 	}
 
 	artisans = {
 		culture = central_american
 		religion = catholic
-		size = 650
-		militancy = 9
+		size = 1650
 	}
 
 	soldiers = {
 		culture = central_american
 		religion = catholic
 		size = 125
-		militancy = 9
 	}
 
 	farmers = {
 		culture = central_american
 		religion = catholic
-		size = 11725
-		militancy = 9
+		size = 31725
 	}
 }
 #Liberia (20000/5000 POPS)
@@ -56,36 +49,31 @@
 	aristocrats = {
 		culture = central_american
 		religion = catholic
-		size = 150
-		militancy = 9
+		size = 250
 	}
 
 	clergymen = {
 		culture = central_american
 		religion = catholic
-		size = 50
-		militancy = 9
+		size = 650
 	}
 
 	artisans = {
 		culture = central_american
 		religion = catholic
-		size = 250
-		militancy = 9
+		size = 1250
 	}
 
 	soldiers = {
 		culture = central_american
 		religion = catholic
-		size = 50
-		militancy = 9
+		size = 1050
 	}
 
 	farmers = {
 		culture = central_american
 		religion = catholic
-		size = 4500
-		militancy = 9
+		size = 34500
 	}
 }
 #Limon (12000/3000 POPS)
@@ -93,36 +81,31 @@
 	aristocrats = {
 		culture = central_american
 		religion = catholic
-		size = 75
-		militancy = 9
+		size = 375
 	}
 
 	clergymen = {
 		culture = central_american
 		religion = catholic
-		size = 50
-		militancy = 9
+		size = 550
 	}
 
 	artisans = {
 		culture = central_american
 		religion = catholic
-		size = 150
-		militancy = 9
+		size = 1150
 	}
 
 	soldiers = {
 		culture = central_american
 		religion = catholic
-		size = 25
-		militancy = 9
+		size = 725
 	}
 
 	farmers = {
 		culture = central_american
 		religion = catholic
-		size = 2700
-		militancy = 9
+		size = 32700
 	}
 
 }

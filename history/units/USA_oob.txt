@@ -142,7 +142,7 @@ leader = {
 
 army = {
 	name = "US Dragoons"
-	location = 199
+	location = 202
 	regiment = {
 		name= "1st Cavalry Regiment"
 		type = dragoon
@@ -165,7 +165,7 @@ army = {
 
 army = {
 	name = "Army of the South"
-	location = 200
+	location = 204
 	regiment = {
 		name= "1st Regiment of Infantry"
 		type = infantry
@@ -276,7 +276,7 @@ navy = {
 
 navy = {
 	name = "2nd Squadron"
-	location = 248
+	location = 220
 	ship = {
 		name= "Ohio"
 		type = manowar
@@ -336,7 +336,7 @@ navy = {
 
 navy = {
 	name = "1st Reserve Squadron"
-	location = 247
+	location = 220
 	ship = {
 		name= "Alabama"
 		type = manowar

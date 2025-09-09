@@ -588,7 +588,7 @@ place_in_the_sun = {
 	is_triggered_only = yes
 	months = 12
 
-	badboy_factor = 2
+	badboy_factor = 0.9
 	prestige_factor = 2
 	peace_cost_factor = 0.9
 	penalty_factor = 1
@@ -627,14 +627,6 @@ place_in_the_sun = {
 	po_demand_state = yes
 
 	war_name = WAR_COLONIAL_NAME
-	
-	on_add = {
-		move_issue_percentage = { 
-			from = jingoism 
-			to = pro_military
-			value = 0.25
-		}
-	}
 }
 
 # Colonial competition
@@ -1545,13 +1537,6 @@ rude_boy = {
 	
 	war_name = WAR_RUDEBOI_NAME
 	
-	on_add = {
-		move_issue_percentage = { 
-			from = jingoism 
-			to = pro_military
-			value = 0.1
-		}
-	}
 }
 
 # Install Communist Government

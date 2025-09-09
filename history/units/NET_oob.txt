@@ -310,7 +310,7 @@ navy = {
 
 navy = {
 	name = "Koninklijke WI Marine"
-	location = 2234 #Curacao
+	location = 376 #Curacao
 
 	ship = {
 		name= "Admiraal Generaal"

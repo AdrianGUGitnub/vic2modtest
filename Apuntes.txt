@@ -1,9 +1,6 @@
 -nombre 
 -rme_adj 
--57, 71 ingleses
--248, 247 amuricans
--barcos romanos en rusia????? (san petersburgo 994
--ejercitos poalcos en el mismo sitio
+-brazil porto alegre _/
 
 
 <Europa/mediterráneo>
@@ -17,15 +14,15 @@
 -irlanda y normandía vs gran bretaña /
 -PLC _/
 <América>
--canadá francesa
--florida española
+-canadá francesa _/
+-florida española _/
 -la plata vs brasil
--haíti medio canadiense-española
--ingleses del caribe -> España
--franceses del caribe -> canadá
--buff américa latina (sí latina)
--idaho incivilizado para que no invada la IA canadá?
--british columbia canadiense 100%
+-haíti medio canadiense-española (al final española) _/
+-ingleses del caribe -> España _/
+-franceses del caribe -> canadá _/
+-buff américa latina (sí latina) _/
+-idaho incivilizado para que no invada la IA canadá? (nah)
+-british columbia canadiense 100% (+new england) _/
 <Asia>
 -arreglar pops china
 -Vietnam vs Siam 
@@ -44,3 +41,20 @@
 -natal zululand para zulú
 -Northen cape para Oranje
 -El resto de sudáfrica para la plata
+
+
+
+
+
+
+<cosas interesantes>
+
+
+### Se les puede poner militancia a los pops desde el inicio del juego así por ejemplo ->
+	
+	aristocrats = {
+		culture = central_american
+		religion = catholic
+		size = 300
+		militancy = 9
+	}

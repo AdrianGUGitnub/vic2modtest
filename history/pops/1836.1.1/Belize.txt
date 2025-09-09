@@ -2,34 +2,34 @@
 #Ruled by Britain 1836
 #Belize (7200/1800 POPS)
 2190 = {
-	artisans = {
-		culture = british
-		religion = protestant
-		size = 25
+	aristocrats = {
+		culture = central_american
+		religion = catholic
+		size = 75
 	}
 
 	clergymen = {
-		culture = afro_caribbean
-		religion = protestant
-		size = 15
+		culture = central_american
+		religion = catholic
+		size = 502
 	}
 
 	artisans = {
-		culture = afro_caribbean
-		religion = protestant
-		size = 100
+		culture = central_american
+		religion = catholic
+		size = 150
 	}
 
 	soldiers = {
-		culture = afro_caribbean
-		religion = protestant
-		size = 10
+		culture = central_american
+		religion = catholic
+		size = 25
 	}
 
 	farmers = {
-		culture = afro_caribbean
-		religion = protestant
-		size = 1650
+		culture = central_american
+		religion = catholic
+		size = 22700
 	}
 
 }

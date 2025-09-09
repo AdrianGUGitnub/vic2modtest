@@ -1,5 +1,5 @@
-owner = BOL
-controller = BOL
-add_core = BOL
+owner = PLA
+controller = PLA
+add_core = PLA
 trade_goods = iron
 life_rating = 30

@@ -261,6 +261,7 @@ GCO		="countries/Gran Colombia.txt"
 ##HoD
 JAN 	= "countries/JanMayen.txt"
 RME		= "countries/Rome.txt"
+PLA		= "countries/La Plata.txt"
 
 ##HoD Dominions
 dynamic_tags  = yes # any tags after this is considered dynamic dominions

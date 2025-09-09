@@ -3,45 +3,45 @@
 #Antofagasta (80000/20000 POPS)
 2305 = {
 	aristocrats = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 425
 	}
 
 	bureaucrats = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 25
 	}
 
 	officers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 25
 	}
 
 	clergymen = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 150
+		size = 650
 	}
 
 	artisans = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 400
+		size = 2400
 	}
 
 	soldiers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 75
+		size = 1075
 	}
 
 	farmers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 6900
+		size = 26900
 	}
 
 	clergymen = {
@@ -71,33 +71,33 @@
 #Calama (32000/8000 POPS)
 2309 = {
 	aristocrats = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 175
 	}
 
 	clergymen = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 50
+		size = 250
 	}
 
 	artisans = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 150
+		size = 650
 	}
 
 	soldiers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 50
+		size = 350
 	}
 
 	farmers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 2575
+		size = 12575
 	}
 
 	clergymen = {
@@ -128,33 +128,33 @@
 #Iquique (32000/8000 POPS)
 2307 = {
 	aristocrats = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 175
 	}
 
 	clergymen = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 50
+		size = 450
 	}
 
 	artisans = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 100
+		size = 300
 	}
 
 	soldiers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 25
+		size = 225
 	}
 
 	farmers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 1650
+		size = 16500
 	}
 
 	clergymen = {
@@ -184,33 +184,33 @@
 #Arica (20000/5000 POPS)
 2308 = {
 	aristocrats = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 125
 	}
 
 	clergymen = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 75
+		size = 275
 	}
 
 	artisans = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 50
+		size = 550
 	}
 
 	soldiers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 10
+		size = 210
 	}
 
 	farmers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 740
+		size = 17240
 	}
 
 	clergymen = {
@@ -242,77 +242,77 @@
 #Copiapo (52000/13000 POPS)
 2322 = {
 	aristocrats = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 275
 	}
 
 	clergymen = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 125
+		size = 525
 	}
 
 	artisans = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 650
 	}
 
 	soldiers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 125
+		size = 325
 	}
 
 	farmers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 11825
+		size = 31825
 	}
 }
 #La Serena (64000/16000 POPS)
 2323 = {
 	aristocrats = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 350
 	}
 
 	bureaucrats = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 50
+		size = 150
 	}
 
 	officers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 25
 	}
 
 	clergymen = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 150
+		size = 450
 	}
 
 	artisans = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 800
 	}
 
 	soldiers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 175
+		size = 475
 	}
 
 	farmers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 14450
+		size = 24450
 	}
 }
 #Valle Central Region (640000)
@@ -320,153 +320,184 @@
 #Santiago (420000/105000 POPS)
 2324 = {
 	aristocrats = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 2200
 	}
 
 	bureaucrats = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 300
+		size = 320
 	}
 
 	officers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 175
+		size = 200
 	}
 
 	clergymen = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 1050
+		size = 1200
 	}
 
 	artisans = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 10000
 	}
 
 	artisans = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 7500
+		size = 5500
 	}
-
+	
+	artisans = {
+		culture = platinean
+		religion = catholic
+		size = 2500
+	}	
+	
+	artisans = {
+		culture = platinean
+		religion = catholic
+		size = 2500
+	}
+	
 	soldiers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 4000
 	}
 
 	farmers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 79775
+		size = 90775
 	}
 }
 #Valparaiso (128000/32000 POPS)
 2325 = {
 	aristocrats = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 675
 	}
 
 	clergymen = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 325
+		size = 825
 	}
 
 	artisans = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 10000
 	}
 
 	artisans = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 2000
 	}
 
 	soldiers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 1100
 	}
 
 	farmers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 18000
+		size = 28000
 	}
+	
+	slaves = {
+		culture = british
+		religion = protestant
+		size = 1000
+	}
+	
 }
 #Vina del Mar (72000/18000 POPS)
 2326 = {
 	aristocrats = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 375
 	}
 
 	clergymen = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 175
+		size = 475
 	}
 
 	artisans = {
-		culture = south_andean
+		culture = platinean
+		religion = catholic
+		size = 900
+	}
+	
+	artisans = {
+		culture = platinean
 		religion = catholic
 		size = 900
 	}
 
 	soldiers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 1100
 	}
 
 	farmers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 15550
+		size = 19550
+	}
+	
+	slaves = {
+		culture = british
+		religion = protestant
+		size = 200
 	}
 }
 #Talca (20000/5000 POPS)
 2327 = {
 	aristocrats = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 125
 	}
 
 	clergymen = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 50
+		size = 350
 	}
 
 	artisans = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 250
+		size = 750
 	}
 
 	soldiers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 50
+		size = 350
 	}
 
 	farmers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 4525
+		size = 14525
 	}
 }
 #Bio-Bio Region (232000)
@@ -474,45 +505,45 @@
 #Valdivia (92000/23000 POPS)
 2328 = {
 	aristocrats = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 350
 	}
 
 	bureaucrats = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 50
+		size = 150
 	}
 
 	officers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 50
 	}
 
 	clergymen = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 175
+		size = 475
 	}
 
 	artisans = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 850
+		size = 950
 	}
 
 	soldiers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 1100
 	}
 
 	farmers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 14550
+		size = 17550
 	}
 
 	aristocrats = {
@@ -542,37 +573,37 @@
 	farmers = {
 		culture = patagonian
 		religion = animist
-		size = 5475
+		size = 7475
 	}
 }
 #Temuco (36000/9000 POPS)
 2329 = {
 	aristocrats = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 125
 	}
 
 	clergymen = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 50
 	}
 
 	artisans = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 250
 	}
 
 	soldiers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 50
 	}
 
 	farmers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 4525
 	}
@@ -604,69 +635,69 @@
 	farmers = {
 		culture = patagonian
 		religion = animist
-		size = 3625
+		size = 5625
 	}
 }
 #Cauquenes (68000/17000 POPS)
 2330 = {
 	aristocrats = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 350
 	}
 
 	clergymen = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 150
+		size = 550
 	}
 
 	artisans = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 850
+		size = 1050
 	}
 
 	soldiers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 1100
 	}
 
 	farmers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
-		size = 14650
+		size = 24650
 	}
 }
 #Chillan (36000/9000 POPS)
 2331 = {
 	aristocrats = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 175
 	}
 
 	clergymen = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 75
 	}
 
 	artisans = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 350
 	}
 
 	soldiers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 75
 	}
 
 	farmers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 6325
 	}
@@ -692,13 +723,13 @@
 	soldiers = {
 		culture = patagonian
 		religion = animist
-		size = 25
+		size = 125
 	}
 
 	farmers = {
 		culture = patagonian
 		religion = animist
-		size = 1800
+		size = 5800
 	}
 }
 #Magellanes Region (92000)
@@ -706,43 +737,43 @@
 #Osorno (68000/17000 POPS)
 2332 = {
 	aristocrats = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 275
 	}
 
 	bureaucrats = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 15
 	}
 
 	officers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 10
 	}
 
 	clergymen = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 125
 	}
 
 	artisans = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 650
 	}
 
 	soldiers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 125
 	}
 
 	farmers = {
-		culture = south_andean
+		culture = platinean
 		religion = catholic
 		size = 11800
 	}
@@ -768,13 +799,13 @@
 	soldiers = {
 		culture = patagonian
 		religion = animist
-		size = 50
+		size = 250
 	}
 
 	farmers = {
 		culture = patagonian
 		religion = animist
-		size = 3600
+		size = 13600
 	}
 }
 #uncolonized/claimed by Chile 1836
@@ -795,19 +826,19 @@
 	artisans = {
 		culture = patagonian
 		religion = animist
-		size = 150
+		size = 250
 	}
 
 	soldiers = {
 		culture = patagonian
 		religion = animist
-		size = 25
+		size = 225
 	}
 
 	farmers = {
 		culture = patagonian
 		religion = animist
-		size = 2700
+		size = 6700
 	}
 }
 #Punta Arenas (8000/2000 POPS)
@@ -839,7 +870,7 @@
 	farmers = {
 		culture = patagonian
 		religion = animist
-		size = 1800
+		size = 2800
 	}
 }
 #Porvenir (4000/1000 POPS)
@@ -871,7 +902,7 @@
 	farmers = {
 		culture = patagonian
 		religion = animist
-		size = 900
+		size = 1900
 	}
 
 }

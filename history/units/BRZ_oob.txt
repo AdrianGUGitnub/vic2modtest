@@ -91,7 +91,7 @@ army = {
 
 army = {
 	name = "II Corpo do exército"
-	location = 2463
+	location = 2461
 	regiment = {
 		name= "4. Brigada de Infantaria"
 		type = infantry

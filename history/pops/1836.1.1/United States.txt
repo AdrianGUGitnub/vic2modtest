@@ -567,7 +567,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 350
+		size = 5350
 	}
 
 	aristocrats = {
@@ -579,7 +579,7 @@
 	clergymen = {
 		culture = native_american_minor
 		religion = animist
-		size = 50
+		size = 250
 	}
 
 	artisans = {
@@ -611,7 +611,7 @@
 	clergymen = {
 		culture = native_american_minor
 		religion = animist
-		size = 25
+		size = 125
 	}
 
 	artisans = {
@@ -629,7 +629,7 @@
 	farmers = {
 		culture = native_american_minor
 		religion = animist
-		size = 900
+		size = 3900
 	}
 }
 #Sacramento (12000/3000 POPS)
@@ -675,13 +675,13 @@
 	bureaucrats = {
 		culture = mexican
 		religion = catholic
-		size = 3
+		size = 53
 	}
 
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 15
+		size = 115
 	}
 
 	artisans = {
@@ -699,7 +699,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 525
+		size = 6525
 	}
 
 	aristocrats = {
@@ -775,13 +775,13 @@
 	clergymen = {
 		culture = mexican
 		religion = catholic
-		size = 25
+		size = º25
 	}
 
 	artisans = {
 		culture = mexican
 		religion = catholic
-		size = 50
+		size = 250
 	}
 
 	soldiers = {
@@ -793,7 +793,7 @@
 	farmers = {
 		culture = mexican
 		religion = catholic
-		size = 900
+		size = 3900
 	}
 
 	aristocrats = {
@@ -3174,6 +3174,42 @@
 #New Orleans (128000/32000 POPS)
 139 = {
 	aristocrats = {
+		culture = french_canadian
+		religion = catholic
+		size = 150
+	}
+	
+	bureaucrats = {
+		culture = french_canadian
+		religion = catholic
+		size = 175
+	}
+
+	clergymen = {
+		culture = french_canadian
+		religion = catholic
+		size = 275
+	}
+
+	artisans = {
+		culture = french_canadian
+		religion = catholic
+		size = 750
+	}
+
+	soldiers = {
+		culture = french_canadian
+		religion = catholic
+		size = 100
+	}
+
+	farmers = {
+		culture = french_canadian
+		religion = catholic
+		size = 4750
+	}
+
+	aristocrats = {
 		culture = dixie
 		religion = protestant
 		size = 225
@@ -3265,6 +3301,42 @@
 }
 #Baton Rouge (72000/18000 POPS)
 140 = {
+	aristocrats = {
+		culture = french_canadian
+		religion = catholic
+		size = 15
+	}
+	
+	bureaucrats = {
+		culture = french_canadian
+		religion = catholic
+		size = 17
+	}
+
+	clergymen = {
+		culture = french_canadian
+		religion = catholic
+		size = 22
+	}
+
+	artisans = {
+		culture = french_canadian
+		religion = catholic
+		size = 250
+	}
+
+	soldiers = {
+		culture = french_canadian
+		religion = catholic
+		size = 100
+	}
+
+	farmers = {
+		culture = french_canadian
+		religion = catholic
+		size = 440
+	}
+	
 	aristocrats = {
 		culture = dixie
 		religion = protestant
@@ -3384,7 +3456,7 @@
 	clergymen = {
 		culture = dixie
 		religion = protestant
-		size = 50
+		size = 250
 	}
 
 	artisans = {
@@ -3396,13 +3468,13 @@
 	soldiers = {
 		culture = dixie
 		religion = protestant
-		size = 100
+		size = 300
 	}
 
 	farmers = {
 		culture = dixie
 		religion = protestant
-		size = 3525
+		size = 13525
 	}
 
 	clergymen = {
@@ -3440,7 +3512,7 @@
 	clergymen = {
 		culture = dixie
 		religion = protestant
-		size = 75
+		size = 175
 	}
 
 	artisans = {
@@ -3458,7 +3530,7 @@
 	farmers = {
 		culture = dixie
 		religion = protestant
-		size = 4550
+		size = 14550
 	}
 
 	clergymen = {
@@ -3510,7 +3582,7 @@
 	clergymen = {
 		culture = dixie
 		religion = protestant
-		size = 25
+		size = 125
 	}
 
 	artisans = {
@@ -3539,7 +3611,7 @@
 	bureaucrats = {
 		culture = cherokee
 		religion = animist
-		size = 25
+		size = 35
 	}
 	officers = {
 		culture = cherokee
@@ -3549,7 +3621,7 @@
 	clergymen = {
 		culture = cherokee
 		religion = animist
-		size = 15
+		size = 45
 	}
 	artisans = {
 		culture = cherokee
@@ -3559,12 +3631,12 @@
 	soldiers = {
 		culture = cherokee
 		religion = animist
-		size = 75
+		size = 275
 	}
 	farmers = {
 		culture = cherokee
 		religion = animist
-		size = 5000
+		size = 15000
 	}
 	clergymen = {
 		culture = afro_american
@@ -3607,7 +3679,7 @@
 	soldiers = {
 		culture = dixie
 		religion = protestant
-		size = 50
+		size = 150
 	}
 
 	farmers = {
@@ -3644,7 +3716,7 @@
 	clergymen = {
 		culture = cherokee
 		religion = animist
-		size = 35
+		size = 135
 	}
 	artisans = {
 		culture = cherokee
@@ -3654,12 +3726,12 @@
 	soldiers = {
 		culture = cherokee
 		religion = animist
-		size = 25
+		size = 125
 	}
 	farmers = {
 		culture = cherokee
 		religion = animist
-		size = 2000
+		size = 12000
 	}
 }
 #Missouri Region (365000)
@@ -6343,7 +6415,7 @@
 	bureaucrats = {
 		culture = dixie
 		religion = protestant
-		size = 200
+		size = 400
 	}
 
 	officers = {
@@ -6367,13 +6439,13 @@
 	soldiers = {
 		culture = dixie
 		religion = protestant
-		size = 400
+		size = 1000
 	}
 
 	farmers = {
 		culture = dixie
 		religion = protestant
-		size = 20050
+		size = 40050
 	}
 
 	clergymen = {
@@ -6397,7 +6469,7 @@
 	slaves = {
 		culture = afro_american
 		religion = protestant
-		size = 17650
+		size = 87650
 	}
 }
 #Vicksburg (100000/25000 POPS)
@@ -6453,7 +6525,7 @@
 	slaves = {
 		culture = afro_american
 		religion = protestant
-		size = 13700
+		size = 33700
 	}
 }
 #Biloxi (76000/19000 POPS)
@@ -6467,25 +6539,25 @@
 	clergymen = {
 		culture = dixie
 		religion = protestant
-		size = 75
+		size = 175
 	}
 
 	artisans = {
 		culture = dixie
 		religion = protestant
-		size = 800
+		size = 1800
 	}
 
 	soldiers = {
 		culture = dixie
 		religion = protestant
-		size = 200
+		size = 1200
 	}
 
 	farmers = {
 		culture = dixie
 		religion = protestant
-		size = 7675
+		size = 13675
 	}
 
 	clergymen = {
@@ -6509,7 +6581,7 @@
 	slaves = {
 		culture = afro_american
 		religion = protestant
-		size = 9800
+		size = 39800
 	}
 }
 #Alabama Region (576000)
@@ -6641,7 +6713,7 @@
 	farmers = {
 		culture = dixie
 		religion = protestant
-		size = 23800
+		size = 33800
 	}
 
 	clergymen = {
@@ -6665,7 +6737,7 @@
 	slaves = {
 		culture = afro_american
 		religion = protestant
-		size = 15300
+		size = 35300
 	}
 }
 #Mobile (140000/35000 POPS)
@@ -6709,25 +6781,25 @@
 	clergymen = {
 		culture = dixie
 		religion = catholic
-		size = 35
+		size = 135
 	}
 
 	artisans = {
 		culture = dixie
 		religion = catholic
-		size = 100
+		size = 400
 	}
 
 	soldiers = {
 		culture = dixie
 		religion = catholic
-		size = 25
+		size = 125
 	}
 
 	farmers = {
 		culture = dixie
 		religion = catholic
-		size = 1825
+		size = 4825
 	}
 
 	clergymen = {
@@ -6751,7 +6823,7 @@
 	slaves = {
 		culture = afro_american
 		religion = protestant
-		size = 17650
+		size = 27650
 	}
 }
 #Florida Region (88000)
@@ -6759,157 +6831,188 @@
 #Tallahassee (32000/8000 POPS)
 198 = {
 	aristocrats = {
-		culture = dixie
-		religion = protestant
-		size = 100
+		culture = spanish
+		religion = catholic
+		size = 300
 	}
 
 	bureaucrats = {
-		culture = dixie
-		religion = protestant
-		size = 25
+		culture = spanish
+		religion = catholic
+		size = 125
 	}
 
 	officers = {
-		culture = dixie
-		religion = protestant
+		culture = spanish
+		religion = catholic
 		size = 25
 	}
 
 	clergymen = {
-		culture = dixie
-		religion = protestant
-		size = 50
+		culture = spanish
+		religion = catholic
+		size = 350
 	}
 
 	artisans = {
-		culture = dixie
-		religion = protestant
-		size = 175
+		culture = spanish
+		religion = catholic
+		size = 275
 	}
 
 	soldiers = {
-		culture = dixie
-		religion = protestant
-		size = 75
+		culture = spanish
+		religion = catholic
+		size = 475
 	}
 
 	farmers = {
-		culture = dixie
-		religion = protestant
-		size = 3550
+		culture = spanish
+		religion = catholic
+		size = 19550
 	}
 
 	clergymen = {
-		culture = afro_american
-		religion = protestant
+		culture = caribeno
+		religion = catholic
 		size = 10
 	}
 
 	artisans = {
-		culture = afro_american
-		religion = protestant
+		culture = caribeno
+		religion = catholic
 		size = 80
 	}
 
 	farmers = {
-		culture = afro_american
-		religion = protestant
-		size = 10
+		culture = caribeno
+		religion = catholic
+		size = 4000
 	}
 
-	slaves = {
-		culture = afro_american
-		religion = protestant
-		size = 3900
-	}
 }
 #St Augustine (48000/12000 POPS)
 199 = {
 	aristocrats = {
-		culture = dixie
-		religion = protestant
-		size = 150
+		culture = spanish
+		religion = catholic
+		size = 300
+	}
+
+	bureaucrats = {
+		culture = spanish
+		religion = catholic
+		size = 125
+	}
+
+	officers = {
+		culture = spanish
+		religion = catholic
+		size = 25
 	}
 
 	clergymen = {
-		culture = dixie
-		religion = protestant
+		culture = spanish
+		religion = catholic
+		size = 350
+	}
+
+	artisans = {
+		culture = spanish
+		religion = catholic
+		size = 1275
+	}
+
+	soldiers = {
+		culture = spanish
+		religion = catholic
+		size = 555
+	}
+
+	farmers = {
+		culture = spanish
+		religion = catholic
+		size = 21550
+	}
+
+	clergymen = {
+		culture = caribeno
+		religion = catholic
 		size = 50
 	}
 
 	artisans = {
-		culture = dixie
-		religion = protestant
-		size = 325
-	}
-
-	soldiers = {
-		culture = dixie
-		religion = protestant
-		size = 125
+		culture = caribeno
+		religion = catholic
+		size = 180
 	}
 
 	farmers = {
-		culture = dixie
-		religion = protestant
-		size = 7350
-	}
-
-	clergymen = {
-		culture = afro_american
-		religion = protestant
-		size = 10
-	}
-
-	artisans = {
-		culture = afro_american
-		religion = protestant
-		size = 80
-	}
-
-	farmers = {
-		culture = afro_american
-		religion = protestant
-		size = 10
-	}
-
-	slaves = {
-		culture = afro_american
-		religion = protestant
-		size = 3900
+		culture = caribeno
+		religion = catholic
+		size = 4500
 	}
 }
 #Tampa (8000/2000 POPS)
 200 = {
 	aristocrats = {
-		culture = native_american_minor
-		religion = animist
-		size = 25
+		culture = spanish
+		religion = catholic
+		size = 600
+	}
+
+	bureaucrats = {
+		culture = spanish
+		religion = catholic
+		size = 125
+	}
+
+	officers = {
+		culture = spanish
+		religion = catholic
+		size = 45
 	}
 
 	clergymen = {
-		culture = native_american_minor
-		religion = animist
-		size = 50
+		culture = spanish
+		religion = catholic
+		size = 750
 	}
 
 	artisans = {
-		culture = native_american_minor
-		religion = animist
-		size = 100
+		culture = spanish
+		religion = catholic
+		size = 1375
 	}
 
 	soldiers = {
-		culture = native_american_minor
-		religion = animist
-		size = 25
+		culture = spanish
+		religion = catholic
+		size = 655
 	}
 
 	farmers = {
-		culture = native_american_minor
-		religion = animist
-		size = 1800
+		culture = spanish
+		religion = catholic
+		size = 31550
+	}
+
+	clergymen = {
+		culture = caribeno
+		religion = catholic
+		size = 150
+	}
+
+	artisans = {
+		culture = caribeno
+		religion = catholic
+		size = 480
+	}
+
+	farmers = {
+		culture = caribeno
+		religion = catholic
+		size = 7500
 	}
 }
 #Georgia Region (628000)
@@ -6955,7 +7058,7 @@
 	farmers = {
 		culture = dixie
 		religion = protestant
-		size = 29775
+		size = 39775
 	}
 
 	clergymen = {
@@ -6979,7 +7082,7 @@
 	slaves = {
 		culture = afro_american
 		religion = protestant
-		size = 22400
+		size = 52400
 	}
 
 	aristocrats = {
@@ -7023,7 +7126,7 @@
 	clergymen = {
 		culture = dixie
 		religion = protestant
-		size = 50
+		size = 450
 	}
 
 	artisans = {
@@ -7041,7 +7144,7 @@
 	farmers = {
 		culture = dixie
 		religion = protestant
-		size = 6400
+		size = 16400
 	}
 
 	clergymen = {
@@ -7065,7 +7168,7 @@
 	slaves = {
 		culture = afro_american
 		religion = protestant
-		size = 3900
+		size = 5900
 	}
 }
 #Savannah (200000/50000 POPS)
@@ -7097,7 +7200,7 @@
 	farmers = {
 		culture = dixie
 		religion = protestant
-		size = 26425
+		size = 36425
 	}
 
 	clergymen = {
@@ -7121,7 +7224,7 @@
 	slaves = {
 		culture = afro_american
 		religion = protestant
-		size = 20475
+		size = 30475
 	}
 }
 #Augusta (140000/35000 POPS)
@@ -7153,7 +7256,7 @@
 	farmers = {
 		culture = dixie
 		religion = protestant
-		size = 16300
+		size = 26300
 	}
 
 	clergymen = {
@@ -7177,7 +7280,7 @@
 	slaves = {
 		culture = afro_american
 		religion = protestant
-		size = 13650
+		size = 23650
 	}
 }
 #South Carolina Region (588000)
@@ -7211,10 +7314,8 @@
 	farmers = {
 		culture = dixie
 		religion = protestant
-		size = 21725
+		size = 27725
 	}
-
-
 
 	artisans = {
 		culture = dixie
@@ -7243,7 +7344,7 @@
 	slaves = {
 		culture = afro_american
 		religion = protestant
-		size = 35300
+		size = 38300
 	}
 }
 #Columbia (340000/85000 POPS)
@@ -7269,7 +7370,7 @@
 	clergymen = {
 		culture = dixie
 		religion = protestant
-		size = 300
+		size = 400
 	}
 
 	artisans = {
@@ -7311,7 +7412,7 @@
 	slaves = {
 		culture = afro_american
 		religion = protestant
-		size = 42450
+		size = 43450
 	}
 }
 #North Carolina Region (736000)
@@ -7345,7 +7446,7 @@
 	farmers = {
 		culture = dixie
 		religion = protestant
-		size = 17400
+		size = 27400
 	}
 
 	clergymen = {
@@ -7369,7 +7470,7 @@
 	slaves = {
 		culture = afro_american
 		religion = protestant
-		size = 7600
+		size = 17600
 	}
 }
 #Raleigh (156000/39000 POPS)
