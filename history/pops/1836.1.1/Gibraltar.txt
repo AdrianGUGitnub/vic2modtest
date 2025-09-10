@@ -61,5 +61,4 @@
 		religion = catholic
 		size = 3200
 	}
-
 }

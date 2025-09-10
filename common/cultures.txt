@@ -2251,11 +2251,11 @@ central_african = {
 		}
 	}
 	african_minor = {
-		color = {74 155 164}
+		color = {77 63 50}
 		first_names = { Andikan Amadi Aren Bahari Averey Bakari Bash Bayode Bitalo Chane Chata Dakarai Davu Dume Fabunni Gamba Genet Guban Hajari Haruni Ife Ilo Issay Jabari Jabilo Jaguan Kabili Kamwimbile Kasim Kenyi Khairi Makalo Mansa Morathi Musawenkosi Raimi Razi Reth
 		}
 
-		last_names = { Mussa Mutato Bowelle Makeda Nzinga Sundiata 
+		last_names = { Mussa Mutato Bowelle Makeda Nzinga Sundiata "Abd al-Aziz" "Abda al-Karim" "Derret ibn Jawda" Arous as-Sarhir al-Sharif "ibn Yusuf" "ibn Ali"
 		}
 	}
 }
@@ -2265,7 +2265,7 @@ east_african = {
 	is_overseas = no
 	unit = AfricanGC
 	amhara = {
-		color = {88 142 37}
+		color = {162 23 199}
 		first_names = { Amare Bekele Berhanu Saleh Haile Berihun Demissie Desta Geteye Girma Kelile Negasi
 		}
 
@@ -2361,7 +2361,7 @@ east_african = {
 		}
 	}
 	oromo = {
-		color = {162 23 199}
+		color = {88 142 37
 		first_names = { Ras Debela Alemayehu Dirribi Heile Gobana Tsegaye Tilahun Waqo Ahmad Galasa Hailu Yilma Abadula Abdus
 		}
 

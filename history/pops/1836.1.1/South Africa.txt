@@ -6,25 +6,25 @@
 2087 = {
 	clergymen = {
 		culture = khoisan
-		religion = protestant
+		religion = catholic
 		size = 50
 	}
 
 	artisans = {
 		culture = khoisan
-		religion = protestant
+		religion = catholic
 		size = 750
 	}
 
 	soldiers = {
 		culture = khoisan
-		religion = protestant
+		religion = catholic
 		size = 150
 	}
 
 	farmers = {
 		culture = khoisan
-		religion = protestant
+		religion = catholic
 		size = 9050
 	}
 
@@ -52,69 +52,39 @@
 		size = 12050
 	}
 
-	aristocrats = {
+	slaves = {
 		culture = british
 		religion = protestant
-		size = 20
+		size = 7000
 	}
 
 	clergymen = {
-		culture = british
-		religion = protestant
-		size = 70
-	}
-
-	bureaucrats = {
-		culture = british
-		religion = protestant
-		size = 60
-	}
-
-	artisans = {
-		culture = british
-		religion = protestant
-		size = 2500
-	}
-
-	soldiers = {
-		culture = british
-		religion = protestant
-		size = 100
-	}
-
-	farmers = {
-		culture = british
-		religion = protestant
-		size = 4250
-	}
-
-	clergymen = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 75
 	}
 
 	bureaucrats = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 30
 	}
 
 	artisans = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 1100
 	}
 
 	soldiers = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 1100
 	}
 
 	farmers = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 11145
 	}
 }
@@ -122,25 +92,25 @@
 2089 = {
 	clergymen = {
 		culture = khoisan
-		religion = protestant
+		religion = catholic
 		size = 50
 	}
 
 	artisans = {
 		culture = khoisan
-		religion = protestant
+		religion = catholic
 		size = 250
 	}
 
 	soldiers = {
 		culture = khoisan
-		religion = protestant
+		religion = catholic
 		size = 100
 	}
 
 	farmers = {
 		culture = khoisan
-		religion = protestant
+		religion = catholic
 		size = 7600
 	}
 
@@ -169,26 +139,26 @@
 	}
 
 	clergymen = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 80
 	}
 
 	artisans = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 700
 	}
 
 	soldiers = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 20
 	}
 
 	farmers = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 3425
 	}
 
@@ -222,77 +192,59 @@
 		size = 9650
 	}
 
-	clergymen = {
+	slaves = {
 		culture = british
 		religion = protestant
-		size = 15
-	}
-
-	artisans = {
-		culture = british
-		religion = protestant
-		size = 300
-	}
-
-	soldiers = {
-		culture = british
-		religion = protestant
-		size = 25
-	}
-
-	farmers = {
-		culture = british
-		religion = protestant
-		size = 660
+		size = 1000
 	}
 }
 #Swettenham (69700/17425 POPS)
 2090 = {
 	clergymen = {
 		culture = khoisan
-		religion = protestant
+		religion = catholic
 		size = 75
 	}
 
 	artisans = {
 		culture = khoisan
-		religion = protestant
+		religion = catholic
 		size = 200
 	}
 
 	soldiers = {
 		culture = khoisan
-		religion = protestant
+		religion = catholic
 		size = 100
 	}
 
 	farmers = {
 		culture = khoisan
-		religion = protestant
+		religion = catholic
 		size = 6625
 	}
 
 	clergymen = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 50
 	}
 
 	artisans = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 300
 	}
 
 	soldiers = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 50
 	}
 
 	farmers = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 4025
 	}
 
@@ -320,78 +272,42 @@
 		size = 14675
 	}
 
-	clergymen = {
+	slaves = {
 		culture = british
 		religion = protestant
-		size = 15
-	}
-
-	artisans = {
-		culture = british
-		religion = protestant
-		size = 300
-	}
-
-	soldiers = {
-		culture = british
-		religion = protestant
-		size = 25
-	}
-
-	farmers = {
-		culture = british
-		religion = protestant
-		size = 660
+		size = 1000
 	}
 }
 #Mossel Bay (34700/8675 POPS)
 2091 = {
 	clergymen = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 25
 	}
 
 	artisans = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 150
 	}
 
 	soldiers = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 25
 	}
 
 	farmers = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 1575
 	}
 
-	clergymen = {
+	slaves = {
 		culture = british
 		religion = protestant
-		size = 50
-	}
-
-	artisans = {
-		culture = british
-		religion = protestant
-		size = 150
-	}
-
-	soldiers = {
-		culture = british
-		religion = protestant
-		size = 25
-	}
-
-	farmers = {
-		culture = british
-		religion = protestant
-		size = 1800
+		size = 2000
 	}
 
 	clergymen = {
@@ -420,25 +336,25 @@
 
 	clergymen = {
 		culture = khoisan
-		religion = protestant
+		religion = catholic
 		size = 25
 	}
 
 	artisans = {
 		culture = khoisan
-		religion = protestant
+		religion = catholic
 		size = 100
 	}
 
 	soldiers = {
 		culture = khoisan
-		religion = protestant
+		religion = catholic
 		size = 25
 	}
 
 	farmers = {
 		culture = khoisan
-		religion = protestant
+		religion = catholic
 		size = 1850
 	}
 }
@@ -455,25 +371,25 @@
 	clergymen = {
 		culture = khoisan
 		religion = animist
-		size = 50
+		size = 350
 	}
 
 	artisans = {
 		culture = khoisan
 		religion = animist
-		size = 150
+		size = 250
 	}
 
 	soldiers = {
 		culture = khoisan
 		religion = animist
-		size = 25
+		size = 125
 	}
 
 	farmers = {
 		culture = khoisan
 		religion = animist
-		size = 2750
+		size = 12750
 	}
 
 }
@@ -483,51 +399,33 @@
 #Beaufort (34600/8650 POPS)
 2092 = {
 	clergymen = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 25
 	}
 
 	artisans = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 150
 	}
 
 	soldiers = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 25
 	}
 
 	farmers = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 2450
 	}
 
-	clergymen = {
+	slaves = {
 		culture = british
 		religion = protestant
-		size = 15
-	}
-
-	artisans = {
-		culture = british
-		religion = protestant
-		size = 200
-	}
-
-	soldiers = {
-		culture = british
-		religion = protestant
-		size = 10
-	}
-
-	farmers = {
-		culture = british
-		religion = protestant
-		size = 775
+		size = 1000
 	}
 
 	clergymen = {
@@ -557,26 +455,26 @@
 #Calvinia (23300/5825 POPS)
 2093 = {
 	clergymen = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 15
 	}
 
 	artisans = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 100
 	}
 
 	soldiers = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 10
 	}
 
 	farmers = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 825
 	}
 
@@ -667,26 +565,26 @@
 	}
 
 	clergymen = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 25
 	}
 
 	artisans = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 250
 	}
 
 	soldiers = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 25
 	}
 
 	farmers = {
-		culture = boer
-		religion = protestant
+		culture = platinean
+		religion = catholic
 		size = 2350
 	}
 }
@@ -761,217 +659,153 @@
 #Ruled by Britain 1836
 #Port Elizabeth (44000/11000 POPS)
 2096 = {
-	clergymen = {
+
+	slaves = {
 		culture = british
 		religion = protestant
-		size = 25
+		size = 3000
+	}
+
+	aristocrats = {
+		culture = xhosa
+		religion = animist
+		size = 140
+	}
+
+	clergymen = {
+		culture = xhosa
+		religion = animist
+		size = 135
 	}
 
 	artisans = {
-		culture = british
-		religion = protestant
+		culture = xhosa
+		religion = animist
 		size = 300
 	}
 
 	soldiers = {
-		culture = british
-		religion = protestant
-		size = 25
+		culture = xhosa
+		religion = animist
+		size = 225
 	}
 
 	farmers = {
-		culture = british
-		religion = protestant
-		size = 2650
+		culture = xhosa
+		religion = animist
+		size = 13900
 	}
-
+	
 	aristocrats = {
-		culture = xhosa
-		religion = animist
-		size = 40
+		culture = platinean
+		religion = catholic
+		size = 50
 	}
-
+	
+	bureaucrats = {
+		culture = platinean
+		religion = catholic
+		size = 50
+	}
+	
 	clergymen = {
-		culture = xhosa
-		religion = animist
-		size = 35
-	}
-
-	artisans = {
-		culture = xhosa
-		religion = animist
-		size = 100
-	}
-
-	soldiers = {
-		culture = xhosa
-		religion = animist
-		size = 25
-	}
-
-	farmers = {
-		culture = xhosa
-		religion = animist
-		size = 3900
-	}
-
-	aristocrats = {
-		culture = nguni
-		religion = animist
-		size = 15
-	}
-
-	clergymen = {
-		culture = nguni
-		religion = animist
-		size = 15
-	}
-
-	soldiers = {
-		culture = nguni
-		religion = animist
-		size = 10
-	}
-
-	farmers = {
-		culture = nguni
-		religion = animist
-		size = 960
-	}
-
-	clergymen = {
-		culture = khoisan
-		religion = animist
-		size = 25
-	}
-
-	artisans = {
-		culture = khoisan
-		religion = animist
+		culture = platinean
+		religion = catholic
 		size = 50
 	}
 
-	soldiers = {
-		culture = khoisan
-		religion = animist
-		size = 25
+	artisans = {
+		culture = platinean
+		religion = catholic
+		size = 200
 	}
 
+	soldiers = {
+		culture = platinean
+		religion = catholic
+		size = 50
+	}
+	
 	farmers = {
-		culture = khoisan
-		religion = animist
-		size = 2900
+		culture = platinean
+		religion = catholic
+		size = 4650
 	}
 }
 #Graaf Reinet (36000/9000 POPS)
 2097 = {
-	clergymen = {
-		culture = british
-		religion = protestant
-		size = 10
-	}
-
-	artisans = {
-		culture = british
-		religion = protestant
-		size = 150
-	}
-
-	soldiers = {
-		culture = british
-		religion = protestant
-		size = 15
-	}
-
-	farmers = {
-		culture = british
-		religion = protestant
-		size = 8825
-	}
-
 	aristocrats = {
-		culture = xhosa
-		religion = animist
-		size = 25
+		culture = platinean
+		religion = catholic
+		size = 50
 	}
-
+	
+	bureaucrats = {
+		culture = platinean
+		religion = catholic
+		size = 50
+	}
+	
 	clergymen = {
-		culture = xhosa
-		religion = animist
-		size = 25
-	}
-
-	artisans = {
-		culture = xhosa
-		religion = animist
-		size = 100
-	}
-
-	soldiers = {
-		culture = xhosa
-		religion = animist
+		culture = platinean
+		religion = catholic
 		size = 50
 	}
 
+	artisans = {
+		culture = platinean
+		religion = catholic
+		size = 200
+	}
+
+	soldiers = {
+		culture = platinean
+		religion = catholic
+		size = 50
+	}
+	
 	farmers = {
-		culture = xhosa
-		religion = animist
-		size = 3800
+		culture = platinean
+		religion = catholic
+		size = 5650
+	}
+	
+	slaves = {
+		culture = british
+		religion = protestant
+		size = 9000
 	}
 
 	aristocrats = {
-		culture = nguni
+		culture = xhosa
 		religion = animist
-		size = 10
+		size = 125
 	}
 
 	clergymen = {
-		culture = nguni
+		culture = xhosa
 		religion = animist
-		size = 15
+		size = 225
 	}
 
 	artisans = {
-		culture = nguni
+		culture = xhosa
 		religion = animist
-		size = 100
+		size = 350
 	}
 
 	soldiers = {
-		culture = nguni
+		culture = xhosa
 		religion = animist
-		size = 25
+		size = 350
 	}
 
 	farmers = {
-		culture = nguni
+		culture = xhosa
 		religion = animist
-		size = 850
+		size = 9800
 	}
 
-	clergymen = {
-		culture = khoisan
-		religion = animist
-		size = 25
-	}
-
-	artisans = {
-		culture = khoisan
-		religion = animist
-		size = 100
-	}
-
-	soldiers = {
-		culture = khoisan
-		religion = animist
-		size = 25
-	}
-
-	farmers = {
-		culture = khoisan
-		religion = animist
-		size = 3850
-	}
 }
 #uncolonized/ruled by the Xhosa 1836
 #Bisho (40000/10000 POPS)
@@ -1003,7 +837,7 @@
 	farmers = {
 		culture = xhosa
 		religion = animist
-		size = 9200
+		size = 10200
 	}
 }
 #Mathele (40000/10000 POPS)
@@ -1035,7 +869,7 @@
 	farmers = {
 		culture = xhosa
 		religion = animist
-		size = 9200
+		size = 10200
 	}
 }
 #Umtata (72000/18000 POPS)
@@ -1111,6 +945,30 @@
 		religion = protestant
 		size = 600
 	}
+	
+		clergymen = {
+		culture = boer
+		religion = protestant
+		size = 25
+	}
+
+	artisans = {
+		culture = boer
+		religion = protestant
+		size = 150
+	}
+
+	soldiers = {
+		culture = boer
+		religion = protestant
+		size = 25
+	}
+
+	farmers = {
+		culture = boer
+		religion = protestant
+		size = 1575
+	}
 
 	aristocrats = {
 		culture = sotho
@@ -1166,6 +1024,36 @@
 		culture = boer
 		religion = protestant
 		size = 420
+	}
+
+	clergymen = {
+		culture = boer
+		religion = protestant
+		size = 75
+	}
+
+	bureaucrats = {
+		culture = boer
+		religion = protestant
+		size = 30
+	}
+
+	artisans = {
+		culture = boer
+		religion = protestant
+		size = 1100
+	}
+
+	soldiers = {
+		culture = boer
+		religion = protestant
+		size = 1100
+	}
+
+	farmers = {
+		culture = boer
+		religion = protestant
+		size = 11145
 	}
 
 	aristocrats = {
@@ -1253,6 +1141,30 @@
 		religion = protestant
 		size = 600
 	}
+		
+	clergymen = {
+		culture = boer
+		religion = protestant
+		size = 50
+	}
+
+	artisans = {
+		culture = boer
+		religion = protestant
+		size = 300
+	}
+
+	soldiers = {
+		culture = boer
+		religion = protestant
+		size = 50
+	}
+
+	farmers = {
+		culture = boer
+		religion = protestant
+		size = 4025
+	}
 
 	aristocrats = {
 		culture = sotho
@@ -1287,43 +1199,43 @@
 #Thaba Bosiu (128000/32000 POPS) #now Lesotho 
 2104 = {
 	aristocrats = {
-		culture = sotho
+		culture = zulu
 		religion = animist
 		size = 625
 	}
 
 	bureaucrats = {
-		culture = sotho
+		culture = zulu
 		religion = animist
 		size = 25
 	}
 
 	officers = {
-		culture = sotho
+		culture = zulu
 		religion = animist
 		size = 125
 	}
 
 	clergymen = {
-		culture = sotho
+		culture = zulu
 		religion = animist
 		size = 325
 	}
 
 	artisans = {
-		culture = sotho
+		culture = zulu
 		religion = animist
 		size = 1600
 	}
 
 	soldiers = {
-		culture = sotho
+		culture = zulu
 		religion = animist
 		size = 325
 	}
 
 	farmers = {
-		culture = sotho
+		culture = zulu
 		religion = animist
 		size = 28975
 	}
@@ -1481,6 +1393,31 @@
 		religion = protestant
 		size = 205
 	}
+		
+	clergymen = {
+		culture = boer
+		religion = protestant
+		size = 80
+	}
+
+	artisans = {
+		culture = boer
+		religion = protestant
+		size = 700
+	}
+
+	soldiers = {
+		culture = boer
+		religion = protestant
+		size = 20
+	}
+
+	farmers = {
+		culture = boer
+		religion = protestant
+		size = 3425
+	}
+	
 	aristocrats = {
 		culture = tswana
 		religion = animist
@@ -1569,7 +1506,31 @@
 		religion = protestant
 		size = 40
 	}
+	
+	clergymen = {
+		culture = boer
+		religion = protestant
+		size = 25
+	}
 
+	artisans = {
+		culture = boer
+		religion = protestant
+		size = 150
+	}
+
+	soldiers = {
+		culture = boer
+		religion = protestant
+		size = 25
+	}
+
+	farmers = {
+		culture = boer
+		religion = protestant
+		size = 2450
+	}
+	
 	aristocrats = {
 		culture = nguni
 		religion = animist
@@ -1656,7 +1617,31 @@
 		religion = protestant
 		size = 120
 	}
+	
+	clergymen = {
+		culture = boer
+		religion = protestant
+		size = 25
+	}
 
+	artisans = {
+		culture = boer
+		religion = protestant
+		size = 250
+	}
+
+	soldiers = {
+		culture = boer
+		religion = protestant
+		size = 25
+	}
+
+	farmers = {
+		culture = boer
+		religion = protestant
+		size = 2350
+	}
+	
 	aristocrats = {
 		culture = nguni
 		religion = animist
@@ -1713,7 +1698,31 @@
 		religion = protestant
 		size = 40
 	}
+	
+	clergymen = {
+		culture = boer
+		religion = protestant
+		size = 15
+	}
 
+	artisans = {
+		culture = boer
+		religion = protestant
+		size = 100
+	}
+
+	soldiers = {
+		culture = boer
+		religion = protestant
+		size = 10
+	}
+
+	farmers = {
+		culture = boer
+		religion = protestant
+		size = 825
+	}
+	
 	aristocrats = {
 		culture = african_minor
 		religion = animist
@@ -1779,88 +1788,35 @@
 #Boer POPs represent post-Great Trek migration 
 #Durban (126000/31500 POPS)
 2111 = {
-	clergymen = {
-		culture = boer
-		religion = protestant
-		size = 5
-	}
-
-	artisans = {
-		culture = boer
-		religion = protestant
-		size = 25
-	}
-
-	soldiers = {
-		culture = boer
-		religion = protestant
-		size = 50
-	}
-
-	farmers = {
-		culture = boer
-		religion = protestant
-		size = 420
-	}
-
-	aristocrats = {
-		culture = xhosa
-		religion = animist
-		size = 150
-	}
-
-	clergymen = {
-		culture = xhosa
-		religion = animist
-		size = 75
-	}
-
-	artisans = {
-		culture = xhosa
-		religion = animist
-		size = 400
-	}
-
-	soldiers = {
-		culture = xhosa
-		religion = animist
-		size = 75
-	}
-
-	farmers = {
-		culture = xhosa
-		religion = animist
-		size = 7275
-	}
 
 	aristocrats = {
 		culture = zulu
 		religion = animist
-		size = 425
+		size = 485
 	}
 
 	clergymen = {
 		culture = zulu
 		religion = animist
-		size = 225
+		size = 325
 	}
 
 	artisans = {
 		culture = zulu
 		religion = animist
-		size = 1050
+		size = 1550
 	}
 
 	soldiers = {
 		culture = zulu
 		religion = animist
-		size = 250
+		size = 3650
 	}
 
 	farmers = {
 		culture = zulu
 		religion = animist
-		size = 21050
+		size = 30050
 	}
 }
 #Ladysmith (156000/39000 POPS)
@@ -1892,7 +1848,7 @@
 	farmers = {
 		culture = zulu
 		religion = animist
-		size = 28900
+		size = 30900
 	}
 }
 #Ulundi (320000/80000 POPS)
@@ -1906,13 +1862,13 @@
 	bureaucrats = {
 		culture = zulu
 		religion = animist
-		size = 25
+		size = 125
 	}
 
 	officers = {
 		culture = zulu
 		religion = animist
-		size = 150
+		size = 250
 	}
 
 	clergymen = {
@@ -1936,11 +1892,35 @@
 	farmers = {
 		culture = zulu
 		religion = animist
-		size = 57450
+		size = 60450
 	}
 }
 #Mbabane (80000/20000 POPS)  #now Swaziland
 2114 = {
+	clergymen = {
+		culture = boer
+		religion = protestant
+		size = 5
+	}
+
+	artisans = {
+		culture = boer
+		religion = protestant
+		size = 25
+	}
+
+	soldiers = {
+		culture = boer
+		religion = protestant
+		size = 50
+	}
+
+	farmers = {
+		culture = boer
+		religion = protestant
+		size = 420
+	}
+	
 	aristocrats = {
 		culture = zulu
 		religion = animist

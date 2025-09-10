@@ -1,6 +1,13 @@
 -nombre 
 -rme_adj 
 -brazil porto alegre _/
+-cambiar colores de países, Tejas rojo carmesí, bolivia rojo normal, Perú gris vivo o blanquecino, venezuela más vivo, etc
+-liferating america
+-peru cores bolivia y ecuador galapagos, USCA lo mismo en colombia, méxico
+-¿subir militancia a los tontomanos?
+-cores roma 676 677 678 _/
+-ponerle 30 liferating botsuana, zimbagua _/
+
 
 
 <Europa/mediterráneo>

@@ -52,73 +52,73 @@
 
 	aristocrats = {
 		culture = amhara
-		religion = jewish
+		religion = coptic
 		size = 50
 	}
 
 	clergymen = {
 		culture = amhara
-		religion = jewish
+		religion = coptic
 		size = 75
 	}
 
 	artisans = {
 		culture = amhara
-		religion = jewish
+		religion = coptic
 		size = 250
 	}
 
 	soldiers = {
 		culture = amhara
-		religion = jewish
+		religion = coptic
 		size = 25
 	}
 
 	farmers = {
 		culture = amhara
-		religion = jewish
+		religion = coptic
 		size = 2600
 	}
 
 	aristocrats = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 550
 	}
 
 	officers = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 250
 	}
 
 	clergymen = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 275
 	}
 
 	artisans = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 1175
 	}
 
 	soldiers = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 300
 	}
 
 	farmers = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 24450
 	}
 
 	slaves = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 2000
 	}
 }
@@ -161,38 +161,38 @@
 	}
 
 	aristocrats = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 1300
 	}
 
 	clergymen = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 675
 	}
 
 	artisans = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 2750
 	}
 
 	soldiers = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 675
 	}
 
 	farmers = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 48600
 	}
 
 	slaves = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 12000
 	}
 }
@@ -236,67 +236,67 @@
 
 	aristocrats = {
 		culture = amhara
-		religion = jewish
+		religion = coptic
 		size = 100
 	}
 
 	clergymen = {
 		culture = amhara
-		religion = jewish
+		religion = coptic
 		size = 75
 	}
 
 	artisans = {
 		culture = amhara
-		religion = jewish
+		religion = coptic
 		size = 550
 	}
 
 	soldiers = {
 		culture = amhara
-		religion = jewish
+		religion = coptic
 		size = 100
 	}
 
 	farmers = {
 		culture = amhara
-		religion = jewish
+		religion = coptic
 		size = 8175
 	}
 
 	aristocrats = {
-		culture = african_minor
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 1050
 	}
 
 	clergymen = {
-		culture = african_minor
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 550
 	}
 
 	artisans = {
-		culture = african_minor
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 2225
 	}
 
 	soldiers = {
-		culture = african_minor
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 550
 	}
 
 	farmers = {
-		culture = african_minor
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 46600
 	}
 
 	slaves = {
 		culture = african_minor
-		religion = animist
+		religion = coptic
 		size = 4000
 	}
 }
@@ -339,131 +339,131 @@
 	}
 
 	aristocrats = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 2800
 	}
 
 	clergymen = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 1425
 	}
 
 	artisans = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 5725
 	}
 
 	soldiers = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 4025
 	}
 
 	farmers = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 122025
 	}
 
 	slaves = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 7000
 	}
 }
-#Tigray Region (316000)
+#amhara Region (316000)
 #under the rule of Ethiopia in 1836
 #Aksum (140000/35000 POPS)
 1856 = {
 	aristocrats = {
-		culture = tigray
+		culture = amhara
 		religion = coptic
 		size = 575
 	}
 
 	bureaucrats = {
-		culture = tigray
+		culture = amhara
 		religion = coptic
 		size = 50
 	}
 
 	officers = {
-		culture = tigray
+		culture = amhara
 		religion = coptic
 		size = 50
 	}
 
 	clergymen = {
-		culture = tigray
+		culture = amhara
 		religion = coptic
 		size = 300
 	}
 
 	artisans = {
-		culture = tigray
+		culture = amhara
 		religion = coptic
 		size = 1250
 	}
 
 	soldiers = {
-		culture = tigray
+		culture = amhara
 		religion = coptic
 		size = 1100
 	}
 
 	farmers = {
-		culture = tigray
+		culture = amhara
 		religion = coptic
 		size = 21775
 	}
 
 	slaves = {
-		culture = tigray
+		culture = amhara
 		religion = coptic
 		size = 5000
 	}
 
 	aristocrats = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 50
 	}
 
 	officers = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 25
 	}
 
 	clergymen = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 50
 	}
 
 	artisans = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 200
 	}
 
 	soldiers = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 50
 	}
 
 	farmers = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 3625
 	}
 
 	slaves = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 1100
 	}
@@ -471,106 +471,106 @@
 #Antalo (128000/32000 POPS)
 1857 = {
 	aristocrats = {
-		culture = tigray
+		culture = amhara
 		religion = coptic
 		size = 500
 	}
 
 	clergymen = {
-		culture = tigray
+		culture = amhara
 		religion = coptic
 		size = 250
 	}
 
 	artisans = {
-		culture = tigray
+		culture = amhara
 		religion = coptic
 		size = 1050
 	}
 
 	soldiers = {
-		culture = tigray
+		culture = amhara
 		religion = coptic
 		size = 1100
 	}
 
 	farmers = {
-		culture = tigray
+		culture = amhara
 		religion = coptic
 		size = 18200
 	}
 
 	slaves = {
-		culture = tigray
+		culture = amhara
 		religion = coptic
 		size = 5000
 	}
 
 	aristocrats = {
-		culture = african_minor
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 100
 	}
 
 	clergymen = {
-		culture = african_minor
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 75
 	}
 
 	artisans = {
-		culture = african_minor
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 300
 	}
 
 	soldiers = {
-		culture = african_minor
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 50
 	}
 
 	farmers = {
 		culture = african_minor
-		religion = animist
+		religion = coptic
 		size = 5475
 	}
 }
 #Awsa (48000/12000 POPS)
 1858 = {
 	aristocrats = {
-		culture = afar
+		culture = amhara
 		religion = sunni
 		size = 225
 	}
 
 	clergymen = {
-		culture = afar
+		culture = amhara
 		religion = sunni
 		size = 125
 	}
 
 	artisans = {
-		culture = afar
+		culture = amhara
 		religion = sunni
 		size = 500
 	}
 
 	soldiers = {
-		culture = afar
+		culture = amhara
 		religion = sunni
 		size = 125
 	}
 
 	farmers = {
-		culture = afar
+		culture = amhara
 		religion = sunni
 		size = 9025
 	}
 
 	slaves = {
 		culture = african_minor
-		religion = animist
+		religion = coptic
 		size = 2000
 	}
 }
@@ -627,49 +627,49 @@
 	}
 
 	aristocrats = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 1350
 	}
 
 	bureaucrats = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 75
 	}
 
 	officers = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 250
 	}
 
 	clergymen = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 725
 	}
 
 	artisans = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 2875
 	}
 
 	soldiers = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 725
 	}
 
 	farmers = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 42075
 	}
 
 	slaves = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 24000
 	}
@@ -713,37 +713,37 @@
 	}
 
 	aristocrats = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 1325
 	}
 
 	clergymen = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 675
 	}
 
 	artisans = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 2725
 	}
 
 	soldiers = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 1075
 	}
 
 	farmers = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 53300
 	}
 
 	slaves = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 9000
 	}
@@ -787,37 +787,37 @@
 	}
 
 	aristocrats = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 1250
 	}
 
 	clergymen = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 650
 	}
 
 	artisans = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 2650
 	}
 
 	soldiers = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 650
 	}
 
 	farmers = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 49800
 	}
 
 	slaves = {
-		culture = oromo
+		culture = amhara
 		religion = coptic
 		size = 10000
 	}
@@ -827,38 +827,38 @@
 #Bonga (368000/92000 POPS)
 1862 = {
 	aristocrats = {
-		culture = african_minor
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 1800
 	}
 
 	clergymen = {
-		culture = african_minor
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 925
 	}
 
 	artisans = {
-		culture = african_minor
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 3650
 	}
 
 	soldiers = {
-		culture = african_minor
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 925
 	}
 
 	farmers = {
-		culture = african_minor
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 71700
 	}
 
 	slaves = {
 		culture = african_minor
-		religion = animist
+		religion = coptic
 		size = 13000
 	}
 }
@@ -901,142 +901,142 @@
 	}
 
 	aristocrats = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 1350
 	}
 
 	clergymen = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 725
 	}
 
 	artisans = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 2875
 	}
 
 	soldiers = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 725
 	}
 
 	farmers = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 49725
 	}
 
 	slaves = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 42600
 	}
 
 	aristocrats = {
-		culture = african_minor
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 750
 	}
 
 	clergymen = {
-		culture = african_minor
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 375
 	}
 
 	artisans = {
-		culture = african_minor
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 1900
 	}
 
 	soldiers = {
-		culture = african_minor
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 375
 	}
 
 	farmers = {
-		culture = african_minor
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 34600
 	}
 }
 #Negele (720000/180000 POPS)
 1864 = {
 	aristocrats = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 875
 	}
 
 	clergymen = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 450
 	}
 
 	artisans = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 1850
 	}
 
 	soldiers = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 450
 	}
 
 	farmers = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 35375
 	}
 
 	slaves = {
-		culture = oromo
-		religion = animist
+		culture = amhara
+		religion = coptic
 		size = 7000
 	}
 
 	aristocrats = {
-		culture = sidama
+		culture = amhara
 		religion = sunni
 		size = 2625
 	}
 
 	clergymen = {
-		culture = sidama
+		culture = amhara
 		religion = sunni
 		size = 825
 	}
 
 	artisans = {
-		culture = sidama
+		culture = amhara
 		religion = sunni
 		size = 5350
 	}
 
 	soldiers = {
-		culture = sidama
+		culture = amhara
 		religion = sunni
 		size = 1350
 	}
 
 	farmers = {
-		culture = sidama
+		culture = amhara
 		religion = sunni
 		size = 103850
 	}
 
 	slaves = {
 		culture = african_minor
-		religion = animist
+		religion = coptic
 		size = 19000
 	}
 }
@@ -1045,73 +1045,73 @@
 #Harer (384000/96000 POPS)
 1865 = {
 	aristocrats = {
-		culture = african_minor
+		culture = amhara
 		religion = sunni
 		size = 800
 	}
 
 	bureaucrats = {
-		culture = african_minor
+		culture = amhara
 		religion = sunni
 		size = 15
 	}
 
 	officers = {
-		culture = african_minor
+		culture = amhara
 		religion = sunni
 		size = 10
 	}
 
 	clergymen = {
-		culture = african_minor
+		culture = amhara
 		religion = sunni
 		size = 425
 	}
 
 	artisans = {
-		culture = african_minor
+		culture = amhara
 		religion = sunni
 		size = 1675
 	}
 
 	soldiers = {
-		culture = african_minor
+		culture = amhara
 		religion = sunni
 		size = 400
 	}
 
 	farmers = {
-		culture = african_minor
+		culture = amhara
 		religion = sunni
 		size = 25675
 	}
 
 	aristocrats = {
-		culture = oromo
+		culture = amhara
 		religion = sunni
 		size = 225
 	}
 
 	clergymen = {
-		culture = oromo
+		culture = amhara
 		religion = sunni
 		size = 125
 	}
 
 	artisans = {
-		culture = oromo
+		culture = amhara
 		religion = sunni
 		size = 525
 	}
 
 	soldiers = {
-		culture = oromo
+		culture = amhara
 		religion = sunni
 		size = 125
 	}
 
 	farmers = {
-		culture = oromo
+		culture = amhara
 		religion = sunni
 		size = 1200
 	}
@@ -1148,7 +1148,7 @@
 
 	slaves = {
 		culture = african_minor
-		religion = animist
+		religion = coptic
 		size = 11000
 	}
 }
@@ -1156,67 +1156,67 @@
 #Goba (296000/74000 POPS)
 1866 = {
 	aristocrats = {
-		culture = african_minor
-		religion = animist
+		culture = somali
+		religion = coptic
 		size = 500
 	}
 
 	clergymen = {
-		culture = african_minor
-		religion = animist
+		culture = somali
+		religion = coptic
 		size = 275
 	}
 
 	artisans = {
-		culture = african_minor
-		religion = animist
+		culture = somali
+		religion = coptic
 		size = 1075
 	}
 
 	soldiers = {
-		culture = african_minor
-		religion = animist
+		culture = somali
+		religion = coptic
 		size = 275
 	}
 
 	farmers = {
-		culture = african_minor
-		religion = animist
+		culture = somali
+		religion = coptic
 		size = 19875
 	}
 
 	slaves = {
-		culture = african_minor
-		religion = animist
+		culture = somali
+		religion = coptic
 		size = 5000
 	}
 
 	aristocrats = {
-		culture = oromo
+		culture = amhara
 		religion = sunni
 		size = 625
 	}
 
 	clergymen = {
-		culture = oromo
+		culture = amhara
 		religion = sunni
 		size = 325
 	}
 
 	artisans = {
-		culture = oromo
+		culture = amhara
 		religion = sunni
 		size = 1600
 	}
 
 	soldiers = {
-		culture = oromo
+		culture = amhara
 		religion = sunni
 		size = 325
 	}
 
 	farmers = {
-		culture = oromo
+		culture = amhara
 		religion = sunni
 		size = 29225
 	}
@@ -1254,32 +1254,32 @@
 #Werder (328000/82000 POPS)
 1867 = {
 	aristocrats = {
-		culture = oromo
-		religion = sunni
+		culture = amhara
+		religion = coptic
 		size = 275
 	}
 
 	clergymen = {
-		culture = oromo
-		religion = sunni
+		culture = amhara
+		religion = coptic
 		size = 150
 	}
 
 	artisans = {
-		culture = oromo
-		religion = sunni
+		culture = amhara
+		religion = coptic
 		size = 750
 	}
 
 	soldiers = {
-		culture = oromo
-		religion = sunni
+		culture = amhara
+		religion = coptic
 		size = 150
 	}
 
 	farmers = {
-		culture = oromo
-		religion = sunni
+		culture = amhara
+		religion = coptic
 		size = 13675
 	}
 
@@ -1315,7 +1315,7 @@
 
 	slaves = {
 		culture = african_minor
-		religion = animist
+		religion = coptic
 		size = 4000
 	}
 
