@@ -1,12 +1,7 @@
--nombre 
--rme_adj 
--brazil porto alegre _/
--cambiar colores de países, Tejas rojo carmesí, bolivia rojo normal, Perú gris vivo o blanquecino, venezuela más vivo, etc
--liferating america
--peru cores bolivia y ecuador galapagos, USCA lo mismo en colombia, méxico
+-nombre _/
+-rme_adj _/
 -¿subir militancia a los tontomanos?
--cores roma 676 677 678 _/
--ponerle 30 liferating botsuana, zimbagua _/
+-pops sudaneses?
 
 
 
@@ -41,13 +36,13 @@
 -Punjab potente
 -con la india no sé qué hacer, pero hay que hacer algo con ella
 <África> 
--Buffear Sokoto
--unificar culturas a African Minor
--Buff Etiopía para que controle cuerno de áfrica para abajo si se lo propone (todo ahí va a ser amhara menos el cacho somalí)
--Oranje como único país Boer
--natal zululand para zulú
--Northen cape para Oranje
--El resto de sudáfrica para la plata
+-Buffear Sokoto _/
+-unificar culturas a African Minor _/
+-Buff Etiopía para que controle cuerno de áfrica para abajo si se lo propone (todo ahí va a ser amhara menos el cacho somalí) (nah)
+-Oranje como único país Boer _/
+-natal zululand para zulú _/
+-Northen cape para Oranje 
+-El resto de sudáfrica para la plata _/
 
 
 

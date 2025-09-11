@@ -2678,19 +2678,19 @@
 	aristocrats = {
 		culture = texan
 		religion = protestant
-		size = 50
+		size = 250
 	}
 
 	clergymen = {
 		culture = texan
 		religion = protestant
-		size = 50
+		size = 350
 	}
 
 	artisans = {
 		culture = texan
 		religion = protestant
-		size = 150
+		size = 450
 	}
 
 	soldiers = {
@@ -2702,7 +2702,7 @@
 	farmers = {
 		culture = texan
 		religion = protestant
-		size = 2675
+		size = 16675
 	}
 
 	slaves = {
@@ -2746,31 +2746,31 @@
 	aristocrats = {
 		culture = texan
 		religion = protestant
-		size = 25
+		size = 125
 	}
 
 	bureaucrats = {
 		culture = texan
 		religion = protestant
-		size = 75
+		size = 275
 	}
 
 	officers = {
 		culture = texan
 		religion = protestant
-		size = 20
+		size = 120
 	}
 
 	clergymen = {
 		culture = texan
 		religion = protestant
-		size = 50
+		size = 250
 	}
 
 	artisans = {
 		culture = texan
 		religion = protestant
-		size = 125
+		size = 325
 	}
 
 	soldiers = {
@@ -2782,7 +2782,7 @@
 	farmers = {
 		culture = texan
 		religion = protestant
-		size = 2220
+		size = 16220
 	}
 
 	slaves = {
@@ -2857,19 +2857,19 @@
 	aristocrats = {
 		culture = texan
 		religion = protestant
-		size = 25
+		size = 125
 	}
 
 	clergymen = {
 		culture = texan
 		religion = protestant
-		size = 25
+		size = 225
 	}
 
 	artisans = {
 		culture = texan
 		religion = protestant
-		size = 100
+		size = 500
 	}
 
 	soldiers = {
@@ -2881,7 +2881,7 @@
 	farmers = {
 		culture = texan
 		religion = protestant
-		size = 1575
+		size = 15750
 	}
 
 	slaves = {
@@ -2953,6 +2953,36 @@
 #Laredo (6000/1500 POPS)
 138 = {
 	aristocrats = {
+		culture = texan
+		religion = protestant
+		size = 12
+	}
+
+	clergymen = {
+		culture = texan
+		religion = protestant
+		size = 22
+	}
+
+	artisans = {
+		culture = texan
+		religion = protestant
+		size = 50
+	}
+
+	soldiers = {
+		culture = texan
+		religion = protestant
+		size = 110
+	}
+
+	farmers = {
+		culture = texan
+		religion = protestant
+		size = 1575
+	}
+	
+	aristocrats = {
 		culture = native_american_minor
 		religion = animist
 		size = 10
@@ -3018,25 +3048,25 @@
 	clergymen = {
 		culture = texan
 		religion = protestant
-		size = 5
+		size = 50
 	}
 
 	artisans = {
 		culture = texan
 		religion = protestant
-		size = 5
+		size = 50
 	}
 
 	soldiers = {
 		culture = texan
 		religion = protestant
-		size = 5
+		size = 50
 	}
 
 	farmers = {
 		culture = texan
 		religion = protestant
-		size = 75
+		size = 3750
 	}
 
 	slaves = {
@@ -3077,6 +3107,30 @@
 }
 #Lubbock (8000/2000 POPS)
 135 = {
+	clergymen = {
+		culture = texan
+		religion = protestant
+		size = 50
+	}
+
+	artisans = {
+		culture = texan
+		religion = protestant
+		size = 50
+	}
+
+	soldiers = {
+		culture = texan
+		religion = protestant
+		size = 50
+	}
+
+	farmers = {
+		culture = texan
+		religion = protestant
+		size = 3750
+	}
+	
 	aristocrats = {
 		culture = native_american_minor
 		religion = animist
@@ -3109,6 +3163,30 @@
 }
 #El Paso (9000/2250 POPS)
 136 = {
+	clergymen = {
+		culture = texan
+		religion = protestant
+		size = 50
+	}
+
+	artisans = {
+		culture = texan
+		religion = protestant
+		size = 50
+	}
+
+	soldiers = {
+		culture = texan
+		religion = protestant
+		size = 50
+	}
+
+	farmers = {
+		culture = texan
+		religion = protestant
+		size = 3750
+	}
+	
 	aristocrats = {
 		culture = native_american_minor
 		religion = animist

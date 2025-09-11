@@ -1,4 +1,4 @@
-color = { 211  220  178 }
+color = { 240 255 199 }
 graphical_culture = Generic
 
 party = {
