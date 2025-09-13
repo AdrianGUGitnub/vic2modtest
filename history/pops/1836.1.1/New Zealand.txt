@@ -3,6 +3,30 @@
 #North Island Region (61000)
 #Auckland (17000/4250 POPS)
 2509 = {
+	clergymen = {
+		culture = swedish
+		religion = protestant
+		size = 25
+	}
+
+	artisans = {
+		culture = swedish
+		religion = protestant
+		size = 50
+	}
+
+	soldiers = {
+		culture = swedish
+		religion = protestant
+		size = 25
+	}
+
+	farmers = {
+		culture = swedish
+		religion = protestant
+		size = 900
+	}
+	
 	aristocrats = {
 		culture = maori
 		religion = animist
@@ -34,7 +58,7 @@
 	}
 
 	farmers = {
-		culture = british
+		culture = swedish
 		religion = protestant
 		size = 250
 	}
@@ -105,6 +129,30 @@
 }
 #Wellington (12000/3000 POPS)
 2512 = {
+	clergymen = {
+		culture = swedish
+		religion = protestant
+		size = 25
+	}
+
+	artisans = {
+		culture = swedish
+		religion = protestant
+		size = 50
+	}
+
+	soldiers = {
+		culture = swedish
+		religion = protestant
+		size = 25
+	}
+
+	farmers = {
+		culture = swedish
+		religion = protestant
+		size = 900
+	}
+	
 	aristocrats = {
 		culture = maori
 		religion = animist
@@ -267,6 +315,30 @@
 }
 #Nelson (12000/3000 POPS)
 2516 = {
+	clergymen = {
+		culture = swedish
+		religion = protestant
+		size = 25
+	}
+
+	artisans = {
+		culture = swedish
+		religion = protestant
+		size = 50
+	}
+
+	soldiers = {
+		culture = swedish
+		religion = protestant
+		size = 25
+	}
+
+	farmers = {
+		culture = swedish
+		religion = protestant
+		size = 900
+	}
+	
 	aristocrats = {
 		culture = maori
 		religion = animist

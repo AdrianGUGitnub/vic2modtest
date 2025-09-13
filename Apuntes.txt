@@ -2,8 +2,11 @@
 -rme_adj _/
 -¿subir militancia a los tontomanos?
 -pops sudaneses?
-
-
+-barcos/unidades ENG 1321, 1297, 1239, 1236 _/
+-tinte 824, 1198, 1646, 1393, 1377, 1766 _/
+-guanxi yunnan, mongolia xinjiang, qinghai, manchuria _/
+-España isla de yemen y joejore _/
+-quitar cores lituania a rusia
 
 <Europa/mediterráneo>
 -pops armenia rusa _/ (ahora independientes)
@@ -26,15 +29,15 @@
 -idaho incivilizado para que no invada la IA canadá? (nah)
 -british columbia canadiense 100% (+new england) _/
 <Asia>
--arreglar pops china
--Vietnam vs Siam 
--Atjeh controlando sumatra
--Brunei Bormeo
--Java java
--Países bajos se quedaría con el pedazo de arriba de australia, el resto indígena y poblado para quién quiera llevárselo
--Agrandar Persia y darle más investigaciones
--Punjab potente
--con la india no sé qué hacer, pero hay que hacer algo con ella
+-arreglar pops china _/
+-Vietnam vs Siam _/
+-Atjeh controlando sumatra _/
+-Brunei Bormeo _/
+-Java java _/
+-Países bajos se quedaría con el pedazo de arriba de australia, el resto indígena y poblado para quién quiera llevárselo (Al final repartido entre potencias) _/
+-Agrandar Persia y darle más investigaciones _/
+-Punjab potente _/
+-con la india no sé qué hacer, pero hay que hacer algo con ella (remodelada) _/
 <África> 
 -Buffear Sokoto _/
 -unificar culturas a African Minor _/

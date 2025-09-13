@@ -2768,7 +2768,7 @@
 		size = 265725
 	}
 }
-#Hainan (3424000/856000 POPS) #asian_beifarenor = li   
+#Hainan (3424000/856000 POPS) #beifaren = li   
 1499 = {
 	aristocrats = {
 		culture = beifaren
@@ -2849,31 +2849,31 @@
 	}
 
 	aristocrats = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 1100
 	}
 
 	clergymen = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 500
 	}
 
 	artisans = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 2550
 	}
 
 	soldiers = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 525
 	}
 
 	farmers = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 46425
 	}
@@ -10119,31 +10119,31 @@
 	}
 
 	aristocrats = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 2200
 	}
 
 	clergymen = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 1100
 	}
 
 	artisans = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 5550
 	}
 
 	soldiers = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 1125
 	}
 
 	farmers = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 101025
 	}
@@ -10315,31 +10315,31 @@
 	}
 
 	aristocrats = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 2000
 	}
 
 	clergymen = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 1050
 	}
 
 	artisans = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 5250
 	}
 
 	soldiers = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 1050
 	}
 
 	farmers = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 95650
 	}
@@ -10531,31 +10531,31 @@
 	}
 
 	aristocrats = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 2150
 	}
 
 	clergymen = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 1100
 	}
 
 	artisans = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 5450
 	}
 
 	soldiers = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 1100
 	}
 
 	farmers = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 99200
 	}
@@ -10665,31 +10665,31 @@
 	}
 
 	aristocrats = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 150
 	}
 
 	clergymen = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 100
 	}
 
 	artisans = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 450
 	}
 
 	soldiers = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 100
 	}
 
 	farmers = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 8200
 	}
@@ -10819,31 +10819,31 @@
 	}
 
 	aristocrats = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 100
 	}
 
 	clergymen = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 50
 	}
 
 	artisans = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 300
 	}
 
 	soldiers = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 75
 	}
 
 	farmers = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 5475
 	}
@@ -10959,37 +10959,37 @@
 	}
 
 	aristocrats = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 5400
 	}
 
 	clergymen = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 2750
 	}
 
 	artisans = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 10000
 	}
 
 	artisans = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 3500
 	}
 
 	soldiers = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 2700
 	}
 
 	farmers = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 245650
 	}
@@ -11087,31 +11087,31 @@
 	}
 
 	aristocrats = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 1700
 	}
 
 	clergymen = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 900
 	}
 
 	artisans = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 4400
 	}
 
 	soldiers = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 900
 	}
 
 	farmers = {
-		culture = asian_beifarenor
+		culture = beifaren
 		religion = animist
 		size = 80100
 	}

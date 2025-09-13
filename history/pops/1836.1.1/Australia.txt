@@ -3,51 +3,33 @@
 #Sydney (64000/16000 POPS)
 2468 = {
 	bureaucrats = {
-		culture = british
-		religion = protestant
-		size = 35
+		culture = portuguese
+		religion = catholic
+		size = 135
 	}
 
 	clergymen = {
-		culture = british
-		religion = protestant
-		size = 65
+		culture = portuguese
+		religion = catholic
+		size = 400
 	}
 
 	artisans = {
-		culture = british
-		religion = protestant
-		size = 3500
+		culture = portuguese
+		religion = catholic
+		size = 4000
 	}
 
 	soldiers = {
-		culture = british
-		religion = protestant
-		size = 1100
+		culture = portuguese
+		religion = catholic
+		size = 950
 	}
 
 	farmers = {
-		culture = british
-		religion = protestant
-		size = 4400
-	}
-
-	clergymen = {
-		culture = irish
+		culture = portuguese
 		religion = catholic
-		size = 25
-	}
-
-	artisans = {
-		culture = irish
-		religion = catholic
-		size = 500
-	}
-
-	farmers = {
-		culture = irish
-		religion = catholic
-		size = 2475
+		size = 16400
 	}
 
 	clergymen = {
@@ -77,43 +59,43 @@
 #Newcastle (16000/4000 POPS)
 2469 = {
 	clergymen = {
-		culture = british
-		religion = protestant
-		size = 25
+		culture = portuguese
+		religion = catholic
+		size = 225
 	}
 
 	artisans = {
-		culture = british
-		religion = protestant
+		culture = portuguese
+		religion = catholic
 		size = 250
 	}
 
 	soldiers = {
-		culture = british
-		religion = protestant
-		size = 50
+		culture = portuguese
+		religion = catholic
+		size = 250
 	}
 
 	farmers = {
-		culture = british
-		religion = protestant
-		size = 1670
+		culture = portuguese
+		religion = catholic
+		size = 11670
 	}
 
 	clergymen = {
-		culture = irish
+		culture = portuguese
 		religion = catholic
 		size = 10
 	}
 
 	artisans = {
-		culture = irish
+		culture = portuguese
 		religion = catholic
 		size = 50
 	}
 
 	farmers = {
-		culture = irish
+		culture = portuguese
 		religion = catholic
 		size = 960
 	}
@@ -145,27 +127,27 @@
 #Port Macquarie (12000/3000 POPS)
 2470 = {
 	clergymen = {
-		culture = british
-		religion = protestant
-		size = 25
+		culture = portuguese
+		religion = catholic
+		size = 225
 	}
 
 	artisans = {
-		culture = british
-		religion = protestant
-		size = 50
+		culture = portuguese
+		religion = catholic
+		size = 150
 	}
 
 	soldiers = {
-		culture = british
-		religion = protestant
-		size = 25
+		culture = portuguese
+		religion = catholic
+		size = 125
 	}
 
 	farmers = {
-		culture = british
-		religion = protestant
-		size = 900
+		culture = portuguese
+		religion = catholic
+		size = 2900
 	}
 
 	aristocrats = {
@@ -232,52 +214,52 @@
 	}
 
 	clergymen = {
-		culture = british
-		religion = protestant
-		size = 25
+		culture = portuguese
+		religion = catholic
+		size = 125
 	}
 
 	artisans = {
-		culture = british
-		religion = protestant
+		culture = portuguese
+		religion = catholic
 		size = 100
 	}
 
 	soldiers = {
-		culture = british
-		religion = protestant
-		size = 25
+		culture = portuguese
+		religion = catholic
+		size = 125
 	}
 
 	farmers = {
-		culture = british
-		religion = protestant
-		size = 1850
+		culture = portuguese
+		religion = catholic
+		size = 4850
 	}
 }
 #Wagga Wagga (12000/3000 POPS)
 2473 = {
 	clergymen = {
-		culture = british
-		religion = protestant
+		culture = portuguese
+		religion = catholic
 		size = 25
 	}
 
 	artisans = {
-		culture = british
-		religion = protestant
+		culture = portuguese
+		religion = catholic
 		size = 50
 	}
 
 	soldiers = {
-		culture = british
-		religion = protestant
+		culture = portuguese
+		religion = catholic
 		size = 25
 	}
 
 	farmers = {
-		culture = british
-		religion = protestant
+		culture = portuguese
+		religion = catholic
 		size = 900
 	}
 
@@ -412,6 +394,30 @@
 #uncolonized in 1836
 #Melbourne (12000/3000 POPS)
 2476 = {
+	clergymen = {
+		culture = portuguese
+		religion = catholic
+		size = 25
+	}
+
+	artisans = {
+		culture = portuguese
+		religion = catholic
+		size = 50
+	}
+
+	soldiers = {
+		culture = portuguese
+		religion = catholic
+		size = 25
+	}
+
+	farmers = {
+		culture = portuguese
+		religion = catholic
+		size = 900
+	}
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -444,6 +450,30 @@
 }
 #Warnambool (8000/2000 POPS)
 2477 = {
+	clergymen = {
+		culture = portuguese
+		religion = catholic
+		size = 25
+	}
+
+	artisans = {
+		culture = portuguese
+		religion = catholic
+		size = 50
+	}
+
+	soldiers = {
+		culture = portuguese
+		religion = catholic
+		size = 25
+	}
+
+	farmers = {
+		culture = portuguese
+		religion = catholic
+		size = 900
+	}
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -508,6 +538,30 @@
 }
 #Sale (8000/2000 POPS)
 2479 = {
+	clergymen = {
+		culture = portuguese
+		religion = catholic
+		size = 25
+	}
+
+	artisans = {
+		culture = portuguese
+		religion = catholic
+		size = 50
+	}
+
+	soldiers = {
+		culture = portuguese
+		religion = catholic
+		size = 25
+	}
+
+	farmers = {
+		culture = portuguese
+		religion = catholic
+		size = 900
+	}
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -608,33 +662,33 @@
 #Hobart (36000/9000 POPS)
 2482 = {
 	bureaucrats = {
-		culture = british
-		religion = protestant
-		size = 25
+		culture = portuguese
+		religion = catholic
+		size = 125
 	}
 
 	clergymen = {
-		culture = british
-		religion = protestant
-		size = 100
+		culture = portuguese
+		religion = catholic
+		size = 300
 	}
 
 	artisans = {
-		culture = british
-		religion = protestant
-		size = 2000
+		culture = portuguese
+		religion = catholic
+		size = 1000
 	}
 
 	soldiers = {
-		culture = british
-		religion = protestant
-		size = 100
+		culture = portuguese
+		religion = catholic
+		size = 400
 	}
 
 	farmers = {
-		culture = british
-		religion = protestant
-		size = 6775
+		culture = portuguese
+		religion = catholic
+		size = 16775
 	}
 
 }
@@ -673,32 +727,56 @@
 	}
 
 	clergymen = {
-		culture = british
-		religion = protestant
-		size = 25
+		culture = portuguese
+		religion = catholic
+		size = 125
 	}
 
 	artisans = {
-		culture = british
-		religion = protestant
-		size = 50
+		culture = portuguese
+		religion = catholic
+		size = 150
 	}
 
 	soldiers = {
-		culture = british
-		religion = protestant
-		size = 25
+		culture = portuguese
+		religion = catholic
+		size = 125
 	}
 
 	farmers = {
-		culture = british
-		religion = protestant
-		size = 900
+		culture = portuguese
+		religion = catholic
+		size = 1900
 	}
 }
 #uncolonized in 1836
 #Gladstone (8000/2000 POPS)
 2484 = {
+	clergymen = {
+		culture = portuguese
+		religion = catholic
+		size = 25
+	}
+
+	artisans = {
+		culture = portuguese
+		religion = catholic
+		size = 50
+	}
+
+	soldiers = {
+		culture = portuguese
+		religion = catholic
+		size = 25
+	}
+
+	farmers = {
+		culture = portuguese
+		religion = catholic
+		size = 900
+	}
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -758,7 +836,7 @@
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 900
+		size = 1900
 	}
 }
 #Toowoomba (8000/2000 POPS)
@@ -795,6 +873,30 @@
 }
 #Townsville (8000/2000 POPS)
 2487 = {
+	clergymen = {
+		culture = portuguese
+		religion = catholic
+		size = 25
+	}
+
+	artisans = {
+		culture = portuguese
+		religion = catholic
+		size = 50
+	}
+
+	soldiers = {
+		culture = portuguese
+		religion = catholic
+		size = 25
+	}
+
+	farmers = {
+		culture = portuguese
+		religion = catholic
+		size = 900
+	}
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -827,6 +929,30 @@
 }
 #Cooktown (10000/2500 POPS)
 2488 = {
+	clergymen = {
+		culture = portuguese
+		religion = catholic
+		size = 125
+	}
+
+	artisans = {
+		culture = portuguese
+		religion = catholic
+		size = 250
+	}
+
+	soldiers = {
+		culture = portuguese
+		religion = catholic
+		size = 250
+	}
+
+	farmers = {
+		culture = portuguese
+		religion = catholic
+		size = 3900
+	}
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -924,6 +1050,30 @@
 }
 #Normanton (6000/1500 POPS)
 2604 = {
+	clergymen = {
+		culture = portuguese
+		religion = catholic
+		size = 25
+	}
+
+	artisans = {
+		culture = portuguese
+		religion = catholic
+		size = 50
+	}
+
+	soldiers = {
+		culture = portuguese
+		religion = catholic
+		size = 25
+	}
+
+	farmers = {
+		culture = portuguese
+		religion = catholic
+		size = 900
+	}
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -958,6 +1108,30 @@
 #uncolonized in 1836
 #Adelaide (12000/3000 POPS)
 2491 = {
+	clergymen = {
+		culture = swedish
+		religion = protestant
+		size = 25
+	}
+
+	artisans = {
+		culture = swedish
+		religion = protestant
+		size = 50
+	}
+
+	soldiers = {
+		culture = swedish
+		religion = protestant
+		size = 25
+	}
+
+	farmers = {
+		culture = swedish
+		religion = protestant
+		size = 900
+	}
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -990,6 +1164,30 @@
 }
 #Port Lincoln (4000/1000 POPS)
 2492 = {
+	clergymen = {
+		culture = swedish
+		religion = protestant
+		size = 25
+	}
+
+	artisans = {
+		culture = swedish
+		religion = protestant
+		size = 50
+	}
+
+	soldiers = {
+		culture = swedish
+		religion = protestant
+		size = 25
+	}
+
+	farmers = {
+		culture = swedish
+		religion = protestant
+		size = 900
+	}
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -1022,6 +1220,30 @@
 }
 #Robe (4000/1000 POPS)
 2493 = {
+	clergymen = {
+		culture = swedish
+		religion = protestant
+		size = 25
+	}
+
+	artisans = {
+		culture = swedish
+		religion = protestant
+		size = 50
+	}
+
+	soldiers = {
+		culture = swedish
+		religion = protestant
+		size = 25
+	}
+
+	farmers = {
+		culture = swedish
+		religion = protestant
+		size = 900
+	}
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -1054,6 +1276,30 @@
 }
 #Port Augusta (4000/1000 POPS)
 2494 = {
+	clergymen = {
+		culture = swedish
+		religion = protestant
+		size = 25
+	}
+
+	artisans = {
+		culture = swedish
+		religion = protestant
+		size = 50
+	}
+
+	soldiers = {
+		culture = swedish
+		religion = protestant
+		size = 25
+	}
+
+	farmers = {
+		culture = swedish
+		religion = protestant
+		size = 900
+	}
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -1118,6 +1364,30 @@
 }
 #Tarcoola (4000/1000 POPS)
 2496 = {
+	clergymen = {
+		culture = swedish
+		religion = protestant
+		size = 25
+	}
+
+	artisans = {
+		culture = swedish
+		religion = protestant
+		size = 50
+	}
+
+	soldiers = {
+		culture = swedish
+		religion = protestant
+		size = 25
+	}
+
+	farmers = {
+		culture = swedish
+		religion = protestant
+		size = 900
+	}
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -1154,29 +1424,29 @@
 #Perth (23000/5750 POPS)
 2497 = {
 	clergymen = {
-		culture = british
-		religion = protestant
-		size = 15
+		culture = spanish
+		religion = catholic
+		size = 45
 	}
 
 	artisans = {
-		culture = british
-		religion = protestant
+		culture = spanish
+		religion = catholic
 		size = 40
 	}
 
 	soldiers = {
-		culture = british
-		religion = protestant
+		culture = spanish
+		religion = catholic
 		size = 10
 	}
 
 	farmers = {
-		culture = british
-		religion = protestant
+		culture = spanish
+		religion = catholic
 		size = 685
 	}
-
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -1209,6 +1479,30 @@
 }
 #Kojonup (12000/3000 POPS)
 2498 = {
+	clergymen = {
+		culture = spanish
+		religion = catholic
+		size = 45
+	}
+
+	artisans = {
+		culture = spanish
+		religion = catholic
+		size = 40
+	}
+
+	soldiers = {
+		culture = spanish
+		religion = catholic
+		size = 10
+	}
+
+	farmers = {
+		culture = spanish
+		religion = catholic
+		size = 685
+	}
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -1242,6 +1536,30 @@
 }
 #Geraldton (8000/2000 POPS)
 2499 = {
+	clergymen = {
+		culture = spanish
+		religion = catholic
+		size = 45
+	}
+
+	artisans = {
+		culture = spanish
+		religion = catholic
+		size = 40
+	}
+
+	soldiers = {
+		culture = spanish
+		religion = catholic
+		size = 10
+	}
+
+	farmers = {
+		culture = spanish
+		religion = catholic
+		size = 685
+	}
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -1306,6 +1624,30 @@
 }
 #Broome (8000/2000 POPS)
 2501 = {
+	clergymen = {
+		culture = spanish
+		religion = catholic
+		size = 45
+	}
+
+	artisans = {
+		culture = spanish
+		religion = catholic
+		size = 40
+	}
+
+	soldiers = {
+		culture = spanish
+		religion = catholic
+		size = 10
+	}
+
+	farmers = {
+		culture = spanish
+		religion = catholic
+		size = 685
+	}
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -1338,6 +1680,30 @@
 }
 #Dampier (2000/500 POPS)
 2502 = {
+	clergymen = {
+		culture = spanish
+		religion = catholic
+		size = 45
+	}
+
+	artisans = {
+		culture = spanish
+		religion = catholic
+		size = 40
+	}
+
+	soldiers = {
+		culture = spanish
+		religion = catholic
+		size = 10
+	}
+
+	farmers = {
+		culture = spanish
+		religion = catholic
+		size = 685
+	}
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -1402,6 +1768,30 @@
 }
 #Esperance (4000/1000 POPS)
 2504 = {
+	clergymen = {
+		culture = spanish
+		religion = catholic
+		size = 165
+	}
+
+	artisans = {
+		culture = spanish
+		religion = catholic
+		size = 140
+	}
+
+	soldiers = {
+		culture = spanish
+		religion = catholic
+		size = 210
+	}
+
+	farmers = {
+		culture = spanish
+		religion = catholic
+		size = 4685
+	}
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -1467,6 +1857,30 @@
 }
 #Roebourne (2000/500 POPS)
 2602 = {
+	clergymen = {
+		culture = spanish
+		religion = catholic
+		size = 45
+	}
+
+	artisans = {
+		culture = spanish
+		religion = catholic
+		size = 40
+	}
+
+	soldiers = {
+		culture = spanish
+		religion = catholic
+		size = 10
+	}
+
+	farmers = {
+		culture = spanish
+		religion = catholic
+		size = 685
+	}
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -1533,6 +1947,30 @@
 #uncolonized in 1836
 #Palmerston (20000/5000 POPS)
 2505 = {
+	clergymen = {
+		culture = dutch
+		religion = protestant
+		size = 45
+	}
+
+	artisans = {
+		culture = dutch
+		religion = protestant
+		size = 40
+	}
+
+	soldiers = {
+		culture = dutch
+		religion = protestant
+		size = 10
+	}
+
+	farmers = {
+		culture = dutch
+		religion = protestant
+		size = 685
+	}
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -1564,7 +2002,31 @@
 	}
 }
 #Tennant Creek (8000/2000 POPS)
-2506 = {
+2506 = {	
+	clergymen = {
+		culture = dutch
+		religion = protestant
+		size = 45
+	}
+
+	artisans = {
+		culture = dutch
+		religion = protestant
+		size = 40
+	}
+
+	soldiers = {
+		culture = dutch
+		religion = protestant
+		size = 10
+	}
+
+	farmers = {
+		culture = dutch
+		religion = protestant
+		size = 685
+	}
+	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
@@ -1666,26 +2128,26 @@
 #Norfolk Island (1000/250 POPS)
 2508 = {
 	clergymen = {
-		culture = british
-		religion = protestant
+		culture = portuguese
+		religion = catholic
 		size = 3
 	}
 
 	artisans = {
-		culture = british
-		religion = protestant
+		culture = portuguese
+		religion = catholic
 		size = 10
 	}
 
 	soldiers = {
-		culture = british
-		religion = protestant
+		culture = portuguese
+		religion = catholic
 		size = 2
 	}
 
 	farmers = {
-		culture = british
-		religion = protestant
+		culture = portuguese
+		religion = catholic
 		size = 235
 	}
 
