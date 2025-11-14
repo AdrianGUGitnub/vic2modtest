@@ -684,14 +684,13 @@ assimilation_chance =
 			has_culture_core = no
 		}
 	}
-	
+
 	group = {
 		modifier = {
 			factor = -10
 			country = {
 				primary_culture = turkish
 			}
-			
 		}
 		modifier = {
 	    	factor = 50
@@ -770,6 +769,54 @@ assimilation_chance =
 			}
 			
 		}
+	}
+	group = {
+		modifier = {
+			factor = -10
+			OR = {
+				culture = hungarian
+			}
+			country = {
+				primary_culture = south_german
+			}
+		}
+		modifier = {
+			factor = -10
+			OR = {
+				culture = slovak
+			}
+			country = {
+				primary_culture = south_german
+			}
+		}
+		modifier = {
+			factor = -10
+			OR = {
+				culture = croatian
+			}
+			country = {
+				primary_culture = south_german
+			}
+		}
+		modifier = {
+			factor = -10
+			OR = {
+				culture = serb
+			}
+			country = {
+				primary_culture = south_german
+			}
+		}
+		modifier = {
+			factor = -15
+			OR = {
+				culture = romanian
+			}
+			country = {
+				primary_culture = south_german
+			}
+		}
+	
 	}
 	group = {
 		modifier = {

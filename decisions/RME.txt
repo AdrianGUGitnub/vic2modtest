@@ -1,0 +1,301 @@
+political_decisions = {
+	#cavours_diplomacy 
+	integrate_turkish = {
+		potential = {
+			tag = RME
+			NOT = { exists = TUR }
+			NOT = {
+				has_country_flag = cavour_has_done_his
+			}
+			
+		}
+		allow = {
+			NOT = { exists = TUR }
+			owns = 674
+			owns = 675
+			owns = 783
+			owns = 784
+			owns = 785
+			owns = 786
+			owns = 787
+			owns = 788
+			owns = 789
+			owns = 818
+			owns = 824
+			owns = 825
+			owns = 831
+			owns = 832
+			owns = 833
+			owns = 864
+			owns = 865
+			owns = 866
+			owns = 867
+			owns = 868
+			owns = 869
+			owns = 870
+			owns = 894
+			owns = 896
+			owns = 898
+			owns = 860
+		}
+		
+		effect = {
+			prestige = 5
+			
+			all_core = {
+				
+				remove_core = TUR
+			}
+
+			set_country_flag = cavour_has_done_his
+		}
+	}
+	
+	
+	integrate_spain = {
+		potential = {
+			tag = RME
+			NOT = { exists = SPA }
+			NOT = {
+				has_country_flag = spain_has_done_his
+			}
+			
+		}
+		allow = {
+			NOT = { exists = SPA }
+			owns = 487
+			owns = 498
+			owns = 503
+			owns = 517
+			owns = 474
+		}
+		
+		effect = {
+			prestige = 5
+			
+			all_core = {
+				
+				remove_core = SPA
+			}
+
+			set_country_flag = spain_has_done_his
+		}
+	}
+	
+	
+	integrate_portuguese = {
+		potential = {
+			tag = RME
+			NOT = { exists = POR }
+			NOT = {
+				has_country_flag = portugal_has_done_his
+			}
+			
+		}
+		allow = {
+			NOT = { exists = POR }
+			owns = 521
+			owns = 518
+			owns = 527
+			owns = 2134
+		}
+		
+		effect = {
+			prestige = 5
+			
+			all_core = {
+				limit = {
+					owned_by = THIS
+				}
+				remove_core = POR
+			}
+
+			set_country_flag = portugal_has_done_his
+		}
+	}
+	
+	
+	integrate_italy = {
+		potential = {
+			tag = RME
+			NOT = { exists = ITA }
+			NOT = {
+				has_country_flag = italy_has_done_his
+			}
+			
+		}
+		allow = {
+			NOT = { exists = ITA }
+			owns = 720
+			owns = 472
+			owns = 749
+			owns = 750
+			owns = 762
+			owns = 764
+			owns = 727
+			owns = 729
+			owns = 743
+		}
+		
+		effect = {
+			prestige = 5
+			
+			all_core = {
+				
+				remove_core = ITA
+			}
+
+			set_country_flag = italy_has_done_his
+		}
+	}
+	
+	integrate_morocco = {
+		potential = {
+			tag = RME
+			NOT = { exists = MOR }
+			NOT = {
+				has_country_flag = morocco_has_done_his
+			}
+			
+		}
+		allow = {
+			NOT = { exists = MOR }
+			owns = 1680
+			owns = 1690
+			owns = 1684
+			owns = 1688
+		}
+		
+		effect = {
+			prestige = 5
+			
+			all_core = {
+				
+				
+				remove_core = MOR
+			}
+
+			set_country_flag = morocco_has_done_his
+		}
+	}
+	
+	
+	integrate_algeria = {
+		potential = {
+			tag = RME
+			NOT = { exists = ALD }
+			NOT = {
+				has_country_flag = algeria_has_done_his
+			}
+			
+		}
+		allow = {
+			NOT = { exists = ALD }
+			owns = 1700
+			owns = 1705
+			owns = 1708
+		}
+		
+		effect = {
+			prestige = 5
+			
+			all_core = {
+				limit = {
+					owned_by = THIS
+				}
+				remove_core = ALD
+			}
+
+			set_country_flag = algeria_has_done_his
+		}
+	}
+	
+	integrate_tunis = {
+		potential = {
+			tag = RME
+			NOT = { exists = TUN }
+			NOT = {
+				has_country_flag = tunis_has_done_his
+			}
+			
+		}
+		allow = {
+			NOT = { exists = TUN }
+			owns = 1725
+		}
+		
+		effect = {
+			prestige = 5
+			
+			all_core = {
+				limit = {
+					owned_by = THIS
+				}
+				remove_core = TUN
+			}
+
+			set_country_flag = tunis_has_done_his
+		}
+	}
+	
+	integrate_tripoli = {
+		potential = {
+			tag = RME
+			NOT = { exists = TRI }
+			NOT = {
+				has_country_flag = tripoli_has_done_his
+			}
+			
+		}
+		allow = {
+			NOT = { exists = TRI }
+			NOT = { exists = TUR }
+			owns = 1731
+			owns = 1733
+		}
+		
+		effect = {
+			prestige = 5
+			
+			all_core = {
+				limit = {
+					owned_by = THIS
+				}
+				remove_core = TRI
+			}
+
+			set_country_flag = tripoli_has_done_his
+		}
+	}
+	
+	integrate_egypt = {
+		potential = {
+			tag = RME
+			NOT = { exists = EGY }
+			NOT = {
+				has_country_flag = egypt_has_done_his
+			}
+			
+		}
+		allow = {
+			NOT = { exists = EGY }
+			owns = 1755
+			owns = 1745
+			owns = 1850
+			owns = 1830
+		}
+		
+		effect = {
+			prestige = 5
+			
+			all_core = {
+				limit = {
+					owned_by = THIS
+				}
+				remove_core = EGY
+			}
+
+			set_country_flag = egypt_has_done_his
+		}
+	}
+}

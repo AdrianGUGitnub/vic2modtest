@@ -1,13 +1,10 @@
 political_decisions = {
-	integrate_byelorussians = {
+	integrate_ukrainian = {
 		potential = {
 			tag = PLC
-			war = no
-			OR = {
-				government = absolute_monarchy
-			}
+			
 			NOT = {
-				has_country_flag = dual_monarchy_done
+				has_country_flag = ukrainian_done
 			}
 		}
 	
@@ -18,11 +15,17 @@ political_decisions = {
 		}
 	
 		effect = {
-			add_accepted_culture = byelorussian
-			set_country_flag = dual_monarchy_done
+			add_accepted_culture = ukrainian
+			set_country_flag = ukrainian_done
 		}
 		ai_will_do = {
 			factor = 1
 		}
 	}
+	
+	
+	
+	
+	
+	
 }

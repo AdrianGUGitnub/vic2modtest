@@ -16,13 +16,13 @@
 	bureaucrats = {
 		culture = portuguese
 		religion = catholic
-		size = 800
+		size = 1000
 	}
 
 	clergymen = {
 		culture = portuguese
 		religion = catholic
-		size = 1100
+		size = 2100
 	}
 
 	artisans = {
@@ -40,13 +40,13 @@
 	soldiers = {
 		culture = portuguese
 		religion = catholic
-		size = 2500
+		size = 3500
 	}
 
 	farmers = {
 		culture = portuguese
 		religion = catholic
-		size = 170200
+		size = 100200
 	}
 }
 #Vila Real (324000/81000) POPS
@@ -78,7 +78,7 @@
 	farmers = {
 		culture = portuguese
 		religion = catholic
-		size = 74275
+		size = 70275
 	}
 }
 #Covilha (568000/142000 POPS)
@@ -110,7 +110,7 @@
 	farmers = {
 		culture = portuguese
 		religion = catholic
-		size = 130500
+		size = 50500
 	}
 
 }
@@ -132,13 +132,13 @@
 	bureaucrats = {
 		culture = portuguese
 		religion = catholic
-		size = 650
+		size = 2650
 	}
 
 	clergymen = {
 		culture = portuguese
 		religion = catholic
-		size = 1100
+		size = 5100
 	}
 
 	artisans = {
@@ -186,7 +186,7 @@
 	farmers = {
 		culture = portuguese
 		religion = catholic
-		size = 22500
+		size = 62500
 	}
 }
 #Coimbra (460000/115000 POPS)
@@ -200,7 +200,7 @@
 	clergymen = {
 		culture = portuguese
 		religion = catholic
-		size = 1200
+		size = 1700
 	}
 
 	artisans = {
@@ -218,7 +218,7 @@
 	farmers = {
 		culture = portuguese
 		religion = catholic
-		size = 104800
+		size = 64800
 	}
 }
 #Abrantes (140000/35000 POPS)
@@ -232,7 +232,7 @@
 	clergymen = {
 		culture = portuguese
 		religion = catholic
-		size = 350
+		size = 750
 	}
 
 	artisans = {
@@ -250,7 +250,7 @@
 	farmers = {
 		culture = portuguese
 		religion = catholic
-		size = 31550
+		size = 51550
 	}
 }
 #Setubal (112000/28000 POPS)
@@ -282,7 +282,7 @@
 	farmers = {
 		culture = portuguese
 		religion = catholic
-		size = 22800
+		size = 45800
 	}
 
 }
@@ -304,13 +304,13 @@
 	bureaucrats = {
 		culture = portuguese
 		religion = catholic
-		size = 150
+		size = 350
 	}
 
 	clergymen = {
 		culture = portuguese
 		religion = catholic
-		size = 425
+		size = 725
 	}
 
 	artisans = {
@@ -322,13 +322,13 @@
 	soldiers = {
 		culture = portuguese
 		religion = catholic
-		size = 1100
+		size = 1200
 	}
 
 	farmers = {
 		culture = portuguese
 		religion = catholic
-		size = 34250
+		size = 50250
 	}
 }
 #Beja (96000/24000 POPS)
@@ -342,7 +342,7 @@
 	clergymen = {
 		culture = portuguese
 		religion = catholic
-		size = 250
+		size = 750
 	}
 
 	artisans = {
@@ -354,13 +354,13 @@
 	soldiers = {
 		culture = portuguese
 		religion = catholic
-		size = 250
+		size = 1250
 	}
 
 	farmers = {
 		culture = portuguese
 		religion = catholic
-		size = 21750
+		size = 51750
 	}
 }
 #Faro (120000/30000 POPS)
@@ -374,7 +374,7 @@
 	clergymen = {
 		culture = portuguese
 		religion = catholic
-		size = 325
+		size = 1325
 	}
 
 	artisans = {
@@ -392,7 +392,7 @@
 	farmers = {
 		culture = portuguese
 		religion = catholic
-		size = 27025
+		size = 51025
 	}
 
 }
@@ -420,7 +420,7 @@
 	clergymen = {
 		culture = portuguese
 		religion = catholic
-		size = 375
+		size = 675
 	}
 
 	artisans = {
@@ -432,13 +432,13 @@
 	soldiers = {
 		culture = portuguese
 		religion = catholic
-		size = 1100
+		size = 1200
 	}
 
 	farmers = {
 		culture = portuguese
 		religion = catholic
-		size = 45975
+		size = 50975
 	}
 }
 #Madeira (104000/26000 POPS)
@@ -452,7 +452,7 @@
 	clergymen = {
 		culture = portuguese
 		religion = catholic
-		size = 175
+		size = 775
 	}
 
 	artisans = {
@@ -464,13 +464,13 @@
 	soldiers = {
 		culture = portuguese
 		religion = catholic
-		size = 250
+		size = 750
 	}
 
 	farmers = {
 		culture = portuguese
 		religion = catholic
-		size = 23825
+		size = 50825
 	}
 
 }

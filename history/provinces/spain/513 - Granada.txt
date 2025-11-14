@@ -2,5 +2,6 @@ owner = SPA
 controller = SPA
 add_core = SPAadd_core = RME
 trade_goods = iron
-life_rating = 35
+life_rating = 36
 1861.1.1 = { railroad = 3 }
+terrain = hills

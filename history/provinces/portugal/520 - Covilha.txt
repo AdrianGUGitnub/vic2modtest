@@ -1,5 +1,5 @@
 owner = POR
 controller = POR
 add_core = PORadd_core = RME
-trade_goods = wool
+trade_goods = coal
 life_rating = 35

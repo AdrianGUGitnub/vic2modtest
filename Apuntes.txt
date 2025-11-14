@@ -7,6 +7,9 @@
 -guanxi yunnan, mongolia xinjiang, qinghai, manchuria _/
 -España isla de yemen y joejore _/
 -quitar cores lituania a rusia
+-plains en siria romana
+-liferating parís, berlín, londres
+
 
 <Europa/mediterráneo>
 -pops armenia rusa _/ (ahora independientes)

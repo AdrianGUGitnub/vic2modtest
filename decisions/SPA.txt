@@ -61,4 +61,42 @@ political_decisions = {
 			set_country_flag = mendizabal_confiscated
 		}
 	}
+	
+	
+	form_iberia = {
+		
+		potential = {
+			is_culture_group = iberian
+			NOT = {
+				has_country_flag = form_iberia
+			}
+			
+		}
+		
+		allow = {
+			is_greater_power = yes
+			prestige = 70
+			war = no
+			year = 1860
+			romanticism = 1
+		}
+		
+		effect = {
+			prestige = 20
+			add_accepted_culture = portuguese
+			add_accepted_culture = spanish
+			any_country = {
+				limit = {
+					is_culture_group = iberian
+					in_sphere = THIS
+				}
+				country_event = { id=11101 days=0 }
+			}
+			set_country_flag = form_iberia
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
 }
+
